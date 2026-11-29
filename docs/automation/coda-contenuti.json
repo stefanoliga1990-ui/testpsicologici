@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -772,25 +772,25 @@
     {
       "order": 53,
       "slug": "apprezzamento-corpo",
-      "workingTitle": "Apprezzamento del corpo — Come vivo il rapporto con il mio corpo?",
+      "workingTitle": "Apprezzamento del corpo: come vivo il rapporto con il mio corpo?",
       "sourceTopic": "Apprezzamento del corpo",
       "sourceDescription": "Accettazione e rispetto del proprio corpo.",
       "contentMode": "TEST_AND_GUIDE",
       "categoryHint": "Emozioni, risorse e benessere",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 3,
+        "itemCount": 12,
+        "answerScale": "AGREEMENT",
+        "resultModel": "AREA_PROFILE",
         "notes": "Direzione positiva, senza giudizi su peso, bellezza, salute o prestazione; considerare disabilità e diversità dei corpi; non diagnosticare disturbi alimentari."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-11-29T13:10:27+01:00",
+        "completedAt": "2026-11-29T13:10:27+01:00",
+        "commitHash": "18d645bda0880ce9e1270e8459f57913dfa2a0ca",
         "blockReason": null
       }
     },
