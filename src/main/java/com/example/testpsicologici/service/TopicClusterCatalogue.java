@@ -100,6 +100,7 @@ public class TopicClusterCatalogue {
                             "esperienze-flow",
                             "presenza-mentale",
                             "flessibilita-psicologica",
+                            "apprezzamento-corpo",
                             "soddisfazione-vita",
                             "empatia-percepita"
                     )),
@@ -195,6 +196,10 @@ public class TopicClusterCatalogue {
         }
         if ("supporto-sociale-percepito".equals(testId)) {
             return List.of("stili-attaccamento", "disponibilita-emotiva", "paura-abbandono")
+                    .stream().limit(maximum).toList();
+        }
+        if ("apprezzamento-corpo".equals(testId)) {
+            return List.of("autocompassione", "presenza-mentale", "soddisfazione-vita")
                     .stream().limit(maximum).toList();
         }
         return findByTestId(testId)

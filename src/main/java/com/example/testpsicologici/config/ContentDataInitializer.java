@@ -106,6 +106,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedEverydayAwarenessInformationTest();
         seedPsychologicalFlexibilityInformationTest();
         seedPerceivedSocialSupportInformationTest();
+        seedBodyAppreciationInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5460,7 +5461,78 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "L'aiuto pratico sembra più accessibile; non equivale ad assistenza effettivamente ricevuta.");
     }
 
+    private void seedBodyAppreciationInformationTest() {
+        String id = "apprezzamento-corpo";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Apprezzamento del corpo: come vivo il rapporto con il mio corpo?",
+                "Auto-osservazione informativa",
+                "Esplora rispetto, cura ed esperienza del corpo in questo periodo, senza giudizi su aspetto o prestazione.",
+                "5 min · 12 domande",
+                "Questionario originale, informativo e non validato per adulti. Rispondi pensando al tuo rapporto con il corpo in questo periodo. Puoi vivere dolore, disabilità o cambiamenti corporei: le risposte non misurano salute, valore personale o capacità e non identificano disturbi alimentari o dismorfofobia.",
+                version, false, "Aspetti riferiti del rapporto con il corpo", "Risposte nell'area", true, 61)
+                .withSeo("Apprezzamento del corpo: test informativo | Spazio Test",
+                        "12 domande originali su rispetto, cura ed esperienza del corpo; risultati descrittivi non validati.")
+                .withResponseInstruction("In questo periodo, quanto è vera per te questa frase?")
+                .withAnswerScale("AGREEMENT"));
+
+        saveArea(id, "rispetto", "Accettazione e rispetto", 1);
+        saveArea(id, "cura", "Ascolto e cura", 2);
+        saveArea(id, "esperienza", "Valore dell'esperienza corporea", 3);
+        saveQuestions(id, List.of(
+                q("rispetto", "Considero il mio corpo degno di rispetto."),
+                q("cura", "Noto quando il mio corpo ha bisogno di una pausa."),
+                q("esperienza", "Riconosco sensazioni corporee che fanno parte della mia esperienza."),
+                q("rispetto", "Riesco a parlare del mio corpo con rispetto."),
+                q("cura", "Cerco una posizione confortevole quando ne ho bisogno."),
+                q("esperienza", "Riconosco modi personali in cui il mio corpo partecipa alla mia giornata."),
+                q("rispetto", "Accetto che il mio corpo possa cambiare nel tempo."),
+                q("cura", "Prendo sul serio un segnale di disagio del mio corpo."),
+                q("esperienza", "Apprezzo almeno un'esperienza che vivo attraverso il mio corpo."),
+                q("rispetto", "Ritengo che il mio corpo meriti considerazione anche nei giorni difficili."),
+                q("cura", "Chiedo un adattamento quando una situazione è scomoda per il mio corpo."),
+                q("esperienza", "Trovo valore nel modo in cui il mio corpo mi permette di stare nel mondo.")));
+
+        String limits = "Il questionario è originale e non validato: aree, barre e soglie sono editoriali, senza norme né diagnosi. "
+                + "Dolore, disabilità, accessibilità, sicurezza e stigma possono influire sulle risposte senza indicare una carenza personale. "
+                + "Se il rapporto con il corpo causa sofferenza o limita la vita quotidiana, puoi parlarne con un professionista indipendentemente dal profilo; in caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Pochi aspetti di apprezzamento del corpo riferiti nelle tre aree",
+                "Le frasi su rispetto, cura ed esperienza corporea risultano poco rappresentative in questo periodo. Questo non esclude singole esperienze positive o risorse non esplorate.",
+                "Le risposte possono riflettere momenti, condizioni e contesti diversi. Considera quali frasi risultavano poco pertinenti e quali occasioni di rispetto o comfort sono possibili per te. Il profilo non indica assenza di valore o presenza di un disturbo. " + limits);
+        saveGlobal(id, "MIXED", "Apprezzamento del corpo variabile tra le aree",
+                "Almeno un aspetto del rapporto con il corpo risulta parzialmente riconosciuto e nessuna area raggiunge la fascia editoriale più alta. Rispetto, cura ed esperienza possono variare in questo periodo.",
+                "Osserva le aree separatamente senza ordinarle per piccole differenze. Una frase sulla cura può dipendere dalle possibilità concrete di fermarsi o chiedere adattamenti. La variabilità non definisce il tuo rapporto con il corpo in ogni contesto. " + limits);
+        saveGlobal(id, "FOCUSED", "Un aspetto dell'apprezzamento del corpo emerge nelle risposte",
+                "Una delle tre aree appare più rappresentativa nelle risposte. Le altre restano meno presenti e non vanno generalizzate a tutto il rapporto con il corpo.",
+                "L'area emersa segnala una risorsa percepita, non una capacità certificata. Può essere utile osservare in quali situazioni quella risorsa è accessibile e quali vincoli pesano sulle altre aree. Nessuna area da sola identifica benessere o salute. " + limits);
+        saveGlobal(id, "BROAD", "Più aspetti dell'apprezzamento del corpo emergono nelle risposte",
+                "Almeno due aree risultano maggiormente rappresentative in questo periodo. Il profilo descrive più forme di rispetto o riconoscimento riferite, senza misurare salute o prestazione.",
+                "Anche con risposte favorevoli puoi vivere disagio, dolore o difficoltà legate al corpo. Osserva l'area meno presente e il contesto in cui hai risposto. Un profilo ampio non prova che ogni bisogno sia soddisfatto né esclude il desiderio di supporto. " + limits);
+        saveAreaInsights(id, "rispetto",
+                "Il rispetto verso il corpo compare poco nelle risposte; questo non definisce il valore del tuo corpo.",
+                "Il rispetto verso il corpo compare in parte nelle risposte.",
+                "Il rispetto verso il corpo è più rappresentato; può variare tra giorni e contesti.");
+        saveAreaInsights(id, "cura",
+                "L'ascolto e la cura sono poco rappresentati; accesso, tempo e sicurezza possono limitarli.",
+                "L'ascolto e la cura sono rappresentati in parte nelle situazioni proposte.",
+                "L'ascolto e la cura sono più rappresentati; non indicano salute o accesso garantito alle cure.");
+        saveAreaInsights(id, "esperienza",
+                "Il riconoscimento dell'esperienza corporea compare poco; condizioni e cambiamenti possono incidere.",
+                "Il riconoscimento dell'esperienza corporea compare in parte nelle risposte.",
+                "Il riconoscimento dell'esperienza corporea è più presente; non misura abilità o prestazione.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("apprezzamento-corpo", List.of(
+                ref("Italian BAS-2 validation — Casale e colleghi", "https://doi.org/10.1016/j.bodyim.2021.01.005"),
+                ref("Italian Functionality Appreciation Scale — Cerea e colleghi", "https://doi.org/10.1016/j.bodyim.2021.04.007"),
+                ref("BAS-2 cross-national invariance — Swami e colleghi", "https://doi.org/10.1016/j.bodyim.2023.07.010"),
+                ref("BAS-2 original development — Tylka e Wood-Barcalow", "https://doi.org/10.1016/j.bodyim.2014.09.006"),
+                ref("Body appreciation systematic review — Linardon e colleghi", "https://doi.org/10.1016/j.bodyim.2022.07.003"),
+                ref("Positive body image in spinal cord injury — Bailey e colleghi", "https://doi.org/10.1016/j.bodyim.2015.04.010")));
         syncReferences("supporto-sociale-percepito", List.of(
                 ref("Italian ISEL validation — Moretti e colleghi", "https://doi.org/10.1482/38446"),
                 ref("Italian MSPSS in chronic disease — De Maria e colleghi", "https://doi.org/10.4415/ANN_18_04_07"),

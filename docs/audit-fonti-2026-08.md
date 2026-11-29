@@ -1,5 +1,9 @@
 # Audit delle fonti e pertinenza per la popolazione italiana — agosto 2026
 
+## Integrazione del 29 novembre 2026 — apprezzamento del corpo
+
+La matrice nella [`specifica v1`](test-apprezzamento-corpo-v1.md) documenta per ogni scelta fonte, disegno, popolazione e limite. Priorità alla validazione italiana BAS-2 di Casale e colleghi (2021, 601 adulti comunitari, mediamente giovani) e alla FAS italiana di Cerea e colleghi (2021) per distinguere la funzionalità; seguono lo studio interculturale BAS-2 di Swami e colleghi (2023), lo studio fondativo di Tylka e Wood-Barcalow (2015), la revisione di Linardon e colleghi (2022) e lo studio qualitativo di Bailey e colleghi (2015) su lesione midollare. Nessuna di queste fonti valida gli item o le tre aree originali dell'app; la revisione include soprattutto associazioni trasversali, e gli studi di sottogruppi non autorizzano generalizzazioni a tutti gli utenti italiani.
+
 ## Obiettivo e perimetro
 
 Questo documento definisce la revisione delle fonti dei 27 questionari e delle 27 schede di approfondimento di Spazio Test. L'audit riguarda:

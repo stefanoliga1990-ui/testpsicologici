@@ -18,6 +18,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isSatisfactionScale = test.answerScale === 'SATISFACTION';
   const isAgreementScale = test.answerScale === 'AGREEMENT';
   const isPerceivedSocialSupport = test.id === 'supporto-sociale-percepito';
+  const isBodyAppreciation = test.id === 'apprezzamento-corpo';
   const attachmentStyles = [
     'Orientamento sicuro',
     'Orientamento ansioso-preoccupato',
@@ -58,6 +59,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
           <h2>Che cosa esplora questo questionario</h2>
           <p>{isPerceivedSocialSupport
             ? 'Le tre aree descrivono quanto ascolto, confronto e aiuto pratico sembrano accessibili nella rete attuale. Non valutano il numero o la qualità delle relazioni.'
+            : isBodyAppreciation
+            ? 'Le tre aree aiutano a osservare rispetto, cura ed esperienza del corpo in questo periodo. Non misurano salute, bellezza o prestazione e non sono sottoscale validate.'
             : isAceExposure
             ? 'Le domande riguardano esperienze e condizioni riferite al periodo prima dei 18 anni. Gli ambiti servono a organizzare la lettura, non sono sottoscale cliniche o una misura della gravità.'
             : isAttachmentStyles
@@ -86,6 +89,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
               : 'Per ogni affermazione indicherai una frequenza da “Mai” a “Quasi sempre”, riferita al periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'}</p></Card>
           <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isPerceivedSocialSupport
             ? 'Il risultato descrive tre forme di supporto percepito, senza un totale interpretabile. Le barre sono editoriali: non garantiscono aiuto futuro e non misurano solitudine o salute mentale.'
+            : isBodyAppreciation
+            ? 'Il risultato descrive tre aspetti riferiti del rapporto con il corpo, senza un totale interpretabile. Le barre sono editoriali e non misurano salute, valore personale o disturbi.'
             : isAceExposure
             ? 'Il risultato descrive soltanto gli ambiti riferiti e segnala le risposte mancanti. Non presenta un punteggio ACE, percentuali, fasce o previsioni sulla salute individuale.'
             : isAttachmentStyles

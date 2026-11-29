@@ -13,6 +13,18 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1016/j.bodyim.2021.01.005",
+                    "Validazione italiana BAS-2 su 601 adulti comunitari: informa il costrutto unidimensionale, non le tre aree dell'app."),
+            entry("https://doi.org/10.1016/j.bodyim.2021.04.007",
+                    "Adattamento italiano FAS: distingue l'apprezzamento della funzionalità corporea senza validare gli item originali."),
+            entry("https://doi.org/10.1016/j.bodyim.2023.07.010",
+                    "Studio BAS-2 in 65 nazioni: documenta invarianza dello strumento studiato, non comparabilità del questionario dell'app."),
+            entry("https://doi.org/10.1016/j.bodyim.2014.09.006",
+                    "Studio fondativo BAS-2: delimita accettazione e rispetto come aspetti dell'apprezzamento, senza autorizzare copia di item."),
+            entry("https://doi.org/10.1016/j.bodyim.2022.07.003",
+                    "Revisione sistematica di 240 articoli: documenta correlati del costrutto, soprattutto trasversali, senza causalità individuale."),
+            entry("https://doi.org/10.1016/j.bodyim.2015.04.010",
+                    "Studio qualitativo in persone con lesione midollare: sostiene una lettura inclusiva di accettazione, ascolto e cura."),
             entry("https://doi.org/10.1482/38446",
                     "Validazione italiana ISEL su adulti: informa il costrutto di disponibilità percepita, senza validare le aree dell'app."),
             entry("https://doi.org/10.4415/ANN_18_04_07",

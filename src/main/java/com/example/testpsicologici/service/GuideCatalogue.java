@@ -6172,6 +6172,43 @@ public class GuideCatalogue {
                             new GuideReference("A systematic review of the psychometric properties of the cross-cultural translations and adaptations of the MSPSS — Dambi e colleghi", "https://doi.org/10.1186/s12955-018-0912-0", "Revisione del 2018 di adattamenti linguistici, inclusi quelli europei; evidenza non uniforme e relativa alla MSPSS."),
                             new GuideReference("Measuring social connectedness in OECD countries — OECD", "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/09/measuring-social-connectedness-in-oecd-countries_02a04f4b/f758bd20-en.pdf", "Scoping review istituzionale del 2024 che distingue forme e indicatori del sostegno, senza validare le aree dell'app."),
                             new GuideReference("The relationship between self-reported received and perceived social support: A meta-analytic review — Haber e colleghi", "https://doi.org/10.1007/s10464-007-9100-9", "Meta-analisi del 2007 di 23 studi: sostiene la distinzione fra percezione e aiuto ricevuto, non una previsione individuale."))
+            ),
+            new InformationGuide(
+                    "apprezzamento-corpo", "apprezzamento-corpo",
+                    "Apprezzamento del corpo",
+                    "Apprezzamento del corpo: rispetto, cura ed esperienza",
+                    "Apprezzamento del corpo: guida | Spazio Test",
+                    "Che cosa comprende l'apprezzamento del corpo, come distinguerlo dall'assenza di preoccupazioni e quali limiti ha un questionario informativo.",
+                    "Apprezzare il corpo può significare riconoscerlo e trattarlo con rispetto, anche quando cambia o presenta difficoltà. Non richiede di trovarlo sempre bello o di essere in salute.",
+                    List.of(
+                            new GuideSection("In breve", "Che cosa significa apprezzamento del corpo", List.of(
+                                    "Nella ricerca l'apprezzamento del corpo riguarda accettazione, atteggiamenti favorevoli e rispetto verso il proprio corpo. Può convivere con ambivalenza, dolore o giornate difficili.",
+                                    "Non coincide con l'assenza di preoccupazioni per l'aspetto. Una persona può riconoscere qualcosa di valore nel corpo e continuare a vivere disagio in certi contesti."), List.of()),
+                            new GuideSection("Tre prospettive", "Rispetto, cura ed esperienza", List.of(
+                                    "Il rispetto riguarda il modo di considerare e descrivere il corpo. La cura riguarda l'ascolto di bisogni e segnali, quando il contesto permette di rispondere. L'esperienza corporea comprende modi personali di sentire e partecipare alla vita quotidiana.",
+                                    "Queste sono tre prospettive editoriali per leggere le risposte, non fattori dimostrati. La BAS-2 italiana è stata studiata prevalentemente come misura unidimensionale; la FAS studia invece l'apprezzamento della funzionalità come costrutto distinto."), List.of()),
+                            new GuideSection("Evidenze", "Studi italiani e confronto internazionale", List.of(
+                                    "La validazione italiana della BAS-2 ha esaminato 601 adulti comunitari, in media giovani. Le proprietà osservate riguardano quella scala; non validano le frasi, le aree o le soglie del test originale di Spazio Test.",
+                                    "Uno studio internazionale ha esaminato l'invarianza della BAS-2 tra Paesi e lingue. Anche questi risultati non autorizzano confronti tra persone mediante il nostro questionario. Una revisione di 240 articoli ha trovato associazioni con aspetti del benessere, ma gli studi erano soprattutto trasversali: non spiegano il singolo caso né dimostrano un effetto causale."), List.of()),
+                            new GuideSection("Corpi diversi", "Nessuna norma di bellezza o prestazione", List.of(
+                                    "Il corpo può cambiare per età, malattia, disabilità, eventi di vita o altri motivi. Uno studio qualitativo in persone con lesione midollare ha descritto accettazione, ascolto e cura come esperienze possibili, senza ridurre il valore del corpo alla prestazione.",
+                                    "Quello studio non rappresenta tutte le disabilità. Anche la possibilità di chiedere pause o adattamenti dipende da accessibilità, relazioni e sicurezza: una risposta bassa non dimostra una carenza personale."), List.of()),
+                            new GuideSection("Leggere il test", "Risultati descrittivi", List.of(
+                                    "Le dodici frasi chiedono quanto sembrano vere in questo periodo. Le tre aree restano separate; le barre e le fasce sono scelte editoriali, senza un punteggio globale interpretabile.",
+                                    "Un profilo con più aree rappresentate non certifica benessere o salute. Un profilo con poche aree rappresentate non identifica un disturbo alimentare, dismorfofobia o un'altra condizione. Il test sulla dismorfofobia esplora preoccupazioni e azioni differenti."), List.of()),
+                            new GuideSection("Supporto", "Quando parlarne", List.of(
+                                    "Se il rapporto con il corpo provoca sofferenza o limita la vita quotidiana, puoi confrontarti con un professionista, indipendentemente dal risultato. Puoi anche cercare sostegno per dolore, accessibilità o esperienze di stigma senza attendere una certa fascia del test.",
+                                    "Il questionario non valuta urgenze; in caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato sull'apprezzamento del corpo; nessuna diagnosi, norma o misura della salute.",
+                    "La guida distingue apprezzamento, funzionalità e preoccupazione per l'aspetto, con studi italiani e limiti espliciti.",
+                    List.of(
+                            new GuideReference("Translation and validation of an Italian version of the Body Appreciation Scale-2 — Casale e colleghi", "https://doi.org/10.1016/j.bodyim.2021.01.005", "Validazione italiana del 2021 su 601 adulti comunitari: la BAS-2 è prevalentemente unidimensionale; non valida le tre aree dell'app."),
+                            new GuideReference("Psychometric properties of an Italian translation of the Functionality Appreciation Scale — Cerea e colleghi", "https://doi.org/10.1016/j.bodyim.2021.04.007", "Studio italiano del 2021 sulla FAS, un costrutto vicino ma distinto; nessuna proprietà trasferita all'app."),
+                            new GuideReference("Body appreciation around the world: Measurement invariance of the BAS-2 — Swami e colleghi", "https://doi.org/10.1016/j.bodyim.2023.07.010", "Studio del 2023 su 65 nazioni e 40 lingue riferito alla BAS-2, non al questionario originale."),
+                            new GuideReference("The Body Appreciation Scale-2: Item refinement and psychometric evaluation — Tylka e Wood-Barcalow", "https://doi.org/10.1016/j.bodyim.2014.09.006", "Studio fondativo pubblicato nel 2015; definisce il costrutto senza fornire validità alle aree o agli item dell'app."),
+                            new GuideReference("Body appreciation and its psychological correlates: A systematic review and meta-analysis — Linardon e colleghi", "https://doi.org/10.1016/j.bodyim.2022.07.003", "Revisione del 2022 di 240 articoli, soprattutto trasversali: associazioni di gruppo, non causalità individuale."),
+                            new GuideReference("It's all about acceptance: Positive body image for people with spinal cord injury — Bailey e colleghi", "https://doi.org/10.1016/j.bodyim.2015.04.010", "Studio qualitativo del 2015 in un gruppo con lesione midollare; prospettiva inclusiva ma non generalizzabile a tutte le disabilità."))
             )
     );
 

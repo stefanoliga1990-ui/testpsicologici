@@ -1,5 +1,9 @@
 # Audit psicometrico dei questionari — agosto 2026
 
+## Integrazione del 29 novembre 2026 — apprezzamento del corpo
+
+La specifica [`test-apprezzamento-corpo-v1.md`](test-apprezzamento-corpo-v1.md) definisce prima del codice dodici item originali e intercalati in tre aree editoriali da quattro, con risposta di rappresentatività riferita a questo periodo. La BAS-2 italiana informa il costrutto ma ha evidenza prevalentemente unidimensionale: le aree dell'app non sono sottoscale validate. Le barre descrivono solo le risposte per area, senza totale visibile, cut-off clinici o confronti normativi. I profili restano positivi e non trasformano dolore, disabilità o accessibilità in mancanza personale; i messaggi di supporto sono indipendenti dalla fascia. Sono necessari revisione di esperti e utenti, interviste cognitive, pilota, struttura, affidabilità, errore, validità, invarianza e replica prima di qualsiasi affermazione di validità o affidabilità.
+
 ## Perimetro e conclusione
 
 Sono stati esaminati tutti i 27 questionari attivi: 648 item, 106 dimensioni o sottoscale editoriali, opzioni di risposta, scoring, soglie, profili generali, testi dimensionali, disclaimer e messaggi di sicurezza. Ventisei questionari mantengono quattro aree equilibrate da sei item; il questionario sugli stili di attaccamento usa due dimensioni da dodici item e uno scoring dedicato documentato. L'implementazione mantiene item originali, punteggi numerici nascosti, fonti tracciabili e assenza di affermazioni diagnostiche.
