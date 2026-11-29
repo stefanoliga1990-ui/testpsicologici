@@ -1000,6 +1000,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("weaponized-incompetence", List.of(
+                    new RecommendedReading(
+                            "Bastava chiedere! 10 storie di femminismo quotidiano",
+                            "Emma",
+                            "Un fumetto che rende visibile il lavoro di notare, pianificare e coordinare le faccende domestiche, oltre alla loro esecuzione.",
+                            "È una narrazione femminista, non una ricerca che misuri la weaponized incompetence. Gli episodi illustrati non provano l'intenzione di una persona né rappresentano tutte le famiglie.",
+                            "https://www.amazon.it/-/en/Bastava-chiedere-storie-femminismo-quotidiano/dp/8858139232?dib=eyJ2IjoiMSJ9.SZXm0YoEYiwrNUA-GaErwg.JJfpmV_ddh20fesqtmaATgPZZe5z5IS2HS0ZiKY_c_k&dib_tag=se&keywords=9788858139233&qid=1795961038&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=15814350842b5ac6578e4b0461202ff2&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Ho scritto questo libro invece di divorziare. Cronaca di liberazione dal carico mentale, e altre conquiste",
+                            "Annalisa Monfreda",
+                            "Un racconto personale sul carico di organizzazione della vita domestica e familiare e sulla possibilità di rivedere le responsabilità condivise.",
+                            "È una testimonianza autobiografica, non una guida validata né una prova che un partner finga incapacità. Le soluzioni descritte non sono trasferibili automaticamente a ogni relazione.",
+                            "https://www.amazon.it/-/en/scritto-divorziare-Cronaca-liberazione-conquiste/dp/8807091739?dib=eyJ2IjoiMSJ9.a0vzdw-Hpi9nHafmgux5jA.drCg58MM9rbKXt945OoDu8O6INaNFbI6X5FPhK1anrY&dib_tag=se&keywords=9788807091735&qid=1795961076&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=3b456bb4b1a41f5a2c8671490e2b2baf&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",

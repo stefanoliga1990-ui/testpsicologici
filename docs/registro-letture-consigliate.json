@@ -3492,7 +3492,83 @@
         }
       ]
     },
-    { "topicId": "weaponized-incompetence", "testId": null, "guideSlug": "weaponized-incompetence", "title": "Weaponized incompetence: significato e limiti", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "weaponized-incompetence",
+      "testId": null,
+      "guideSlug": "weaponized-incompetence",
+      "title": "Weaponized incompetence: significato e limiti",
+      "contentMode": "GUIDE_ONLY",
+      "fallbackTopics": [
+        "carico mentale e lavoro domestico",
+        "distribuzione delle responsabilità familiari"
+      ],
+      "fallbackRationale": "Weaponized incompetence è un'espressione colloquiale che presume un'intenzione non osservabile direttamente. Emma illustra il carico di organizzazione che può restare a una persona anche quando un'altra esegue singole faccende; Monfreda racconta in prima persona uno squilibrio nelle responsabilità familiari. I due testi aiutano a discutere il carico e gli effetti osservabili, ma non dimostrano che qualcuno simuli incapacità né forniscono una misura di questo comportamento.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Bastava chiedere!",
+          "subtitle": "10 storie di femminismo quotidiano",
+          "placeholderCover": true,
+          "authors": [
+            "Emma"
+          ],
+          "publisher": "Editori Laterza",
+          "isbn13": "9788858139233",
+          "publicationYear": 2020,
+          "format": "brossura illustrata",
+          "editorialRole": "Fumetto femminista di divulgazione sul carico mentale e le aspettative nel lavoro domestico",
+          "audience": "Lettori generali interessati alla distribuzione delle faccende e delle responsabilità familiari",
+          "description": "Un fumetto che rende visibile il lavoro di notare, pianificare e coordinare le faccende domestiche, oltre alla loro esecuzione.",
+          "limit": "È una narrazione femminista, non una ricerca che misuri la weaponized incompetence. Gli episodi illustrati non provano l'intenzione di una persona né rappresentano tutte le famiglie.",
+          "primarySources": [
+            {
+              "label": "Scheda editore dell'edizione cartacea",
+              "url": "https://www.laterza.it/scheda-libro/?isbn=9788858139233"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8858139232",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Bastava-chiedere-storie-femminismo-quotidiano/dp/8858139232?dib=eyJ2IjoiMSJ9.SZXm0YoEYiwrNUA-GaErwg.JJfpmV_ddh20fesqtmaATgPZZe5z5IS2HS0ZiKY_c_k&dib_tag=se&keywords=9788858139233&qid=1795961038&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=15814350842b5ac6578e4b0461202ff2&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Ho scritto questo libro invece di divorziare",
+          "subtitle": "Cronaca di liberazione dal carico mentale, e altre conquiste",
+          "placeholderCover": true,
+          "authors": [
+            "Annalisa Monfreda"
+          ],
+          "publisher": "Feltrinelli",
+          "isbn13": "9788807091735",
+          "publicationYear": 2022,
+          "format": "brossura",
+          "editorialRole": "Testimonianza autobiografica sul carico mentale e la divisione delle responsabilità familiari",
+          "audience": "Lettori generali interessati al lavoro organizzativo nella vita domestica e nelle relazioni",
+          "description": "Un racconto personale sul carico di organizzazione della vita domestica e familiare e sulla possibilità di rivedere le responsabilità condivise.",
+          "limit": "È una testimonianza autobiografica, non una guida validata né una prova che un partner finga incapacità. Le soluzioni descritte non sono trasferibili automaticamente a ogni relazione.",
+          "primarySources": [
+            {
+              "label": "Scheda editore dell'edizione cartacea",
+              "url": "https://www.feltrinellieditore.it/opera/ho-scritto-questo-libro-invece-di-divorziare/"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8807091739",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/scritto-divorziare-Cronaca-liberazione-conquiste/dp/8807091739?dib=eyJ2IjoiMSJ9.a0vzdw-Hpi9nHafmgux5jA.drCg58MM9rbKXt945OoDu8O6INaNFbI6X5FPhK1anrY&dib_tag=se&keywords=9788807091735&qid=1795961076&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=3b456bb4b1a41f5a2c8671490e2b2baf&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "lavoro-emotivo", "testId": null, "guideSlug": "lavoro-emotivo", "title": "Lavoro emotivo: significato e contesti", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "red-green-beige-flags", "testId": null, "guideSlug": "red-green-beige-flags", "title": "Red, green e beige flags: significato e limiti", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "doomscrolling", "testId": null, "guideSlug": "doomscrolling", "title": "Doomscrolling: notizie negative e scorrimento continuo", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
