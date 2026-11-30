@@ -92,7 +92,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("presenza-mentale", history("2026-11-26", "2026-11-26")),
             entry("flessibilita-psicologica", history("2026-11-27", "2026-11-27")),
             entry("supporto-sociale-percepito", history("2026-11-28", "2026-11-28")),
-            entry("apprezzamento-corpo", history("2026-11-29", "2026-11-29"))
+            entry("apprezzamento-corpo", history("2026-11-29", "2026-11-29")),
+            entry("motivazione-personale", history("2026-11-30", "2026-11-30"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {

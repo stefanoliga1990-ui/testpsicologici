@@ -107,6 +107,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedPsychologicalFlexibilityInformationTest();
         seedPerceivedSocialSupportInformationTest();
         seedBodyAppreciationInformationTest();
+        seedPersonalGoalMotivationInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5525,7 +5526,86 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Il riconoscimento dell'esperienza corporea è più presente; non misura abilità o prestazione.");
     }
 
+    private void seedPersonalGoalMotivationInformationTest() {
+        String id = "motivazione-personale";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Motivazione personale: perché perseguo questo obiettivo?",
+                "Auto-osservazione informativa",
+                "Esplora interesse, valore personale, condizioni esterne e pressione verso di sé per un obiettivo attuale.",
+                "6 min · 16 domande",
+                "Questionario originale, informativo e non validato per adulti. Scegli mentalmente un solo obiettivo concreto che stai perseguendo adesso e pensa sempre a quello; se non ne hai uno pertinente, puoi interrompere. Le risposte descrivono motivi possibili, non misurano quanto sei motivato/a, la tua capacità o il successo futuro.",
+                version, false, "Motivi riferiti per l'obiettivo", "Risposte nell'area", true, 62)
+                .withSeo("Motivazione personale: test sui motivi di un obiettivo | Spazio Test",
+                        "16 domande originali sui motivi per perseguire un obiettivo attuale; risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando allo stesso obiettivo che stai perseguendo adesso, quanto è vera per te questa frase?")
+                .withAnswerScale("AGREEMENT"));
+
+        saveArea(id, "interesse", "Interesse per il percorso", 1);
+        saveArea(id, "valore", "Valore riconosciuto", 2);
+        saveArea(id, "esterno", "Condizioni e riconoscimenti esterni", 3);
+        saveArea(id, "pressione", "Pressione verso di sé", 4);
+        saveQuestions(id, List.of(
+                q("interesse", "Trovo interessante dedicarmi a questo obiettivo."),
+                q("valore", "Riconosco un valore personale in questo obiettivo."),
+                q("esterno", "Mi aspetto un vantaggio concreto se raggiungo questo obiettivo."),
+                q("pressione", "Mi sentirei in colpa se lasciassi questo obiettivo."),
+                q("interesse", "Mi incuriosisce imparare qualcosa mentre perseguo questo obiettivo."),
+                q("valore", "Questo obiettivo è coerente con una mia priorità attuale."),
+                q("esterno", "Il riconoscimento di altre persone conta tra i miei motivi per questo obiettivo."),
+                q("pressione", "Sento di dover dimostrare qualcosa attraverso questo obiettivo."),
+                q("interesse", "Mi piace almeno una parte del percorso verso questo obiettivo."),
+                q("valore", "Vedo un motivo importante per me nel perseguire questo obiettivo."),
+                q("esterno", "Una richiesta ricevuta da altri influisce sulla mia scelta di perseguire questo obiettivo."),
+                q("pressione", "Mi sento obbligato/a da me stesso/a a continuare questo obiettivo."),
+                q("interesse", "Desidero esplorare aspetti nuovi di questo obiettivo."),
+                q("valore", "Questo obiettivo contribuisce a qualcosa che conta per me."),
+                q("esterno", "Le conseguenze pratiche di fermarmi contano nella mia scelta di continuare."),
+                q("pressione", "Penso che interrompere questo obiettivo sarebbe una delusione personale.")));
+
+        String limits = "Il questionario è originale e non validato: aree, barre e soglie sono editoriali, senza norme, diagnosi o previsioni. "
+                + "Condizioni materiali, cura di altre persone, salute e sicurezza possono influire sui motivi senza definire il tuo valore o la qualità dell'obiettivo. "
+                + "Se l'obiettivo o le pressioni collegate causano sofferenza, puoi parlarne con una persona fidata o un professionista indipendentemente dal profilo; in caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Pochi motivi per questo obiettivo emergono nelle quattro aree",
+                "Le frasi sulle quattro forme di motivo risultano poco rappresentative per l'obiettivo scelto. Questo non esclude motivi personali diversi da quelli chiesti o difficili da nominare ora.",
+                "Forse l'obiettivo è recente, poco definito o dipende da circostanze non esplorate. Considera se il riferimento scelto era pertinente e quali ragioni riconosci nella tua situazione. Poche risposte alte non significano pigrizia o assenza di impegno. " + limits);
+        saveGlobal(id, "MIXED", "Motivi per questo obiettivo variabili tra le aree",
+                "Almeno una forma di motivo risulta in parte rappresentativa e nessuna raggiunge la fascia editoriale più alta. Interesse, valore e pressioni possono comparire in misura diversa.",
+                "Osserva le aree separatamente senza trasformare piccole differenze in una classifica. Le ragioni possono variare con il tempo, i vincoli e le persone coinvolte. Il profilo non stabilisce se continuare o cambiare obiettivo. " + limits);
+        saveGlobal(id, "FOCUSED", "Una o due aree di motivi emergono per questo obiettivo",
+                "Una o due aree risultano più rappresentative per l'obiettivo scelto. Le altre emergono meno nelle risposte e possono comunque contare in situazioni specifiche.",
+                "Leggi i nomi delle aree emerse prima di attribuire un significato al profilo. Interesse e valore non garantiscono risultati, mentre condizioni esterne o pressione non rendono automaticamente sbagliato un obiettivo. Osserva quali ragioni desideri mantenere e quali vincoli possono essere discussi. " + limits);
+        saveGlobal(id, "BROAD", "Più motivi coesistono per questo obiettivo",
+                "Almeno tre aree risultano più rappresentative per l'obiettivo scelto. Le risposte descrivono la coesistenza di diversi motivi, non una quantità superiore di motivazione.",
+                "Interesse, valore e pressioni possono convivere anche per obiettivi necessari. Osserva se queste ragioni persistono nel tempo e se pesano sulle scelte o sulle attività quotidiane, senza dedurre automaticamente conflitto o coerenza. Un profilo ampio non certifica benessere, persistenza o successo futuro. " + limits);
+        saveAreaInsights(id, "interesse",
+                "L'interesse per il percorso compare poco; questo non esclude l'importanza dell'obiettivo.",
+                "L'interesse per il percorso compare in parte nelle risposte.",
+                "L'interesse per il percorso è più presente; non garantisce che ogni passo sia piacevole.");
+        saveAreaInsights(id, "valore",
+                "Il valore personale attribuito all'obiettivo compare poco; non indica il valore della persona.",
+                "Il valore riconosciuto nell'obiettivo compare in parte nelle risposte.",
+                "Il valore riconosciuto nell'obiettivo è più presente; non dimostra che sia sempre perseguibile.");
+        saveAreaInsights(id, "esterno",
+                "Condizioni e riconoscimenti esterni compaiono poco nei motivi riferiti.",
+                "Condizioni e riconoscimenti esterni contano in parte per l'obiettivo scelto.",
+                "Condizioni e riconoscimenti esterni contano di più; possono essere opportunità o vincoli, a seconda del contesto.");
+        saveAreaInsights(id, "pressione",
+                "La pressione verso di sé compare poco nelle frasi proposte; altre fatiche possono restare fuori.",
+                "La pressione verso di sé compare in parte nelle risposte.",
+                "La pressione verso di sé è più presente; può essere utile osservare come incide sulla tua esperienza.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("motivazione-personale", List.of(
+                ref("Italian BREQ-3 validation — Cavicchiolo e colleghi", "https://doi.org/10.3390/ijerph19041937"),
+                ref("Autonomous and controlled goal motivation — Koestner e colleghi", "https://doi.org/10.1111/j.1467-6494.2008.00519.x"),
+                ref("Self-concordance model — Sheldon e Elliot", "https://pubmed.ncbi.nlm.nih.gov/10101878/"),
+                ref("Goal motives systematic review — Sezer e colleghi", "https://doi.org/10.1037/mot0000366"),
+                ref("Origins of self-concordant goals — Milyavskaya e colleghi", "https://doi.org/10.1177/0146167214524445")));
         syncReferences("apprezzamento-corpo", List.of(
                 ref("Italian BAS-2 validation — Casale e colleghi", "https://doi.org/10.1016/j.bodyim.2021.01.005"),
                 ref("Italian Functionality Appreciation Scale — Cerea e colleghi", "https://doi.org/10.1016/j.bodyim.2021.04.007"),

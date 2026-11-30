@@ -6209,6 +6209,42 @@ public class GuideCatalogue {
                             new GuideReference("The Body Appreciation Scale-2: Item refinement and psychometric evaluation — Tylka e Wood-Barcalow", "https://doi.org/10.1016/j.bodyim.2014.09.006", "Studio fondativo pubblicato nel 2015; definisce il costrutto senza fornire validità alle aree o agli item dell'app."),
                             new GuideReference("Body appreciation and its psychological correlates: A systematic review and meta-analysis — Linardon e colleghi", "https://doi.org/10.1016/j.bodyim.2022.07.003", "Revisione del 2022 di 240 articoli, soprattutto trasversali: associazioni di gruppo, non causalità individuale."),
                             new GuideReference("It's all about acceptance: Positive body image for people with spinal cord injury — Bailey e colleghi", "https://doi.org/10.1016/j.bodyim.2015.04.010", "Studio qualitativo del 2015 in un gruppo con lesione midollare; prospettiva inclusiva ma non generalizzabile a tutte le disabilità."))
+            ),
+            new InformationGuide(
+                    "motivazione-personale", "motivazione-personale",
+                    "Motivazione personale",
+                    "Motivazione personale: i motivi per un obiettivo",
+                    "Motivazione personale: guida | Spazio Test",
+                    "Interesse, valore personale, ricompense e pressioni possono coesistere quando si persegue un obiettivo. Come leggere un questionario informativo.",
+                    "La motivazione verso un obiettivo riguarda le ragioni per cui lo perseguiamo, non una qualità fissa della persona. Anche per lo stesso obiettivo possono coesistere interesse, valore e vincoli.",
+                    List.of(
+                            new GuideSection("In breve", "Un obiettivo, motivi diversi", List.of(
+                                    "Per capire i motivi di un'azione è utile riferirsi a un obiettivo concreto della vita attuale. Il medesimo obiettivo può essere interessante, importante e insieme collegato a esigenze pratiche o aspettative altrui.",
+                                    "Le ragioni possono cambiare nel tempo. Nessuna risposta stabilisce se la persona sia motivata, pigra o destinata a riuscire."), List.of()),
+                            new GuideSection("Distinzioni", "Interesse, valore e pressioni", List.of(
+                                    "L'interesse riguarda il coinvolgimento nel percorso. Il valore riconosciuto riguarda ciò che conta personalmente anche se il percorso non piace in ogni momento. Ricompense, richieste e conseguenze pratiche sono condizioni esterne; colpa e obbligo verso di sé sono forme di pressione interna.",
+                                    "La teoria dell'autodeterminazione distingue modi diversi di regolazione, ma le quattro aree del test sono scelte editoriali e non fattori validati. Una ricompensa non rende automaticamente controllato un obiettivo, e un dovere concreto non è una colpa."), List.of()),
+                            new GuideSection("Evidenze", "Che cosa sostengono gli studi", List.of(
+                                    "Una validazione italiana della BREQ-3 ha esaminato 2222 adulti, ma riguarda la motivazione all'esercizio fisico. Non fornisce una struttura o norme per qualsiasi obiettivo personale.",
+                                    "Studi su obiettivi personali e una revisione recente distinguono ragioni autonome e controllate, ma descrivono associazioni di gruppo. Non possono predire il progresso di chi compila né validare gli item di Spazio Test. La ricerca italiana specifica sugli obiettivi personali generali è insufficiente per trasferire interpretazioni di altre scale."), List.of()),
+                            new GuideSection("Contesti", "Responsabilità e vincoli contano", List.of(
+                                    "Lavoro, cura, denaro, salute e sicurezza possono rendere un obiettivo necessario anche quando suscita poco interesse. Una risposta alta alle condizioni esterne non è automaticamente un segnale negativo.",
+                                    "Anche la possibilità di scegliere, fermarsi o modificare un obiettivo varia con risorse e relazioni. Il questionario non conosce queste circostanze e non dice quale decisione prendere."), List.of()),
+                            new GuideSection("Leggere i risultati", "Quattro aree separate", List.of(
+                                    "Le sedici frasi chiedono quanto sembrano vere per lo stesso obiettivo attuale. Le barre descrivono ciascuna area: non esiste un totale interpretabile né una sottrazione fra motivi buoni e cattivi.",
+                                    "Le fasce sono editoriali e non misurano una quantità di motivazione. Questo test riguarda il perché; quello sulla speranza orientata agli obiettivi riguarda percorsi e slancio, quello sull'autoefficacia percepita riguarda il sentirsi in grado di agire."), List.of()),
+                            new GuideSection("Supporto", "Quando cercare confronto", List.of(
+                                    "Se l'obiettivo o le pressioni associate causano sofferenza, puoi confrontarti con una persona fidata o un professionista indipendentemente dalle risposte. Anche discutere condizioni materiali o richieste altrui può essere utile senza attribuirsi un difetto personale.",
+                                    "Il test non valuta urgenze; in caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato sui motivi riferiti per un obiettivo attuale; nessuna misura della motivazione generale.",
+                    "La guida distingue interesse, valore e pressioni e chiarisce perché gli studi di altri domini non validano il test originale.",
+                    List.of(
+                            new GuideReference("The Psychometric Properties of the Behavioural Regulation in Exercise Questionnaire (BREQ-3): Italian Context — Cavicchiolo e colleghi", "https://doi.org/10.3390/ijerph19041937", "Validazione italiana del 2022 su 2222 adulti relativa all'esercizio fisico; nessuna norma trasferibile a obiettivi generali."),
+                            new GuideReference("Autonomous Motivation, Controlled Motivation, and Goal Progress — Koestner e colleghi", "https://doi.org/10.1111/j.1467-6494.2008.00519.x", "Tre studi e meta-analisi del 2008 su motivi distinti per obiettivi personali; campioni nordamericani e nessuna previsione individuale."),
+                            new GuideReference("Goal Striving, Need Satisfaction, and Longitudinal Well-Being — Sheldon e Elliot", "https://pubmed.ncbi.nlm.nih.gov/10101878/", "Studio fondativo longitudinale del 1999 sulla concordanza di interessi e valori con obiettivi; non valida le aree dell'app."),
+                            new GuideReference("Goal Motives, Goal-Regulatory Processes, Psychological Needs, and Well-Being — Sezer e colleghi", "https://doi.org/10.1037/mot0000366", "Revisione sistematica e meta-analisi pubblicata nel 2025 sui motivi degli obiettivi; domini eterogenei e nessuna causalità individuale."),
+                            new GuideReference("Where Do Self-Concordant Goals Come From? — Milyavskaya e colleghi", "https://doi.org/10.1177/0146167214524445", "Studi del 2014 sulle ragioni autonome e controllate di obiettivi personali; non costituiscono adattamento italiano."))
             )
     );
 

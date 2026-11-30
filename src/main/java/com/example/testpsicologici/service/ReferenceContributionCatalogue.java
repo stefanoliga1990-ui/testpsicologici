@@ -588,7 +588,17 @@ public class ReferenceContributionCatalogue {
             entry("https://doi.org/10.1037/0022-3514.46.6.1349",
                     "Revisione della scala di auto-monitoraggio consultata per distinguere segnali sociali e modifica espressiva; item e fattori non sono trasferiti."),
             entry("https://doi.org/10.1037/h0037039",
-                    "Lavoro fondativo consultato per l'auto-presentazione sensibile al contesto; non implica che adattarsi sia inautentico né convalida questo test."));
+                    "Lavoro fondativo consultato per l'auto-presentazione sensibile al contesto; non implica che adattarsi sia inautentico né convalida questo test."),
+            entry("https://doi.org/10.3390/ijerph19041937",
+                    "Validazione italiana della BREQ-3 nell'esercizio fisico: distingue regolazioni motivazionali ma non offre norme per obiettivi generali né valida i nuovi item."),
+            entry("https://doi.org/10.1111/j.1467-6494.2008.00519.x",
+                    "Tre studi e meta-analisi sui motivi autonomi e controllati negli obiettivi personali; associazioni di gruppo senza previsione individuale."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/10101878/",
+                    "Studio longitudinale fondativo sulla concordanza dei motivi con gli obiettivi; non valida le quattro aree editoriali dell'app."),
+            entry("https://doi.org/10.1037/mot0000366",
+                    "Revisione sistematica e meta-analisi sui motivi degli obiettivi e gli esiti associati; eterogeneità dei domini e nessuna causalità individuale."),
+            entry("https://doi.org/10.1177/0146167214524445",
+                    "Studi sugli antecedenti delle ragioni autonome e controllate per obiettivi personali; campioni non italiani e nessuna proprietà trasferita."));
 
     public String findByUrl(String url) {
         return CONTRIBUTIONS.getOrDefault(url, DEFAULT_CONTRIBUTION);

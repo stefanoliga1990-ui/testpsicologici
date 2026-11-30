@@ -78,6 +78,7 @@ public class TopicClusterCatalogue {
                             "camaleonte-sociale",
                             "autosabotaggio",
                             "autoefficacia-percepita",
+                            "motivazione-personale",
                             "fomo"
                     )),
             new TopicCluster(
@@ -200,6 +201,14 @@ public class TopicClusterCatalogue {
         }
         if ("apprezzamento-corpo".equals(testId)) {
             return List.of("autocompassione", "presenza-mentale", "soddisfazione-vita")
+                    .stream().limit(maximum).toList();
+        }
+        if ("autoefficacia-percepita".equals(testId)) {
+            return List.of("fomo", "autosabotaggio", "autostima")
+                    .stream().limit(maximum).toList();
+        }
+        if ("motivazione-personale".equals(testId)) {
+            return List.of("autoefficacia-percepita", "autosabotaggio", "perfezionismo")
                     .stream().limit(maximum).toList();
         }
         return findByTestId(testId)

@@ -77,7 +77,8 @@ class SourceQualityAuditTest {
             Map.entry("presenza-mentale", "s12671-013-0270-2"),
             Map.entry("flessibilita-psicologica", "jcbs.2021.05.007"),
             Map.entry("supporto-sociale-percepito", "10.1482/38446"),
-            Map.entry("apprezzamento-corpo", "bodyim.2021.01.005")
+            Map.entry("apprezzamento-corpo", "bodyim.2021.01.005"),
+            Map.entry("motivazione-personale", "ijerph19041937")
     );
 
     @Autowired
@@ -88,7 +89,7 @@ class SourceQualityAuditTest {
 
     @Test
     void everyQuestionnaireHasTraceableSourcesAndDocumentedContextualEvidence() {
-        assertThat(testCatalogue.findAll()).hasSize(61).allSatisfy(test -> {
+        assertThat(testCatalogue.findAll()).hasSize(62).allSatisfy(test -> {
             assertThat(test.references()).hasSizeGreaterThanOrEqualTo(3);
             assertThat(test.references()).extracting(TestReference::url)
                     .allMatch(url -> url.startsWith("https://"))
@@ -102,7 +103,7 @@ class SourceQualityAuditTest {
 
     @Test
     void everyGuideHasTraceableSpecificSourcesAndNoThirdPartyScientificCopies() {
-        assertThat(guideCatalogue.findAll()).hasSize(81).allSatisfy(guide -> {
+        assertThat(guideCatalogue.findAll()).hasSize(82).allSatisfy(guide -> {
             assertThat(guide.references()).hasSizeGreaterThanOrEqualTo(3);
             assertThat(guide.references()).extracting(GuideReference::url)
                     .allMatch(url -> url.startsWith("https://"))
