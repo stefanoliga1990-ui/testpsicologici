@@ -1018,6 +1018,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("lavoro-emotivo", List.of(
+                    new RecommendedReading(
+                            "Lavoro emozionale e struttura sociale",
+                            "Arlie Russell Hochschild",
+                            "Il saggio introduce una lettura sociologica delle emozioni e del modo in cui le aspettative sociali influenzano ciò che si prova e si mostra.",
+                            "È un saggio teorico, non una scala per stimare il carico emotivo personale. Non descrive da solo tutte le professioni o le relazioni contemporanee.",
+                            "https://www.amazon.it/-/en/Lavoro-emozionale-struttura-sociale-Hochschild/dp/886677278X?dib=eyJ2IjoiMSJ9.l2f43UmCPAbbbQguf5-aYQ.g7JkCCu2SCycPtLV4J9b8Vq9VKv3RB0-9uKFvw2xJeI&dib_tag=se&keywords=9788866772781&qid=1796047307&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=a2ccaef3d6a84ef43a66ead2becac0d2&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Per amore o per denaro. La commercializzazione della vita intima",
+                            "Arlie Russell Hochschild",
+                            "Un'analisi del rapporto tra sentimenti, cura e logiche commerciali nella vita quotidiana, con una sezione dedicata al lavoro sui sentimenti.",
+                            "Il volume si concentra soprattutto sulla vita intima; non è una guida per valutare tutte le richieste emotive del lavoro retribuito, né misura una singola relazione.",
+                            "https://www.amazon.it/-/en/amore-denaro-commercializzazione-della-intima/dp/8815254455?dib=eyJ2IjoiMSJ9.5k8r_xnJTnAL5qhw5wvhaQ.oRnDMXEFUEPheRXLQ4x8fWopxpIcRDGDfIt51Ciyy9E&dib_tag=se&keywords=9788815254450&qid=1796047352&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=bc29c3fb3b724839c6d25e2260fb52a1&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",

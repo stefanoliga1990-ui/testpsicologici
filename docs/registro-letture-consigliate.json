@@ -3569,7 +3569,69 @@
         }
       ]
     },
-    { "topicId": "lavoro-emotivo", "testId": null, "guideSlug": "lavoro-emotivo", "title": "Lavoro emotivo: significato e contesti", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "lavoro-emotivo",
+      "testId": null,
+      "guideSlug": "lavoro-emotivo",
+      "title": "Lavoro emotivo: significato e contesti",
+      "contentMode": "GUIDE_ONLY",
+      "fallbackTopics": [
+        "sociologia delle emozioni",
+        "lavoro sui sentimenti nella vita intima"
+      ],
+      "fallbackRationale": "Il saggio di Hochschild presenta la cornice sociologica da cui deriva la distinzione tra lavoro sulle emozioni e richieste emotive di un ruolo professionale. Per amore o per denaro amplia lo sguardo alla vita intima e alla commercializzazione della cura: è pertinente alla sezione sulle relazioni, ma non è un manuale sul lavoro emotivo in ogni professione. Nessuno dei due testi misura il carico emotivo individuale.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Lavoro emozionale e struttura sociale",
+          "subtitle": null,
+          "placeholderCover": true,
+          "authors": ["Arlie Russell Hochschild"],
+          "publisher": "Armando Editore",
+          "isbn13": "9788866772781",
+          "publicationYear": 2013,
+          "format": "brossura",
+          "editorialRole": "Saggio sociologico fondativo sul lavoro sulle emozioni e sulle aspettative sociali che le orientano",
+          "audience": "Lettori interessati a comprendere la cornice teorica del lavoro emotivo nel lavoro e nelle relazioni",
+          "description": "Il saggio introduce una lettura sociologica delle emozioni e del modo in cui le aspettative sociali influenzano ciò che si prova e si mostra.",
+          "limit": "È un saggio teorico, non una scala per stimare il carico emotivo personale. Non descrive da solo tutte le professioni o le relazioni contemporanee.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea", "url": "https://www.armandoeditore.it/catalogo/lavoro-emozionale-e-struttura-sociale/"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "886677278X",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Lavoro-emozionale-struttura-sociale-Hochschild/dp/886677278X?dib=eyJ2IjoiMSJ9.l2f43UmCPAbbbQguf5-aYQ.g7JkCCu2SCycPtLV4J9b8Vq9VKv3RB0-9uKFvw2xJeI&dib_tag=se&keywords=9788866772781&qid=1796047307&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=a2ccaef3d6a84ef43a66ead2becac0d2&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Per amore o per denaro",
+          "subtitle": "La commercializzazione della vita intima",
+          "placeholderCover": true,
+          "authors": ["Arlie Russell Hochschild"],
+          "publisher": "il Mulino",
+          "isbn13": "9788815254450",
+          "publicationYear": 2015,
+          "format": "brossura",
+          "editorialRole": "Saggio sociologico sulle emozioni, la cura e la commercializzazione della vita intima",
+          "audience": "Lettori interessati al lavoro sui sentimenti e alle aspettative di cura nelle relazioni",
+          "description": "Un'analisi del rapporto tra sentimenti, cura e logiche commerciali nella vita quotidiana, con una sezione dedicata al lavoro sui sentimenti.",
+          "limit": "Il volume si concentra soprattutto sulla vita intima; non è una guida per valutare tutte le richieste emotive del lavoro retribuito, né misura una singola relazione.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea", "url": "https://www.mulino.it/isbn/9788815254450"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8815254455",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/amore-denaro-commercializzazione-della-intima/dp/8815254455?dib=eyJ2IjoiMSJ9.5k8r_xnJTnAL5qhw5wvhaQ.oRnDMXEFUEPheRXLQ4x8fWopxpIcRDGDfIt51Ciyy9E&dib_tag=se&keywords=9788815254450&qid=1796047352&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=bc29c3fb3b724839c6d25e2260fb52a1&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "red-green-beige-flags", "testId": null, "guideSlug": "red-green-beige-flags", "title": "Red, green e beige flags: significato e limiti", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "doomscrolling", "testId": null, "guideSlug": "doomscrolling", "title": "Doomscrolling: notizie negative e scorrimento continuo", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "triade-oscura", "testId": null, "guideSlug": "triade-oscura", "title": "Triade oscura: narcisismo, machiavellismo e psicopatia", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
