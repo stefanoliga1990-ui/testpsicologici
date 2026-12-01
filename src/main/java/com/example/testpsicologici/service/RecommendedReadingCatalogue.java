@@ -1036,6 +1036,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("red-green-beige-flags", List.of(
+                    new RecommendedReading(
+                            "Non è normale. Se è violenza non è amore. È reato",
+                            "Cathy La Torre",
+                            "Un testo pratico che descrive forme concrete di violenza, le possibili tutele legali e i canali a cui rivolgersi.",
+                            "Tratta comportamenti di violenza, non offre una lista predittiva di red flags né valuta la sicurezza di una singola relazione. Le indicazioni legali richiedono verifica aggiornata e contestuale.",
+                            "https://www.amazon.it/-/en/Non-normale-violenza-amore-reato/dp/8807730685?dib=eyJ2IjoiMSJ9.F1o_-XCoQjY34MKayxL68g.ZzovZb9FZJ0B9kwaWXY_F2DHstexaEMJcyvRpWID1iw&dib_tag=se&keywords=9788807730689&qid=1796133746&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=01369647932c0be998ef09243103cb11&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "D'amore e non d'accordo. Quando litigare rafforza la coppia",
+                            "John M. Gottman e Julie Schwartz Gottman",
+                            "Il volume propone esempi ed esercizi per osservare come una coppia affronta il disaccordo e comunica durante i conflitti.",
+                            "Si concentra sulla coppia e sul conflitto, non definisce green flags né garantisce la qualità di una relazione. In presenza di paura, minacce o coercizione, gli esercizi di confronto non sostituiscono il sostegno alla sicurezza.",
+                            "https://www.amazon.it/-/en/Damore-daccordo-Quando-litigare-rafforza/dp/8832857170?dib=eyJ2IjoiMSJ9.Jze9yZztHGbBAkPhIOiOEg.atP9rW19a8pwlVNNeUYOs4DmEse43vQFRxxkrfiR63Y&dib_tag=se&keywords=9788832857177&qid=1796133776&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=ff007ee0e9527b2c3d863a146b5923e3&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",
