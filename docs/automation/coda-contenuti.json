@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -822,25 +822,25 @@
     {
       "order": 55,
       "slug": "coinvolgimento-lavoro",
-      "workingTitle": "Coinvolgimento nel lavoro — Quanto mi sento coinvolto/a in ciò che faccio?",
+      "workingTitle": "Coinvolgimento nel lavoro: come vivo energia, interesse e attenzione?",
       "sourceTopic": "Coinvolgimento nel lavoro",
       "sourceDescription": "Energia, dedizione e coinvolgimento percepiti nell'attività lavorativa.",
       "contentMode": "TEST_AND_GUIDE",
       "categoryHint": "Lavoro, studio e stress",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 3,
+        "itemCount": 12,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
         "notes": "Destinatari adulti che lavorano; distinguere engagement, burnout, flow e lavoro eccessivo; non trasferire il modello allo studio senza evidenze."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-01T13:17:22+01:00",
+        "completedAt": "2026-12-01T13:17:22+01:00",
+        "commitHash": "bab3466dbea56979762a4302ff3ebdd0bb536ba1",
         "blockReason": null
       }
     },
