@@ -598,7 +598,21 @@ public class ReferenceContributionCatalogue {
             entry("https://doi.org/10.1037/mot0000366",
                     "Revisione sistematica e meta-analisi sui motivi degli obiettivi e gli esiti associati; eterogeneità dei domini e nessuna causalità individuale."),
             entry("https://doi.org/10.1177/0146167214524445",
-                    "Studi sugli antecedenti delle ragioni autonome e controllate per obiettivi personali; campioni non italiani e nessuna proprietà trasferita."));
+                    "Studi sugli antecedenti delle ragioni autonome e controllate per obiettivi personali; campioni non italiani e nessuna proprietà trasferita."),
+            entry("https://doi.org/10.1027/1015-5759/a000020",
+                    "Validazione italiana della UWES-9 su impiegati italiani e olandesi: struttura del costrutto, nessuna validità o norma trasferita agli item originali."),
+            entry("https://doi.org/10.1285/i20705948v13n3p589",
+                    "Studio italiano-canadese trasversale sul coinvolgimento e il lavoro compulsivo; i due costrutti restano distinti, senza classificazioni individuali."),
+            entry("https://doi.org/10.1177/0013164405282471",
+                    "Sviluppo internazionale della UWES-9 in dieci Paesi; non valida le aree o i punteggi del questionario originale."),
+            entry("https://doi.org/10.1037/a0024392",
+                    "Studio olandese trasversale sulla possibile coesistenza di coinvolgimento e lavoro compulsivo; nessuna inferenza causale."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/20836586/",
+                    "Meta-analisi sulle associazioni tra richieste, risorse, coinvolgimento e burnout; risultati di gruppo, non spiegazioni individuali."),
+            entry("https://doi.org/10.1146/annurev-orgpsych-020924-064233",
+                    "Revisione del 2026 sul coinvolgimento nel lavoro e i suoi contesti; non è una validazione del test dell'app."),
+            entry("https://doi.org/10.1016/j.jvb.2007.11.007",
+                    "Studio sul flow lavorativo, usato solo per distinguere l'immersione episodica dal coinvolgimento nel lavoro riferito nel tempo."));
 
     public String findByUrl(String url) {
         return CONTRIBUTIONS.getOrDefault(url, DEFAULT_CONTRIBUTION);

@@ -80,7 +80,8 @@ class PsychometricStructureTest {
             Map.entry("flessibilita-psicologica", "flessibilità psicologica"),
             Map.entry("supporto-sociale-percepito", "supporto sociale percepito"),
             Map.entry("apprezzamento-corpo", "apprezzamento del corpo"),
-            Map.entry("motivazione-personale", "motivi"));
+            Map.entry("motivazione-personale", "motivi"),
+            Map.entry("coinvolgimento-lavoro", "coinvolgimento nel lavoro"));
 
     @Autowired
     private TestCatalogue catalogue;
@@ -90,7 +91,7 @@ class PsychometricStructureTest {
 
     @Test
     void everyQuestionnaireHasACompleteBalancedAndInterleavedBlueprint() {
-        assertThat(catalogue.findAll()).hasSize(62).allSatisfy(test -> {
+        assertThat(catalogue.findAll()).hasSize(63).allSatisfy(test -> {
             assertThat(new HashSet<>(test.questions())).hasSize(test.questions().size());
 
             if ("ACE_EXPOSURE".equals(test.scoringModel())) {
@@ -134,6 +135,15 @@ class PsychometricStructureTest {
                 assertThat(test.answerScale()).isEqualTo("AGREEMENT");
                 assertThat(test.areas()).extracting(area -> area.code())
                         .containsExactly("ascolto", "orientamento", "pratico");
+                test.areas().forEach(area -> assertThat(test.questions())
+                        .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(4));
+            } else if ("coinvolgimento-lavoro".equals(test.id())) {
+                assertThat(test.version()).isEqualTo("1.0");
+                assertThat(test.questions()).hasSize(12);
+                assertThat(test.responseInstruction()).contains("ultime quattro settimane", "frequenza");
+                assertThat(test.answerScale()).isEqualTo("FREQUENCY");
+                assertThat(test.areas()).extracting(area -> area.code())
+                        .containsExactly("energia", "dedizione", "attenzione");
                 test.areas().forEach(area -> assertThat(test.questions())
                         .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(4));
             } else if ("motivazione-personale".equals(test.id())) {
@@ -509,6 +519,11 @@ class PsychometricStructureTest {
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("supporto sociale percepito variabile");
                 assertThat(profiles.get(2).general().title()).containsIgnoringCase("supporto sociale percepito emerge");
                 assertThat(profiles.get(3).general().title()).containsIgnoringCase("supporto sociale percepito emergono");
+            } else if ("coinvolgimento-lavoro".equals(test.id())) {
+                assertThat(profiles.get(0).general().title()).containsIgnoringCase("poco riferito");
+                assertThat(profiles.get(1).general().title()).containsIgnoringCase("varia");
+                assertThat(profiles.get(2).general().title()).containsIgnoringCase("un'area");
+                assertThat(profiles.get(3).general().title()).containsIgnoringCase("più aree");
             } else if ("motivazione-personale".equals(test.id())) {
                 assertThat(profiles.get(0).general().title()).containsIgnoringCase("pochi motivi");
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("variabili");

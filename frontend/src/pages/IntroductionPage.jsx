@@ -20,6 +20,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isPerceivedSocialSupport = test.id === 'supporto-sociale-percepito';
   const isBodyAppreciation = test.id === 'apprezzamento-corpo';
   const isPersonalGoalMotivation = test.id === 'motivazione-personale';
+  const isWorkEngagement = test.id === 'coinvolgimento-lavoro';
   const attachmentStyles = [
     'Orientamento sicuro',
     'Orientamento ansioso-preoccupato',
@@ -60,6 +61,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
           <h2>Che cosa esplora questo questionario</h2>
           <p>{isPerceivedSocialSupport
             ? 'Le tre aree descrivono quanto ascolto, confronto e aiuto pratico sembrano accessibili nella rete attuale. Non valutano il numero o la qualità delle relazioni.'
+            : isWorkEngagement
+            ? 'Le tre aree descrivono energia, interesse e attenzione riferiti alle ultime quattro settimane lavorate. Non misurano prestazione, burnout o disponibilità a lavorare senza pause.'
             : isPersonalGoalMotivation
             ? 'Le quattro aree descrivono motivi riferiti a un solo obiettivo attuale. Non misurano quanta motivazione hai né definiscono la qualità della persona.'
             : isBodyAppreciation
@@ -92,6 +95,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
               : 'Per ogni affermazione indicherai una frequenza da “Mai” a “Quasi sempre”, riferita al periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'}</p></Card>
           <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isPerceivedSocialSupport
             ? 'Il risultato descrive tre forme di supporto percepito, senza un totale interpretabile. Le barre sono editoriali: non garantiscono aiuto futuro e non misurano solitudine o salute mentale.'
+            : isWorkEngagement
+            ? 'Il risultato descrive tre esperienze riferite nel lavoro, senza un totale interpretabile. Le barre e le fasce sono editoriali: non certificano rendimento, salute o assenza di fatica.'
             : isPersonalGoalMotivation
             ? 'Il risultato descrive quattro forme di motivo senza un totale interpretabile. Le barre e le fasce sono editoriali, non previsioni di successo o giudizi sull’obiettivo.'
             : isBodyAppreciation

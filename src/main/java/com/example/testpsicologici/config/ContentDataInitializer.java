@@ -108,6 +108,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedPerceivedSocialSupportInformationTest();
         seedBodyAppreciationInformationTest();
         seedPersonalGoalMotivationInformationTest();
+        seedWorkEngagementInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5599,7 +5600,80 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "La pressione verso di sé è più presente; può essere utile osservare come incide sulla tua esperienza.");
     }
 
+    private void seedWorkEngagementInformationTest() {
+        String id = "coinvolgimento-lavoro";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Coinvolgimento nel lavoro: come vivo energia, interesse e attenzione?",
+                "Auto-osservazione informativa",
+                "Esplora energia nel compito, dedizione e attenzione immersa nelle ultime quattro settimane lavorate.",
+                "5 min · 12 domande",
+                "Questionario originale, informativo e non validato per adulti che hanno lavorato nelle ultime quattro settimane. Se hai più impieghi, pensa sempre a quello a cui hai dedicato più tempo; se non hai lavorato nel periodo, il questionario non è pertinente. Le risposte non misurano prestazione, burnout, dipendenza dal lavoro o valore personale.",
+                version, false, "Coinvolgimento riferito nel lavoro", "Risposte nell'area", true, 63)
+                .withSeo("Coinvolgimento nel lavoro: test informativo | Spazio Test",
+                        "12 domande originali su energia, dedizione e attenzione nel lavoro. Risultati descrittivi non validati, senza valutare prestazione o burnout.")
+                .withResponseInstruction("Nelle ultime quattro settimane in cui hai lavorato, con quale frequenza ti è capitato?")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "energia", "Energia nel lavoro", 1);
+        saveArea(id, "dedizione", "Interesse e valore del lavoro", 2);
+        saveArea(id, "attenzione", "Attenzione nel compito", 3);
+        saveQuestions(id, List.of(
+                q("energia", "Ho sentito energia mentre svolgevo un compito di lavoro."),
+                q("dedizione", "Ho riconosciuto uno scopo in un'attività del mio lavoro."),
+                q("attenzione", "Mi sono concentrato/a su un compito lavorativo."),
+                q("energia", "Ho iniziato un'attività lavorativa con slancio."),
+                q("dedizione", "Ho provato interesse per un'attività del mio lavoro."),
+                q("attenzione", "Mi sono sentito/a immerso/a nell'attività che svolgevo."),
+                q("energia", "Ho mantenuto energia durante un compito impegnativo."),
+                q("dedizione", "Ho desiderato contribuire al risultato di un'attività lavorativa."),
+                q("attenzione", "Ho seguito con attenzione i passaggi di una mansione."),
+                q("energia", "Ho sentito energia anche verso la fine di una sessione di lavoro."),
+                q("dedizione", "Ho considerato importante il mio contributo in un compito di lavoro."),
+                q("attenzione", "Ho mantenuto il filo di un'attività lavorativa per un periodo continuativo.")));
+
+        String limits = "Il questionario è originale e non validato: aree, barre e soglie sono editoriali, senza norme, diagnosi o valutazioni della prestazione. "
+                + "Carichi, turni, risorse, salute e condizioni fuori dal lavoro possono incidere sulle risposte; il risultato non stabilisce cause, idoneità o successo professionale. "
+                + "Se la fatica o il disagio persistono o interferiscono con la vita, considera un confronto con il medico o un professionista della salute mentale indipendentemente dal profilo; in caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Il coinvolgimento nel lavoro è poco riferito nelle tre aree",
+                "Nelle ultime quattro settimane hai riferito poche occasioni di energia, dedizione e attenzione immersa nel lavoro. Questo non esclude singoli momenti di interesse o risorse che le domande non hanno esplorato.",
+                "Può essere utile osservare se mansioni, orari o condizioni del periodo hanno limitato le occasioni di coinvolgimento. Un profilo contenuto non equivale a pigrizia, scarsa competenza o burnout. Nota eventuali esperienze circoscritte e il loro contesto. " + limits);
+        saveGlobal(id, "MIXED", "Il coinvolgimento nel lavoro varia tra le tre aree",
+                "Almeno un'area compare con frequenza intermedia, mentre nessuna raggiunge la fascia editoriale più alta. Energia, interesse e attenzione possono distribuirsi in modo diverso tra i compiti.",
+                "Osserva quali aspetti cambiano fra mansioni, giorni e richieste. Piccole differenze tra barre non definiscono una causa né una classifica di capacità. Il profilo descrive le risposte attuali, non una caratteristica fissa del lavoratore. " + limits);
+        saveGlobal(id, "FOCUSED", "Il coinvolgimento nel lavoro emerge in un'area",
+                "Una delle tre aree raccoglie risposte più frequenti; le altre emergono meno nel periodo considerato. La scheda dell'area aiuta a capire se si tratta soprattutto di energia, dedizione o attenzione nel compito.",
+                "Una sola area più presente non descrive tutto il rapporto con il lavoro. Considera se il contesto offre occasioni diverse per esprimere gli altri aspetti e se la situazione cambia nel tempo. L'area emergente non certifica rendimento, benessere o assenza di fatica. " + limits);
+        saveGlobal(id, "BROAD", "Il coinvolgimento nel lavoro emerge in più aree",
+                "Almeno due delle tre aree raccolgono risposte più frequenti nelle ultime quattro settimane lavorate. Questo descrive un coinvolgimento riferito più ampio, senza stabilire che sia continuo o privo di costi.",
+                "Osserva quanto queste esperienze persistono e se ore, richieste o difficoltà a staccare interferiscono con recupero e vita fuori dal lavoro. Il coinvolgimento può coesistere con stanchezza o pressioni: non è l'opposto automatico del burnout. Un profilo ampio non certifica salute o prestazione. " + limits);
+        saveAreaInsights(id, "energia",
+                "Hai riferito poche occasioni di energia nel compito; orari e carichi possono incidere.",
+                "Hai riferito energia nel lavoro in alcune occasioni.",
+                "Hai riferito energia nel lavoro con più frequenza; questo non esclude stanchezza o bisogno di recupero.");
+        saveAreaInsights(id, "dedizione",
+                "Interesse e valore attribuiti ai compiti emergono poco; non definiscono il valore del tuo lavoro o della tua persona.",
+                "Interesse e valore attribuiti ai compiti emergono in alcune occasioni.",
+                "Interesse e valore attribuiti ai compiti emergono più spesso; non indicano lealtà dovuta o obbligo di lavorare di più.");
+        saveAreaInsights(id, "attenzione",
+                "Hai riferito poche occasioni di attenzione immersa; interruzioni e condizioni del lavoro possono incidere.",
+                "Hai riferito attenzione immersa in alcune attività lavorative.",
+                "Hai riferito attenzione immersa più spesso; non certifica flow o qualità oggettiva del lavoro.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("coinvolgimento-lavoro", List.of(
+                ref("Italian UWES-9 validation — Balducci, Fraccaroli e Schaufeli", "https://doi.org/10.1027/1015-5759/a000020"),
+                ref("Italian and Canadian work engagement study — Lo Presti e colleghi", "https://doi.org/10.1285/i20705948v13n3p589"),
+                ref("Cross-national UWES-9 study — Schaufeli e colleghi", "https://doi.org/10.1177/0013164405282471"),
+                ref("Work engagement review — Hakanen e Kaltiainen", "https://doi.org/10.1146/annurev-orgpsych-020924-064233"),
+                ref("Workaholism and engagement — van Beek e colleghi", "https://doi.org/10.1037/a0024392"),
+                ref("Job demands and resources meta-analysis — Crawford e colleghi", "https://pubmed.ncbi.nlm.nih.gov/20836586/"),
+                ref("Flow inventory — Bakker", "https://doi.org/10.1016/j.jvb.2007.11.007"),
+                ref("Burn-out classification — World Health Organization", "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon")));
         syncReferences("motivazione-personale", List.of(
                 ref("Italian BREQ-3 validation — Cavicchiolo e colleghi", "https://doi.org/10.3390/ijerph19041937"),
                 ref("Autonomous and controlled goal motivation — Koestner e colleghi", "https://doi.org/10.1111/j.1467-6494.2008.00519.x"),

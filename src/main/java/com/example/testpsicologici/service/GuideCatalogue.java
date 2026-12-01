@@ -6245,6 +6245,45 @@ public class GuideCatalogue {
                             new GuideReference("Goal Striving, Need Satisfaction, and Longitudinal Well-Being — Sheldon e Elliot", "https://pubmed.ncbi.nlm.nih.gov/10101878/", "Studio fondativo longitudinale del 1999 sulla concordanza di interessi e valori con obiettivi; non valida le aree dell'app."),
                             new GuideReference("Goal Motives, Goal-Regulatory Processes, Psychological Needs, and Well-Being — Sezer e colleghi", "https://doi.org/10.1037/mot0000366", "Revisione sistematica e meta-analisi pubblicata nel 2025 sui motivi degli obiettivi; domini eterogenei e nessuna causalità individuale."),
                             new GuideReference("Where Do Self-Concordant Goals Come From? — Milyavskaya e colleghi", "https://doi.org/10.1177/0146167214524445", "Studi del 2014 sulle ragioni autonome e controllate di obiettivi personali; non costituiscono adattamento italiano."))
+            ),
+            new InformationGuide(
+                    "coinvolgimento-lavoro", "coinvolgimento-lavoro",
+                    "Coinvolgimento nel lavoro",
+                    "Coinvolgimento nel lavoro: energia, dedizione e attenzione",
+                    "Coinvolgimento nel lavoro: guida | Spazio Test",
+                    "Che cosa significa sentirsi coinvolti nel lavoro, quali fattori possono accompagnarlo e come leggere un questionario informativo.",
+                    "Il coinvolgimento nel lavoro descrive esperienze di energia, dedizione e assorbimento durante l'attività lavorativa. Non coincide con il numero di ore, con la prestazione o con il valore di una persona.",
+                    List.of(
+                            new GuideSection("In breve", "Che cosa significa coinvolgimento nel lavoro", List.of(
+                                    "La ricerca sul work engagement distingue vigore, dedizione e assorbimento. Nel nostro questionario queste idee orientano tre aree editoriali: energia nel compito, interesse e valore del lavoro, attenzione durante l'attività.",
+                                    "Le esperienze possono cambiare tra compiti, giornate e periodi della vita lavorativa. Essere coinvolti non impone di amare ogni mansione o di sacrificare pause e vita personale."), List.of()),
+                            new GuideSection("Evidenze italiane ed europee", "Che cosa mostrano gli studi", List.of(
+                                    "Una validazione della UWES-9 ha esaminato 668 impiegati italiani e 2213 olandesi: la struttura studiata riguarda quella scala e quei campioni. L'invarianza metrica è stata sostenuta, quella scalare no; il confronto diretto dei livelli tra Paesi richiede cautela.",
+                                    "Uno studio su lavoratori italiani e canadesi ha distinto coinvolgimento e lavoro compulsivo. Queste evidenze non validano le dodici frasi originali di Spazio Test e non forniscono norme per tutti i lavori italiani."), List.of()),
+                            new GuideSection("Contesto lavorativo", "Le condizioni contano", List.of(
+                                    "Richieste, risorse, autonomia, turni, salute, interruzioni e possibilità di recupero possono accompagnare le risposte. Le associazioni osservate nei gruppi non permettono di attribuire una causa alla situazione di una singola persona.",
+                                    "Un periodo con energia riferita più bassa non dimostra scarso impegno. Al contrario, molte ore o disponibilità continua non dimostrano maggiore coinvolgimento."), List.of()),
+                            new GuideSection("Distinzioni", "Burnout, flow e lavoro eccessivo", List.of(
+                                    "Il burnout è descritto dall'OMS come fenomeno occupazionale legato allo stress cronico lavorativo non gestito; non può essere stabilito da questo test. Coinvolgimento e fatica possono coesistere e meritano attenzione separata.",
+                                    "Il flow riguarda episodi di immersione in un'attività, anche fuori dal lavoro. Il lavoro compulsivo riguarda un altro modello: difficoltà a staccare e ore eccessive non sono indicatori positivi in queste domande."), List.of()),
+                            new GuideSection("Leggere i risultati", "Tre aree senza totale", List.of(
+                                    "Le dodici frasi si riferiscono alle ultime quattro settimane lavorate. Se non hai lavorato in quel periodo, il questionario non è pertinente; con più impieghi considera sempre quello a cui hai dedicato più tempo.",
+                                    "Le tre barre descrivono frequenze riferite e restano nell'ordine energia, dedizione, attenzione. Le fasce sono editoriali, non norme o percentili; nessun totale indica quanto sei un buon lavoratore o quale sia la tua salute."), List.of()),
+                            new GuideSection("Supporto", "Quando confrontarsi", List.of(
+                                    "Se il lavoro comporta fatica persistente, sofferenza o interferenze nella vita quotidiana, puoi parlarne con un professionista o con figure di supporto sul lavoro indipendentemente dal profilo. Le condizioni organizzative possono richiedere interventi che non dipendono solo dalla persona.",
+                                    "Il questionario non valuta urgenze o sicurezza sul lavoro; in caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato su esperienze riferite nel lavoro retribuito; nessuna diagnosi, norma o misura di prestazione.",
+                    "La guida distingue coinvolgimento, burnout, flow e lavoro compulsivo e chiarisce limiti degli studi italiani ed europei.",
+                    List.of(
+                            new GuideReference("The Utrecht Work Engagement Scale (UWES-9): Italian validation — Balducci, Fraccaroli e Schaufeli", "https://doi.org/10.1027/1015-5759/a000020", "Validazione del 2010 su 668 impiegati italiani e 2213 olandesi; invarianza scalare non sostenuta, item dell'app non validati."),
+                            new GuideReference("A cross-cultural study of workaholism and work engagement — Lo Presti, Kertechian e Landolfi", "https://doi.org/10.1285/i20705948v13n3p589", "Studio trasversale del 2020 su 412 lavoratori italiani e 416 canadesi; distingue i costrutti senza classificare individui."),
+                            new GuideReference("The Measurement of Work Engagement With a Short Questionnaire — Schaufeli, Bakker e Salanova", "https://doi.org/10.1177/0013164405282471", "Sviluppo UWES-9 del 2006 in dieci Paesi; la struttura della scala non valida le aree editoriali dell'app."),
+                            new GuideReference("Workaholic and work engaged employees — van Beek, Taris e Schaufeli", "https://doi.org/10.1037/a0024392", "Studio olandese trasversale del 2011; coinvolgimento e lavoro compulsivo possono coesistere."),
+                            new GuideReference("Linking job demands and resources to employee engagement and burnout — Crawford, LePine e Rich", "https://pubmed.ncbi.nlm.nih.gov/20836586/", "Meta-analisi del 2010 sulle associazioni tra richieste, risorse, engagement e burnout; nessuna spiegazione individuale."),
+                            new GuideReference("Work Engagement: Feeling Happy, Motivated, and Resilient at Work — Hakanen e Kaltiainen", "https://doi.org/10.1146/annurev-orgpsych-020924-064233", "Revisione del 2026 sul coinvolgimento nel lavoro; non valida gli item originali italiani."),
+                            new GuideReference("Burn-out an occupational phenomenon — OMS", "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon", "Chiarimento istituzionale ICD-11 sui confini del burnout; non fornisce soglie per questo test."),
+                            new GuideReference("The work-related flow inventory — Bakker", "https://doi.org/10.1016/j.jvb.2007.11.007", "Studio del 2008 sul flow lavorativo, distinto dall'engagement riferito su quattro settimane; nessun item riprodotto."))
             )
     );
 
