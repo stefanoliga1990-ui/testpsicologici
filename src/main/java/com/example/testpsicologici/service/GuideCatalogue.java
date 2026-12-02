@@ -6284,6 +6284,45 @@ public class GuideCatalogue {
                             new GuideReference("Work Engagement: Feeling Happy, Motivated, and Resilient at Work — Hakanen e Kaltiainen", "https://doi.org/10.1146/annurev-orgpsych-020924-064233", "Revisione del 2026 sul coinvolgimento nel lavoro; non valida gli item originali italiani."),
                             new GuideReference("Burn-out an occupational phenomenon — OMS", "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon", "Chiarimento istituzionale ICD-11 sui confini del burnout; non fornisce soglie per questo test."),
                             new GuideReference("The work-related flow inventory — Bakker", "https://doi.org/10.1016/j.jvb.2007.11.007", "Studio del 2008 sul flow lavorativo, distinto dall'engagement riferito su quattro settimane; nessun item riprodotto."))
+            ),
+            new InformationGuide(
+                    "recupero-dopo-lavoro", "recupero-dopo-lavoro",
+                    "Recupero dopo il lavoro",
+                    "Recupero dopo il lavoro: distacco, calma, attività e scelta",
+                    "Recupero dopo il lavoro: guida | Spazio Test",
+                    "Il recupero fuori dal lavoro comprende esperienze diverse. Evidenze, limiti e lettura di un questionario informativo.",
+                    "Fuori dal lavoro si possono trovare momenti di distanza mentale dai compiti, calma, attività interessanti e scelta del tempo disponibile. Le occasioni dipendono anche da turni, reperibilità e responsabilità di cura.",
+                    List.of(
+                            new GuideSection("In breve", "Esperienze diverse di recupero", List.of(
+                                    "La ricerca sul recupero distingue distacco psicologico, rilassamento, attività che coinvolgono e controllo del tempo libero. Sono esperienze differenti: una persona può trovare calma senza avere molto margine di scelta, o svolgere attività interessanti pur pensando talvolta al lavoro.",
+                                    "Il recupero non è un obbligo di essere produttivi nel tempo libero. Pensare occasionalmente al lavoro non indica di per sé un problema."), List.of()),
+                            new GuideSection("Evidenze italiane ed europee", "Che cosa sappiamo dai campioni studiati", List.of(
+                                    "Uno studio trasversale su 597 lavoratori italiani ha esaminato recupero e conflitto lavoro-famiglia; il reclutamento a valanga e l'alta quota di laureati limitano la generalizzazione. Uno studio su 6588 bancari italiani riguarda invece un settore e una misura diversi dal questionario di questa app.",
+                                    "Un adattamento francese del Recovery Experience Questionnaire ha coinvolto imprenditori e lavoratori agricoli; uno studio lituano ha esaminato sanitari che cercavano supporto. Gli strumenti e i campioni studiati non validano le sedici frasi originali di Spazio Test. Non abbiamo evidenze italiane sufficienti per attribuire loro norme o proprietà psicometriche."), List.of()),
+                            new GuideSection("Contesti", "Turni, cura e tempo disponibile", List.of(
+                                    "Turni, reperibilità, carichi, spostamenti, cura familiare, salute e risorse economiche possono cambiare le occasioni di recupero. Le associazioni osservate nei gruppi non spiegano la causa delle risposte di una persona.",
+                                    "Una frequenza bassa non indica scarsa volontà. Anche chi desidera riposare può avere poche pause o poco controllo sul tempo."), List.of()),
+                            new GuideSection("Distinzioni", "Sonno, burnout e coinvolgimento", List.of(
+                                    "Il questionario riguarda esperienze riferite nel tempo fuori dal lavoro, non la durata o qualità del sonno. Non identifica burnout né stabilisce se il lavoro sia sostenibile o sicuro.",
+                                    "Il test sul coinvolgimento nel lavoro osserva energia, dedizione e attenzione durante il lavoro. Coinvolgimento e bisogno di recupero possono coesistere; nessuno dei due risultati sostituisce una valutazione individuale."), List.of()),
+                            new GuideSection("Leggere i risultati", "Quattro aree senza totale", List.of(
+                                    "Le sedici frasi riguardano le ultime quattro settimane lavorate. Se non hai lavorato in quel periodo, il questionario non è pertinente; con più impieghi considera quello a cui hai dedicato più tempo.",
+                                    "Le quattro barre restano nell'ordine distacco, calma, attività personali e margine di scelta. Le fasce sono editoriali e descrivono frequenze riferite, senza un totale, norme o soglie cliniche. Un profilo ampio non esclude fatica e uno con poche occasioni non esclude momenti utili di recupero."), List.of()),
+                            new GuideSection("Supporto", "Quando cercare confronto", List.of(
+                                    "Se fatica o disagio persistono o interferiscono con la vita, puoi parlare con il medico, un professionista o figure di supporto sul lavoro indipendentemente dal profilo. Le condizioni organizzative possono richiedere cambiamenti che non dipendono solo dalla persona.",
+                                    "Il questionario non valuta urgenze o sicurezza sul lavoro; in caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato sulle esperienze fuori dal lavoro; nessuna diagnosi o misura della capacità di recuperare.",
+                    "La guida distingue quattro esperienze di recupero, sonno, burnout e coinvolgimento, con limiti di trasferibilità delle evidenze.",
+                    List.of(
+                            new GuideReference("Recovery experiences, work-family conflict and work engagement — Molino e colleghi", "https://doi.org/10.1108/CDI-01-2015-0011", "Studio italiano del 2015 su 597 lavoratori reclutati a valanga; associazioni, non causalità o validazione dell'app."),
+                            new GuideReference("Recovery, organizational conditions and well-being in bank workers — Giorgi e colleghi", "https://doi.org/10.13075/ijomeh.1896.01333", "Studio italiano del 2019 su 6588 bancari; settore e misura specifici, non norme per l'app."),
+                            new GuideReference("French validation of the Recovery Experience Questionnaire — Le Moal e colleghi", "https://doi.org/10.3389/fpsyg.2024.1466905", "Adattamento francese del 2024 in imprenditori e lavoratori agricoli; non valida gli item originali italiani."),
+                            new GuideReference("Recovery Experience Questionnaire among Lithuanian healthcare workers — Kazlauskas e colleghi", "https://doi.org/10.3390/ijerph20032734", "Studio del 2023 in 471 sanitari lituani che cercavano supporto; trasferibilità limitata."),
+                            new GuideReference("The Recovery Experience Questionnaire — Sonnentag e Fritz", "https://doi.org/10.1037/1076-8998.12.3.204", "Sviluppo del 2007 del modello a quattro esperienze; nessun item o punteggio è copiato."),
+                            new GuideReference("Recovery from work-related effort: A meta-analysis — Bennett e colleghi", "https://doi.org/10.1002/job.2217", "Meta-analisi del 2018 su 54 campioni: associazioni di gruppo, non spiegazioni individuali."),
+                            new GuideReference("Recovery experiences and outcomes: A meta-analysis — Headrick e colleghi", "https://doi.org/10.1007/s10869-022-09821-3", "Meta-analisi del 2023 su 316 campioni: le esperienze hanno legami differenti con gli esiti, senza giustificare un totale nell'app."),
+                            new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             )
     );
 

@@ -13,6 +13,14 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1108/CDI-01-2015-0011", "Studio italiano su 597 lavoratori: informa il rapporto fra condizioni lavorative e recupero; campione non rappresentativo."),
+            entry("https://doi.org/10.13075/ijomeh.1896.01333", "Studio italiano su 6588 bancari: documenta contesto e recupero in un settore, senza validare l'app."),
+            entry("https://doi.org/10.3389/fpsyg.2024.1466905", "Adattamento francese del REQ in due campioni settoriali: sostiene il modello, non gli item italiani originali."),
+            entry("https://doi.org/10.3390/ijerph20032734", "Studio lituano del REQ in sanitari che cercavano supporto: trasferibilità limitata."),
+            entry("https://doi.org/10.1037/1076-8998.12.3.204", "Sviluppo del REQ: distingue quattro esperienze di recupero senza fornire validità all'app."),
+            entry("https://doi.org/10.1002/job.2217", "Meta-analisi su richieste e risorse del lavoro e recupero: associazioni di gruppo, non cause individuali."),
+            entry("https://doi.org/10.1007/s10869-022-09821-3", "Meta-analisi sulle diverse esperienze di recupero: non giustifica un punteggio totale nell'app."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi sul distacco psicologico dal lavoro, una sola delle esperienze esplorate."),
             entry("https://doi.org/10.1016/j.bodyim.2021.01.005",
                     "Validazione italiana BAS-2 su 601 adulti comunitari: informa il costrutto unidimensionale, non le tre aree dell'app."),
             entry("https://doi.org/10.1016/j.bodyim.2021.04.007",

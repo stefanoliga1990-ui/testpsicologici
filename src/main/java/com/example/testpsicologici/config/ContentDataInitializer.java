@@ -109,6 +109,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedBodyAppreciationInformationTest();
         seedPersonalGoalMotivationInformationTest();
         seedWorkEngagementInformationTest();
+        seedAfterWorkRecoveryInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5664,7 +5665,89 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito attenzione immersa più spesso; non certifica flow o qualità oggettiva del lavoro.");
     }
 
+    private void seedAfterWorkRecoveryInformationTest() {
+        String id = "recupero-dopo-lavoro";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Recupero dopo il lavoro: come vivo il tempo fuori dai turni?",
+                "Auto-osservazione informativa",
+                "Esplora distacco mentale, calma, attività personali e margine di scelta nelle ultime quattro settimane lavorate.",
+                "6 min · 16 domande",
+                "Questionario originale, informativo e non validato per adulti che hanno lavorato nelle ultime quattro settimane. Pensa al tempo fuori dal lavoro, dopo i turni o nei giorni liberi. Se hai più impieghi, considera quello a cui hai dedicato più tempo; se non hai lavorato nel periodo, il questionario non è pertinente; turni, reperibilità e cura possono limitare le occasioni di recupero senza indicare un difetto personale.",
+                version, false, "Recupero riferito fuori dal lavoro", "Risposte nell'area", true, 64)
+                .withSeo("Recupero dopo il lavoro: test informativo | Spazio Test",
+                        "16 domande originali su distacco, calma, attività personali e scelta del tempo dopo il lavoro. Risultati descrittivi non validati.")
+                .withResponseInstruction("Nelle ultime quattro settimane in cui hai lavorato, pensando al tempo fuori dal lavoro dopo i turni o nei giorni liberi, con quale frequenza ti è capitato?")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "distacco", "Distanza mentale dal lavoro", 1);
+        saveArea(id, "calma", "Momenti di calma fuori dal lavoro", 2);
+        saveArea(id, "attivita", "Attività personali coinvolgenti", 3);
+        saveArea(id, "scelta", "Margine di scelta nel tempo fuori dal lavoro", 4);
+        saveQuestions(id, List.of(
+                q("distacco", "Ho rivolto l'attenzione a qualcosa di diverso dal lavoro."),
+                q("calma", "Ho vissuto un momento di calma dopo il lavoro."),
+                q("attivita", "Ho dedicato tempo a un'attività che mi interessava."),
+                q("scelta", "Ho scelto come usare una parte del mio tempo libero."),
+                q("distacco", "Ho smesso di occuparmi mentalmente di un compito lavorativo."),
+                q("calma", "Ho rallentato il ritmo in un momento fuori dal lavoro."),
+                q("attivita", "Ho esplorato un'attività nuova per me nel tempo libero."),
+                q("scelta", "Ho modificato il programma del tempo libero secondo le mie esigenze."),
+                q("distacco", "Ho seguito una conversazione su temi diversi dal lavoro."),
+                q("calma", "Ho percepito meno tensione in un momento fuori dal lavoro."),
+                q("attivita", "Ho imparato qualcosa in un'attività fuori dal lavoro."),
+                q("scelta", "Ho deciso a quale attività personale dare tempo."),
+                q("distacco", "Ho lasciato da parte un pensiero sul lavoro per dedicarmi ad altro."),
+                q("calma", "Ho trovato uno spazio di quiete durante il tempo libero."),
+                q("attivita", "Mi sono sentito/a coinvolto/a in un'attività fuori dal lavoro."),
+                q("scelta", "Ho organizzato una pausa nel tempo disponibile dopo il lavoro.")));
+
+        String limits = "Il questionario è originale e non validato: aree, barre e soglie sono editoriali, non norme o misure della capacità di recuperare. "
+                + "Il risultato non valuta sonno, burnout, salute o qualità del lavoro; turni, reperibilità, cura e risorse possono cambiare le occasioni disponibili. "
+                + "Se fatica o disagio persistono o interferiscono con la vita, considera un confronto con il medico o un professionista indipendentemente dal profilo; in caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di recupero dopo il lavoro sono poco riferite nelle quattro aree",
+                "Nelle ultime quattro settimane hai riferito poche occasioni di distacco, calma, attività personali coinvolgenti e scelta del tempo disponibile. Questo non esclude singoli momenti di recupero o esperienze fuori dalle domande.",
+                "Considera se turni, richieste o responsabilità di cura hanno ridotto il tempo realmente disponibile. Una frequenza contenuta non indica scarsa volontà o incapacità di riposare. Osserva quali occasioni circoscritte sono state praticabili. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di recupero dopo il lavoro variano tra le quattro aree",
+                "Almeno un'area è nella fascia editoriale intermedia e nessuna in quella più alta. Distacco, calma, attività personali e scelta del tempo possono essere comparsi in momenti diversi.",
+                "Guarda le aree nell'ordine proposto senza trasformare piccole differenze in una classifica. I turni e le richieste fuori dal lavoro possono rendere alcune occasioni più accessibili di altre. Nota quando e dove la frequenza riferita è cambiata. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di recupero dopo il lavoro emergono in una o due aree",
+                "Una o due delle quattro aree raccolgono risposte più frequenti; le altre emergono meno nel periodo. Questo indica aspetti circoscritti del tempo fuori dal lavoro, non un recupero completo.",
+                "Puoi trovare calma senza avere grande scelta sul tempo, o dedicarti a un'attività personale pur pensando talvolta al lavoro. Osserva gli aspetti emersi e i vincoli delle altre aree. Il profilo non certifica salute o capacità di gestire il tempo. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di recupero dopo il lavoro emergono in più aree",
+                "Almeno tre delle quattro aree raccolgono risposte più frequenti nelle ultime quattro settimane. L'ampiezza descrive occasioni riferite, senza indicare un recupero continuo o sufficiente in ogni situazione.",
+                "Osserva se queste occasioni persistono quando cambiano turni e carichi, e considera l'area meno rappresentata. Il tempo fuori dal lavoro può includere altre richieste e il sonno richiede una valutazione separata. Il profilo non esclude fatica, burnout o bisogno di supporto. " + limits);
+        saveAreaInsights(id, "distacco",
+                "Hai riferito poche occasioni di distanza mentale dal lavoro; reperibilità e richieste possono incidere.",
+                "Hai riferito alcune occasioni in cui l'attenzione si è rivolta fuori dal lavoro.",
+                "Hai riferito più occasioni di distanza mentale dal lavoro; non significa dimenticare ogni pensiero lavorativo.");
+        saveAreaInsights(id, "calma",
+                "Hai riferito pochi momenti di calma fuori dal lavoro; non misura il sonno o uno stato fisiologico.",
+                "Hai riferito alcuni momenti di calma fuori dal lavoro.",
+                "Hai riferito momenti di calma più frequenti; questo non esclude tensione in altre occasioni.");
+        saveAreaInsights(id, "attivita",
+                "Hai riferito poche attività personali coinvolgenti; tempo e risorse possono limitarne l'accesso.",
+                "Hai riferito alcune attività personali che hanno suscitato interesse.",
+                "Hai riferito attività personali coinvolgenti più spesso; non indica produttività o abilità superiore.");
+        saveAreaInsights(id, "scelta",
+                "Hai riferito poco margine di scelta nel tempo disponibile; vincoli di lavoro e cura possono incidere.",
+                "Hai riferito un certo margine di scelta nel tempo fuori dal lavoro.",
+                "Hai riferito più occasioni di scelta sul tempo disponibile; non implica assenza di vincoli.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("recupero-dopo-lavoro", List.of(
+                ref("Italian work-family recovery study — Molino e colleghi", "https://doi.org/10.1108/CDI-01-2015-0011"),
+                ref("Italian banking recovery study — Giorgi e colleghi", "https://doi.org/10.13075/ijomeh.1896.01333"),
+                ref("French Recovery Experience Questionnaire validation — Le Moal e colleghi", "https://doi.org/10.3389/fpsyg.2024.1466905"),
+                ref("Lithuanian Recovery Experience Questionnaire validation — Kazlauskas e colleghi", "https://doi.org/10.3390/ijerph20032734"),
+                ref("Original Recovery Experience Questionnaire — Sonnentag e Fritz", "https://doi.org/10.1037/1076-8998.12.3.204"),
+                ref("Recovery from work-related effort meta-analysis — Bennett e colleghi", "https://doi.org/10.1002/job.2217"),
+                ref("Recovery experiences and outcomes meta-analysis — Headrick e colleghi", "https://doi.org/10.1007/s10869-022-09821-3"),
+                ref("Detachment meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/")));
         syncReferences("coinvolgimento-lavoro", List.of(
                 ref("Italian UWES-9 validation — Balducci, Fraccaroli e Schaufeli", "https://doi.org/10.1027/1015-5759/a000020"),
                 ref("Italian and Canadian work engagement study — Lo Presti e colleghi", "https://doi.org/10.1285/i20705948v13n3p589"),
