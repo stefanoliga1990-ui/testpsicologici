@@ -3695,7 +3695,66 @@
         }
       ]
     },
-    { "topicId": "doomscrolling", "testId": null, "guideSlug": "doomscrolling", "title": "Doomscrolling: notizie negative e scorrimento continuo", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "doomscrolling",
+      "testId": null,
+      "guideSlug": "doomscrolling",
+      "title": "Doomscrolling: notizie negative e scorrimento continuo",
+      "contentMode": "GUIDE_ONLY",
+      "fallbackTopics": ["fruizione delle notizie sui social network", "attenzione nell'ambiente digitale"],
+      "fallbackRationale": "Non sono emersi due volumi italiani solidi dedicati specificamente al doomscrolling. Riva analizza come i social presentano le notizie e come vengono fruite con attenzione ridotta; Bencivenga riflette sulla velocità dell'informazione e sulla concentrazione nella cultura digitale. Questi temi aiutano a comprendere il contesto dello scorrimento continuo, ma i libri non studiano specificamente la ricerca ripetuta di notizie negative né offrono una valutazione individuale.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Fake news",
+          "subtitle": "Vivere e sopravvivere in un mondo post-verità",
+          "placeholderCover": true,
+          "authors": ["Giuseppe Riva"],
+          "publisher": "il Mulino",
+          "isbn13": "9788815275257",
+          "publicationYear": 2018,
+          "format": "brossura",
+          "editorialRole": "Saggio divulgativo di psicologia della comunicazione sulla diffusione e fruizione delle notizie nei social media",
+          "audience": "Lettori generali interessati all'informazione online e ai meccanismi dei social network",
+          "description": "Descrive la selezione delle notizie nei social network, le modalità di fruizione superficiale e il ruolo dell'attenzione nella circolazione delle fake news.",
+          "limit": "Il focus è la disinformazione, non il doomscrolling o le notizie negative in sé; non consente di valutare le abitudini o il benessere di una singola persona.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea", "url": "https://www.mulino.it/isbn/9788815275257"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8815275258",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/news-Vivere-sopravvivere-mondo-post-verit%C3%A0/dp/8815275258?dib=eyJ2IjoiMSJ9.tIqXIERcivVIUFr2wPwu5Q.gvEsW5SpreJCoqF_tmBsRQOH6NtKMJwHi6ZHcsTSB5M&dib_tag=se&keywords=9788815275257&qid=1796220048&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=406a360ef336ac6d7a978a92dfe074fd&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Critica della ragione digitale",
+          "subtitle": "Come ci trasforma la rivoluzione tecnologica",
+          "placeholderCover": true,
+          "authors": ["Ermanno Bencivenga"],
+          "publisher": "Giangiacomo Feltrinelli Editore",
+          "isbn13": "9788807105500",
+          "publicationYear": 2020,
+          "format": "brossura",
+          "editorialRole": "Saggio filosofico sulla trasformazione delle abitudini di lettura e attenzione nella cultura digitale",
+          "audience": "Lettori generali interessati al rapporto fra tecnologia, informazione e concentrazione",
+          "description": "Propone una riflessione filosofica sulla velocità di accesso alle informazioni e sulla difficoltà di mantenere la concentrazione nella lettura lunga.",
+          "limit": "È una riflessione filosofica generale, non uno studio empirico sul doomscrolling né una guida clinica o pratica per interrompere lo scorrimento di notizie negative.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea", "url": "https://www.feltrinellieditore.it/opera/critica-della-ragione-digitale/"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8807105500",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Critica-ragione-digitale-Ermanno-Bencivenga/dp/8807105500?dib=eyJ2IjoiMSJ9.dVVaTzjq3-xgn39oyyq0pQ.sCygIs54ygnuFakT15GzrqqGcqdznNfwsDf_5ToPkt4&dib_tag=se&keywords=9788807105500&qid=1796220085&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=f16fce5f29df101728c83e5589f60704&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "triade-oscura", "testId": null, "guideSlug": "triade-oscura", "title": "Triade oscura: narcisismo, machiavellismo e psicopatia", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "autoefficacia-percepita", "testId": "autoefficacia-percepita", "guideSlug": "autoefficacia-percepita", "title": "Autoefficacia percepita: sentirsi in grado di agire", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "speranza-obiettivi", "testId": "speranza-obiettivi", "guideSlug": "speranza-obiettivi", "title": "Speranza orientata agli obiettivi", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

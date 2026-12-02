@@ -1054,6 +1054,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("doomscrolling", List.of(
+                    new RecommendedReading(
+                            "Fake news. Vivere e sopravvivere in un mondo post-verità",
+                            "Giuseppe Riva",
+                            "Un saggio sulla selezione delle notizie nei social, sulla loro fruizione rapida e sul ruolo dell'attenzione nella diffusione della disinformazione.",
+                            "Riguarda soprattutto le fake news: non studia specificamente la ricerca ripetuta di notizie negative né valuta le abitudini di chi legge.",
+                            "https://www.amazon.it/-/en/news-Vivere-sopravvivere-mondo-post-verit%C3%A0/dp/8815275258?dib=eyJ2IjoiMSJ9.tIqXIERcivVIUFr2wPwu5Q.gvEsW5SpreJCoqF_tmBsRQOH6NtKMJwHi6ZHcsTSB5M&dib_tag=se&keywords=9788815275257&qid=1796220048&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=406a360ef336ac6d7a978a92dfe074fd&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Critica della ragione digitale. Come ci trasforma la rivoluzione tecnologica",
+                            "Ermanno Bencivenga",
+                            "Una riflessione filosofica sulla velocità dell'informazione e sulle abitudini di lettura e concentrazione nell'ambiente digitale.",
+                            "Il libro non analizza empiricamente il doomscrolling e non offre un percorso pratico o clinico per interrompere lo scorrimento continuo.",
+                            "https://www.amazon.it/-/en/Critica-ragione-digitale-Ermanno-Bencivenga/dp/8807105500?dib=eyJ2IjoiMSJ9.dVVaTzjq3-xgn39oyyq0pQ.sCygIs54ygnuFakT15GzrqqGcqdznNfwsDf_5ToPkt4&dib_tag=se&keywords=9788807105500&qid=1796220085&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=f16fce5f29df101728c83e5589f60704&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",
