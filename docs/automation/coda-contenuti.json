@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -847,25 +847,25 @@
     {
       "order": 56,
       "slug": "recupero-dopo-lavoro",
-      "workingTitle": "Recupero dopo il lavoro — Riesco a staccare e ricaricarmi?",
+      "workingTitle": "Recupero dopo il lavoro: come vivo il tempo fuori dai turni?",
       "sourceTopic": "Recupero dopo il lavoro",
       "sourceDescription": "Distacco mentale, rilassamento, esperienze gratificanti e autonomia sul tempo libero.",
       "contentMode": "TEST_AND_GUIDE",
       "categoryHint": "Lavoro, studio e stress",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Definire contesto lavorativo e tempo fuori dal lavoro; considerare turni, cura familiare e vincoli reali; distinguere recupero, sonno e burnout."
+        "areaCount": 4,
+        "itemCount": 16,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
+        "notes": "Quattro aree editoriali e 16 item originali riferiti alle ultime quattro settimane lavorate; nessun totale visibile. Fasce descrittive non validate, nessuna misura di sonno o burnout. Turni, reperibilità e cura possono limitare le occasioni riferite; dettagli e fonti nella specifica v1.0."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-02T13:14:41+01:00",
+        "completedAt": "2026-12-02T13:14:41+01:00",
+        "commitHash": "622afc083886a6bf7330d7d461d72c0f774d82ef",
         "blockReason": null
       }
     },
