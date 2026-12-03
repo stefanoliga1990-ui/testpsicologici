@@ -3755,7 +3755,66 @@
         }
       ]
     },
-    { "topicId": "triade-oscura", "testId": null, "guideSlug": "triade-oscura", "title": "Triade oscura: narcisismo, machiavellismo e psicopatia", "contentMode": "GUIDE_ONLY", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "triade-oscura",
+      "testId": null,
+      "guideSlug": "triade-oscura",
+      "title": "Triade oscura: narcisismo, machiavellismo e psicopatia",
+      "contentMode": "GUIDE_ONLY",
+      "fallbackTopics": ["psicologia della personalità", "narcisismo come tratto e nella clinica"],
+      "fallbackRationale": "Non sono emersi due libri italiani scientificamente solidi dedicati all'intera triade senza semplificazioni o inviti a etichettare le persone. Steca offre il quadro generale di teorie, tratti e metodi di studio della personalità; Madeddu approfondisce il solo narcisismo e la distinzione tra varianti e patologia, menzionando anche la psicopatia nel dibattito sui tratti. Nessuno dei due tratta sistematicamente il machiavellismo o permette di riconoscere la triade in un individuo.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Psicologia della personalità",
+          "subtitle": "Prospettive e applicazioni",
+          "placeholderCover": true,
+          "authors": ["Patrizia Steca"],
+          "publisher": "Raffaello Cortina Editore",
+          "isbn13": "9788832855623",
+          "publicationYear": 2023,
+          "format": "edizione cartacea",
+          "editorialRole": "Manuale universitario sulle teorie e sui metodi di studio della personalità",
+          "audience": "Studenti di psicologia, professionisti e lettori con interesse accademico",
+          "description": "Presenta le principali prospettive sulla personalità, la ricerca contemporanea, i metodi di valutazione e il ruolo dei contesti di vita.",
+          "limit": "È un manuale generale e non una trattazione dedicata alla triade oscura; i modelli di personalità non consentono di attribuire etichette o diagnosi a singole persone senza valutazione appropriata.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea", "url": "https://www.raffaellocortina.it/scheda-libro/patrizia-steca/psicologia-della-personalita-9788832855623-4048.html"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8832855623",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Psicologia-personalit%C3%A0-Prospettive-applicazioni-espansione/dp/8832855623?dib=eyJ2IjoiMSJ9.nJBhAIKo0RZl51FJjqG9aw.ka0mKZSJP4gfXJkmAKTxEE43jE0WeBblIFij59ZpWHg&dib_tag=se&keywords=9788832855623&qid=1796306509&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=f4025f877fa0ddd6129b79d9ca1a587d&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "I mille volti di Narciso",
+          "subtitle": "Fragilità e arroganza tra normalità e patologia",
+          "placeholderCover": true,
+          "authors": ["Fabio Madeddu"],
+          "publisher": "Raffaello Cortina Editore",
+          "isbn13": "9788832851526",
+          "publicationYear": 2020,
+          "format": "edizione cartacea",
+          "editorialRole": "Volume clinico e accademico sul narcisismo e sulle diverse prospettive di ricerca",
+          "audience": "Studenti, clinici e lettori esperti interessati al narcisismo",
+          "description": "Esamina le diverse concezioni del narcisismo, le teorie dei tratti e il dibattito fra funzionamento ordinario e psicopatologia.",
+          "limit": "Tratta soprattutto il narcisismo e non l'intera triade oscura; le sezioni cliniche non permettono di identificare un disturbo, il machiavellismo o la psicopatia in una persona conosciuta.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea", "url": "https://www.raffaellocortina.it/scheda-libro/fabio-madeddu/i-mille-volti-di-narciso-9788832851526-3122.html"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8832851520",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Narciso-Fragilit%C3%A0-arroganza-normalit%C3%A0-patologia/dp/8832851520?dib=eyJ2IjoiMSJ9.HTIwoU4452J4cCSggZSZmA.I1IoanmGTjxAKeV0DfR99Az2Pa7UX4iA4IH7tzwUz8Y&dib_tag=se&keywords=9788832851526&qid=1796306539&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=5197d8ac3da614d67ad997be9ba24b83&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "autoefficacia-percepita", "testId": "autoefficacia-percepita", "guideSlug": "autoefficacia-percepita", "title": "Autoefficacia percepita: sentirsi in grado di agire", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "speranza-obiettivi", "testId": "speranza-obiettivi", "guideSlug": "speranza-obiettivi", "title": "Speranza orientata agli obiettivi", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "ottimismo", "testId": "ottimismo", "guideSlug": "ottimismo", "title": "Ottimismo", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

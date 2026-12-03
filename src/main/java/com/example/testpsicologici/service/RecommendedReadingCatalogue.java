@@ -1072,6 +1072,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("triade-oscura", List.of(
+                    new RecommendedReading(
+                            "Psicologia della personalità. Prospettive e applicazioni",
+                            "Patrizia Steca",
+                            "Un manuale accademico sulle teorie della personalità, sui tratti e sui metodi con cui vengono studiati nei diversi contesti.",
+                            "Il libro ha un ambito più ampio della triade oscura: non permette di attribuire etichette o diagnosi a singole persone.",
+                            "https://www.amazon.it/-/en/Psicologia-personalit%C3%A0-Prospettive-applicazioni-espansione/dp/8832855623?dib=eyJ2IjoiMSJ9.nJBhAIKo0RZl51FJjqG9aw.ka0mKZSJP4gfXJkmAKTxEE43jE0WeBblIFij59ZpWHg&dib_tag=se&keywords=9788832855623&qid=1796306509&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=f4025f877fa0ddd6129b79d9ca1a587d&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "I mille volti di Narciso. Fragilità e arroganza tra normalità e patologia",
+                            "Fabio Madeddu",
+                            "Un volume clinico e accademico che distingue diverse concezioni del narcisismo e discute la ricerca sui tratti di personalità.",
+                            "Si concentra sul narcisismo, non sull'intera triade; i contenuti clinici non consentono di riconoscere un disturbo o classificare una persona conosciuta.",
+                            "https://www.amazon.it/-/en/Narciso-Fragilit%C3%A0-arroganza-normalit%C3%A0-patologia/dp/8832851520?dib=eyJ2IjoiMSJ9.HTIwoU4452J4cCSggZSZmA.I1IoanmGTjxAKeV0DfR99Az2Pa7UX4iA4IH7tzwUz8Y&dib_tag=se&keywords=9788832851526&qid=1796306539&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=5197d8ac3da614d67ad997be9ba24b83&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",
