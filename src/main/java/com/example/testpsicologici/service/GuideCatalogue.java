@@ -6323,6 +6323,44 @@ public class GuideCatalogue {
                             new GuideReference("Recovery from work-related effort: A meta-analysis — Bennett e colleghi", "https://doi.org/10.1002/job.2217", "Meta-analisi del 2018 su 54 campioni: associazioni di gruppo, non spiegazioni individuali."),
                             new GuideReference("Recovery experiences and outcomes: A meta-analysis — Headrick e colleghi", "https://doi.org/10.1007/s10869-022-09821-3", "Meta-analisi del 2023 su 316 campioni: le esperienze hanno legami differenti con gli esiti, senza giustificare un totale nell'app."),
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
+            ),
+            new InformationGuide(
+                    "stress-percepito", "stress-percepito",
+                    "Stress percepito",
+                    "Stress percepito: richieste quotidiane e margine di gestione",
+                    "Stress percepito: guida | Spazio Test",
+                    "Che cosa significa percepire le richieste quotidiane come pressanti, imprevedibili o difficili da gestire. Evidenze e limiti del questionario.",
+                    "Lo stress percepito riguarda il modo in cui si vivono le richieste rispetto alle possibilità disponibili. Carico, cambiamenti e margine di risposta possono variare tra persone e periodi senza indicare un difetto personale.",
+                    List.of(
+                            new GuideSection("In breve", "Che cosa osserva lo stress percepito", List.of(
+                                    "La ricerca distingue gli eventi o le condizioni che richiedono un adattamento dal modo in cui una persona li valuta e dalle risposte che ne seguono. Due persone possono vivere richieste simili in contesti e con risorse diverse.",
+                                    "Il nostro questionario osserva tre aspetti riferiti nelle ultime quattro settimane: carico concentrato, imprevisti e margine percepito di gestione. Sono aree editoriali, non sottoscale validate."), List.of()),
+                            new GuideSection("Evidenze italiane ed europee", "Che cosa mostrano gli studi", List.of(
+                                    "La Perceived Stress Scale (PSS) è stata studiata in 649 lavoratori precari italiani e, in un'altra versione italiana, in 1179 insegnanti durante la pandemia. In questi campioni il modello a due fattori della PSS ha trovato maggiore sostegno di quello a un fattore. I risultati riguardano quella scala e quei gruppi, non i dodici item originali di Spazio Test.",
+                                    "Uno studio francese in lavoratori e una revisione fattoriale internazionale mostrano che lingua, campione e struttura della misura richiedono attenzione. Non esistono norme italiane generali per questo questionario dell'app e le sue tre aree non riproducono i fattori PSS."), List.of()),
+                            new GuideSection("Contesti", "Le richieste non dipendono solo dalla persona", List.of(
+                                    "Lavoro, studio, cura, salute, denaro, alloggio e accesso al sostegno possono influire su carico e possibilità di scelta. Un'area con risposte frequenti non dimostra incapacità di organizzarsi o una causa individuale.",
+                                    "La frequenza delle risposte descrive il periodo osservato. Non conta gli eventi e non stabilisce quanto sia oggettivamente difficile una situazione."), List.of()),
+                            new GuideSection("Distinzioni", "Ansia, burnout e recupero", List.of(
+                                    "Stress percepito e ansia possono sovrapporsi nell'esperienza, ma questo test non identifica un disturbo d'ansia. Il burnout, secondo l'OMS, riguarda specificamente lo stress cronico nel contesto occupazionale; il questionario qui include anche la vita fuori dal lavoro e non lo determina.",
+                                    "Il test sul recupero dopo il lavoro osserva esperienze nel tempo fuori dai turni. La presenza di pause o di pressione quotidiana non basta, da sola, a descrivere la salute o il bisogno di sostegno."), List.of()),
+                            new GuideSection("Leggere i risultati", "Tre aree senza punteggio totale", List.of(
+                                    "Le dodici frasi chiedono la frequenza nelle ultime quattro settimane. Le barre restano nell'ordine carico, imprevisti e margine percepito; una barra più alta indica solo più risposte frequenti a quelle frasi.",
+                                    "Le fasce e i quattro profili sono editoriali. Non sono norme, percentili, diagnosi, previsioni o misure della capacità di gestire la vita; differenze piccole tra aree non vanno trasformate in una classifica."), List.of()),
+                            new GuideSection("Supporto", "Quando confrontarsi", List.of(
+                                    "Se pressione o sofferenza persistono, interferiscono con la vita o sembrano difficili da sostenere, puoi parlarne con il medico o un professionista indipendentemente dal profilo. Anche rivedere richieste, sostegno e condizioni materiali può essere utile senza attribuirsi una colpa.",
+                                    "Il questionario non valuta urgenze; in caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato su esperienze riferite di stress percepito; nessuna diagnosi, norma o valutazione della capacità personale.",
+                    "La guida distingue richieste, valutazione soggettiva e contesto, e chiarisce perché le validazioni PSS non si trasferiscono agli item originali dell'app.",
+                    List.of(
+                            new GuideReference("Psychometric evaluation of three versions of the Italian Perceived Stress Scale — Mondo, Sechi e Cabras", "https://doi.org/10.1007/s12144-019-0132-8", "Studio italiano pubblicato nel 2021 su 649 lavoratori precari; struttura della PSS, non delle tre aree editoriali dell'app."),
+                            new GuideReference("Evaluation of the psychometric properties of the Italian PSS-10 in teachers — Messineo e Tosto", "https://doi.org/10.3389/fpsyg.2023.1330789", "Studio italiano del 2024 su 1179 insegnanti durante la pandemia; campione specifico e item diversi."),
+                            new GuideReference("Psychometric properties of the French versions of the Perceived Stress Scale — Lesage, Berjot e Deschamps", "https://pubmed.ncbi.nlm.nih.gov/22528542/", "Studio francese del 2012 in lavoratori; non fornisce norme italiane o struttura per l'app."),
+                            new GuideReference("A global measure of perceived stress — Cohen, Kamarck e Mermelstein", "https://pubmed.ncbi.nlm.nih.gov/6668417/", "Studio fondativo del 1983 sulla valutazione delle situazioni come stressanti; nessun item o punteggio è copiato."),
+                            new GuideReference("A systematic review and meta-analytic confirmatory factor analysis of the perceived stress scale — Yılmaz Koğar e Koğar", "https://doi.org/10.1002/smi.3285", "Revisione del 2024 su 76 campioni PSS-10/14; il modello a due fattori non valida le aree originali dell'app."),
+                            new GuideReference("Best practices for stress measurement — Crosswell e Lockwood", "https://doi.org/10.1177/2055102920933072", "Revisione metodologica del 2020: distingue esposizione, valutazione e risposta senza certificare questa misura."),
+                            new GuideReference("Burn-out an occupational phenomenon — OMS", "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon", "Chiarimento istituzionale ICD-11 sui confini occupazionali del burnout, non soglia per lo stress percepito."))
             )
     );
 

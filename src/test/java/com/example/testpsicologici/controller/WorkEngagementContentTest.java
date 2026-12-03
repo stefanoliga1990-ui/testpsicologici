@@ -54,7 +54,7 @@ class WorkEngagementContentTest {
                 .first().isEqualTo("https://doi.org/10.1027/1015-5759/a000020");
         assertThat(guides.findBySlug(ID).orElseThrow().references()).hasSize(8);
         assertThat(clusters.findByTestId(ID).orElseThrow().slug()).isEqualTo("lavoro-studio-e-stress");
-        assertThat(clusters.findRelatedTestIds(ID, 3)).containsExactly("recupero-dopo-lavoro", "burnout-percepito");
+        assertThat(clusters.findRelatedTestIds(ID, 3)).containsExactly("recupero-dopo-lavoro", "burnout-percepito", "stress-percepito");
     }
 
     @Test

@@ -108,8 +108,8 @@ public class TopicClusterCatalogue {
             new TopicCluster(
                     "lavoro-studio-e-stress",
                     "Lavoro, studio e stress",
-                    "Esperienze legate alle richieste lavorative e al recupero, senza diagnosi online.",
-                    List.of("burnout-percepito", "coinvolgimento-lavoro", "recupero-dopo-lavoro")),
+                    "Esperienze legate alle richieste quotidiane, al lavoro e al recupero, senza diagnosi online.",
+                    List.of("burnout-percepito", "coinvolgimento-lavoro", "recupero-dopo-lavoro", "stress-percepito")),
             new TopicCluster(
                     "neurosviluppo-attenzione-e-linguaggio",
                     "Neurosviluppo, attenzione e linguaggio",

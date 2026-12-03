@@ -22,6 +22,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isPersonalGoalMotivation = test.id === 'motivazione-personale';
   const isWorkEngagement = test.id === 'coinvolgimento-lavoro';
   const isAfterWorkRecovery = test.id === 'recupero-dopo-lavoro';
+  const isPerceivedStress = test.id === 'stress-percepito';
   const attachmentStyles = [
     'Orientamento sicuro',
     'Orientamento ansioso-preoccupato',
@@ -66,6 +67,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
             ? 'Le tre aree descrivono energia, interesse e attenzione riferiti alle ultime quattro settimane lavorate. Non misurano prestazione, burnout o disponibilità a lavorare senza pause.'
             : isAfterWorkRecovery
             ? 'Le quattro aree descrivono distacco, calma, attività personali e margine di scelta nel tempo fuori dal lavoro. Non misurano sonno, burnout o capacità di riposare.'
+            : isPerceivedStress
+            ? 'Le tre aree descrivono carico, imprevisti e margine percepito nelle ultime quattro settimane. Non misurano eventi oggettivi, ansia o capacità personale.'
             : isPersonalGoalMotivation
             ? 'Le quattro aree descrivono motivi riferiti a un solo obiettivo attuale. Non misurano quanta motivazione hai né definiscono la qualità della persona.'
             : isBodyAppreciation
@@ -102,6 +105,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
             ? 'Il risultato descrive tre esperienze riferite nel lavoro, senza un totale interpretabile. Le barre e le fasce sono editoriali: non certificano rendimento, salute o assenza di fatica.'
             : isAfterWorkRecovery
             ? 'Il risultato descrive quattro esperienze riferite fuori dal lavoro, senza un totale interpretabile. Le barre e le fasce sono editoriali, non norme o misure della capacità di recuperare.'
+            : isPerceivedStress
+            ? 'Il risultato descrive tre esperienze riferite di stress percepito, senza un totale interpretabile. Le barre e le fasce sono editoriali, non norme o misure cliniche.'
             : isPersonalGoalMotivation
             ? 'Il risultato descrive quattro forme di motivo senza un totale interpretabile. Le barre e le fasce sono editoriali, non previsioni di successo o giudizi sull’obiettivo.'
             : isBodyAppreciation

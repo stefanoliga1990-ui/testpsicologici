@@ -55,7 +55,7 @@ class AfterWorkRecoveryContentTest {
                 .first().isEqualTo("https://doi.org/10.1108/CDI-01-2015-0011");
         assertThat(guides.findBySlug(ID).orElseThrow().references()).hasSize(8);
         assertThat(clusters.findByTestId(ID).orElseThrow().slug()).isEqualTo("lavoro-studio-e-stress");
-        assertThat(clusters.findRelatedTestIds(ID, 3)).containsExactly("burnout-percepito", "coinvolgimento-lavoro");
+        assertThat(clusters.findRelatedTestIds(ID, 3)).containsExactly("stress-percepito", "coinvolgimento-lavoro", "burnout-percepito");
     }
 
     @Test

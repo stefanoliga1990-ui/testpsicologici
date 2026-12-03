@@ -13,6 +13,12 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1007/s12144-019-0132-8", "Validazione PSS su 649 lavoratori precari italiani: informa il costrutto, non le aree o soglie dell'app."),
+            entry("https://doi.org/10.3389/fpsyg.2023.1330789", "Studio italiano PSS-10 su 1179 insegnanti: struttura e invarianza della scala studiata, non degli item originali."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/22528542/", "Studio francese delle versioni PSS in lavoratori: evidenza europea settoriale non trasferibile all'app."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/6668417/", "Sviluppo originario PSS: sostiene la definizione di valutazione soggettiva delle situazioni, senza validare l'app."),
+            entry("https://doi.org/10.1002/smi.3285", "Revisione e meta-analisi fattoriale PSS: riguarda struttura dello strumento studiato, non le tre aree editoriali."),
+            entry("https://doi.org/10.1177/2055102920933072", "Revisione metodologica: distingue esposizione, valutazione e risposta allo stress senza convalidare gli item."),
             entry("https://doi.org/10.1108/CDI-01-2015-0011", "Studio italiano su 597 lavoratori: informa il rapporto fra condizioni lavorative e recupero; campione non rappresentativo."),
             entry("https://doi.org/10.13075/ijomeh.1896.01333", "Studio italiano su 6588 bancari: documenta contesto e recupero in un settore, senza validare l'app."),
             entry("https://doi.org/10.3389/fpsyg.2024.1466905", "Adattamento francese del REQ in due campioni settoriali: sostiene il modello, non gli item italiani originali."),

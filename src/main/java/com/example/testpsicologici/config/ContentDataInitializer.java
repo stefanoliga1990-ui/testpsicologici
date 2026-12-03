@@ -110,6 +110,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedPersonalGoalMotivationInformationTest();
         seedWorkEngagementInformationTest();
         seedAfterWorkRecoveryInformationTest();
+        seedPerceivedStressInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5738,7 +5739,79 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito più occasioni di scelta sul tempo disponibile; non implica assenza di vincoli.");
     }
 
+    private void seedPerceivedStressInformationTest() {
+        String id = "stress-percepito";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Stress percepito: come vivo le richieste quotidiane?",
+                "Auto-osservazione informativa",
+                "Esplora carico, imprevisti e margine percepito di gestione nelle ultime quattro settimane, anche fuori dal lavoro.",
+                "5 min · 12 domande",
+                "Questionario originale, informativo e non validato per adulti. Pensa alle ultime quattro settimane nella tua vita quotidiana, dentro e fuori dal lavoro. Le risposte non misurano la quantità oggettiva degli eventi, la salute o la capacità personale: lavoro, cura, denaro e sostegno disponibile possono influire sull'esperienza.",
+                version, false, "Esperienze riferite di stress percepito", "Risposte nell'area", true, 65)
+                .withSeo("Stress percepito: test informativo | Spazio Test",
+                        "12 domande originali su richieste quotidiane, imprevisti e margine percepito di gestione. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane nella tua vita quotidiana, con quale frequenza ti è capitato?")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "carico", "Richieste percepite come concentrate", 1);
+        saveArea(id, "imprevisti", "Imprevedibilità degli impegni", 2);
+        saveArea(id, "margine", "Margine percepito di gestione", 3);
+        saveQuestions(id, List.of(
+                q("carico", "Ho sentito che gli impegni della giornata occupavano più tempo di quello disponibile."),
+                q("imprevisti", "Ho faticato a prevedere gli impegni dei giorni successivi."),
+                q("margine", "Ho faticato a scegliere da dove iniziare davanti a più richieste."),
+                q("carico", "Ho percepito molte richieste concentrate nello stesso momento."),
+                q("imprevisti", "Ho faticato a riorganizzare la giornata dopo una richiesta inattesa."),
+                q("margine", "Ho sentito di avere poco margine per modificare un impegno quotidiano."),
+                q("carico", "Ho faticato a trovare tempo per una necessità personale tra gli impegni."),
+                q("imprevisti", "Ho faticato a prevedere quando avrei avuto una pausa."),
+                q("margine", "Ho sentito di avere poche opzioni per affrontare una richiesta quotidiana."),
+                q("carico", "Ho sentito pressione per completare gli impegni della giornata."),
+                q("imprevisti", "Ho sentito incertezza su quando avrei potuto occuparmi di un impegno."),
+                q("margine", "Ho avuto poco margine per ridurre un impegno quando le richieste aumentavano.")));
+
+        String limits = "Questo questionario originale non è validato: aree, barre e fasce sono editoriali, non norme o misure cliniche. "
+                + "Non distingue ansia, burnout, condizioni mediche o cause delle richieste; carichi di cura, lavoro, denaro e accesso al sostegno possono incidere. "
+                + "Se la pressione o la sofferenza persistono o interferiscono con la vita, considera un confronto con il medico o un professionista indipendentemente dal profilo; in caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di stress percepito sono poco riferite nelle tre aree",
+                "Nelle ultime quattro settimane hai riferito poche occasioni di carico concentrato, imprevisti e margine ridotto. Questo non esclude singoli episodi difficili o esperienze fuori dalle domande.",
+                "Considera se il periodo osservato è stato diverso da altri momenti della tua vita. Un profilo con poche esperienze riferite non certifica assenza di difficoltà. Osserva le situazioni circoscritte che contano per te. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di stress percepito variano tra le tre aree",
+                "Almeno un'area è nella fascia editoriale intermedia e nessuna in quella più alta. Le richieste, gli imprevisti e il margine di gestione possono essere stati vissuti in modi diversi.",
+                "Guarda le tre aree nell'ordine proposto senza trasformare piccole differenze in una classifica. Un periodo con cambiamenti può incidere più sulla prevedibilità che sul numero di richieste. Nota quali contesti accompagnano la variabilità. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di stress percepito emergono soprattutto in un'area",
+                "Una delle tre aree raccoglie risposte più frequenti; le altre emergono meno nel periodo. La concentrazione in un'area descrive una parte delle richieste quotidiane, non un livello generale di stress.",
+                "Potresti aver avuto molte richieste pur mantenendo un certo margine di scelta, oppure il contrario. Osserva l'area emersa e le condizioni che la accompagnano. Il profilo non determina quanto sia sostenibile la situazione. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di stress percepito emergono in più aree",
+                "Almeno due delle tre aree raccolgono risposte più frequenti nelle ultime quattro settimane. L'ampiezza descrive esperienze riferite e non stabilisce durata futura, danno o gravità.",
+                "Osserva se le richieste e il margine disponibile cambiano nel tempo e se interferiscono con attività importanti. Le condizioni materiali e relazionali possono contribuire senza che il test ne determini le cause. Un profilo ampio non è una diagnosi e non dice quale intervento sia adatto. " + limits);
+        saveAreaInsights(id, "carico",
+                "Hai riferito poche occasioni di richieste concentrate; episodi singoli possono comunque contare.",
+                "Hai riferito alcune occasioni di pressione legata agli impegni quotidiani.",
+                "Hai riferito più occasioni di richieste concentrate; questo non misura il numero oggettivo degli impegni.");
+        saveAreaInsights(id, "imprevisti",
+                "Hai riferito pochi cambiamenti o incertezze negli impegni considerati dalle domande.",
+                "Hai riferito alcune occasioni di imprevisti o incertezza temporale.",
+                "Hai riferito più occasioni di imprevisti; non ogni cambiamento è necessariamente dannoso.");
+        saveAreaInsights(id, "margine",
+                "Hai riferito poche occasioni di margine ridotto; il test non misura abilità personali.",
+                "Hai riferito alcune occasioni in cui le possibilità di risposta sembravano limitate.",
+                "Hai riferito più occasioni di margine ridotto; risorse e vincoli del contesto possono incidere.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("stress-percepito", List.of(
+                ref("Italian Perceived Stress Scale validation in precarious workers — Mondo, Sechi e Cabras", "https://doi.org/10.1007/s12144-019-0132-8"),
+                ref("Italian PSS-10 study in teachers — Messineo e Tosto", "https://doi.org/10.3389/fpsyg.2023.1330789"),
+                ref("French Perceived Stress Scale study — Lesage, Berjot e Deschamps", "https://pubmed.ncbi.nlm.nih.gov/22528542/"),
+                ref("Original Perceived Stress Scale — Cohen, Kamarck e Mermelstein", "https://pubmed.ncbi.nlm.nih.gov/6668417/"),
+                ref("PSS systematic review and meta-analytic factor analysis — Yılmaz Koğar e Koğar", "https://doi.org/10.1002/smi.3285"),
+                ref("Stress measurement best practices — Crosswell e Lockwood", "https://doi.org/10.1177/2055102920933072"),
+                ref("Burn-out classification — World Health Organization", "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon")));
         syncReferences("recupero-dopo-lavoro", List.of(
                 ref("Italian work-family recovery study — Molino e colleghi", "https://doi.org/10.1108/CDI-01-2015-0011"),
                 ref("Italian banking recovery study — Giorgi e colleghi", "https://doi.org/10.13075/ijomeh.1896.01333"),
