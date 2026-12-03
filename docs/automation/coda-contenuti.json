@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -872,25 +872,25 @@
     {
       "order": 57,
       "slug": "stress-percepito",
-      "workingTitle": "Stress percepito — Quanto mi sento sotto pressione nella vita quotidiana?",
+      "workingTitle": "Stress percepito: come vivo le richieste quotidiane?",
       "sourceTopic": "Stress percepito",
       "sourceDescription": "Sovraccarico e gestibilità percepita delle richieste quotidiane, anche fuori dal lavoro.",
       "contentMode": "TEST_AND_GUIDE",
       "categoryHint": "Lavoro, studio e stress",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Distinguere stress, ansia e burnout; considerare risorse e condizioni del contesto; non trasferire norme da campioni occupazionali o studenteschi."
+        "areaCount": 3,
+        "itemCount": 12,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
+        "notes": "Tre aree editoriali e 12 item originali riferiti alle ultime quattro settimane; nessun totale visibile. Fasce descrittive non validate; non misura ansia o burnout e non trasferisce norme PSS. Contesto, risorse e limiti delle fonti sono documentati nella specifica v1.0."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-03T13:15:48+01:00",
+        "completedAt": "2026-12-03T13:15:48+01:00",
+        "commitHash": "b2561c66d37453d87fa768d90fb4bbc2a42c0c94",
         "blockReason": null
       }
     },
