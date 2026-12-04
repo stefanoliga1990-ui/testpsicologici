@@ -111,6 +111,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedWorkEngagementInformationTest();
         seedAfterWorkRecoveryInformationTest();
         seedPerceivedStressInformationTest();
+        seedSleepRestInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5803,7 +5804,80 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito più occasioni di margine ridotto; risorse e vincoli del contesto possono incidere.");
     }
 
+    private void seedSleepRestInformationTest() {
+        String id = "sonno-riposo";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Sonno e riposo: come sto vivendo il mio sonno?",
+                "Auto-osservazione informativa",
+                "Esplora tempo disponibile, esperienza del sonno e sonnolenza nelle ultime quattro settimane.",
+                "5 min · 12 domande",
+                "Questionario originale, informativo e non validato per adulti. Pensa alle ultime quattro settimane e ai tuoi consueti periodi di sonno, di notte o di giorno. Le domande non misurano la durata effettiva, non identificano un disturbo e non sostituiscono una valutazione medica.",
+                version, false, "Esperienze riferite di sonno e riposo", "Risposte nell'area", true, 66)
+                .withSeo("Sonno e riposo: test informativo | Spazio Test",
+                        "12 domande originali su tempo disponibile, sonno e sonnolenza diurna. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane e ai tuoi consueti periodi di sonno, di notte o di giorno, con quale frequenza ti è capitato?")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "tempo", "Tempo e orari disponibili", 1);
+        saveArea(id, "sonno", "Avvio e continuità del sonno", 2);
+        saveArea(id, "giorno", "Ristoro e sonnolenza riferiti", 3);
+        saveQuestions(id, List.of(
+                q("tempo", "Ho avuto meno tempo per dormire di quanto avrei desiderato."),
+                q("sonno", "Ho impiegato a lungo ad addormentarmi dopo essermi coricato/a."),
+                q("giorno", "Al risveglio mi sono sentito/a ancora stanco/a."),
+                q("tempo", "Ho dovuto anticipare la sveglia rispetto al tempo di sonno che desideravo."),
+                q("sonno", "Dopo un risveglio durante il sonno, sono rimasto/a sveglio/a a lungo."),
+                q("giorno", "Ho provato sonnolenza mentre svolgevo un'attività durante la giornata."),
+                q("tempo", "Ho dovuto spostare l'orario del sonno da un giorno all'altro."),
+                q("sonno", "Mi sono svegliato/a prima del momento previsto e ho faticato a riprendere sonno."),
+                q("giorno", "Mi sono assopito/a mentre volevo restare sveglio/a."),
+                q("tempo", "Un impegno ha interrotto il tempo che avevo previsto per dormire."),
+                q("sonno", "Il mio periodo di sonno è stato interrotto da risvegli ripetuti."),
+                q("giorno", "Poco dopo essermi alzato/a ho sentito bisogno di altro sonno.")));
+
+        String limits = "Questo questionario originale non è validato: aree, barre e fasce sono editoriali, non norme o misure cliniche. "
+                + "Non distingue insonnia, apnea, disturbi circadiani, condizioni mediche o cause dei cambiamenti; turni, cura, ambiente, dolore e farmaci possono incidere. "
+                + "Se le difficoltà persistono o interferiscono con la vita, parlane con un medico indipendentemente dal profilo. Se ti assopisci alla guida o durante attività pericolose, interrompile in sicurezza e chiedi un parere medico; anche russamento forte o pause respiratorie osservate meritano attenzione. In caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di sonno e riposo esplorate sono poco riferite",
+                "Nelle ultime quattro settimane hai riferito poche occasioni di tempo ridotto, interruzioni del sonno e sonnolenza. Questo non esclude singoli episodi importanti o esperienze fuori dalle domande.",
+                "Osserva se il periodo considerato rispecchia le tue settimane abituali. Una media bassa non certifica un sonno soddisfacente né esclude difficoltà circoscritte. Anche un episodio di assopimento in una situazione pericolosa merita attenzione. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di sonno e riposo variano tra le tre aree",
+                "Almeno un'area è nella fascia editoriale intermedia e nessuna in quella più alta. Tempo disponibile, esperienza del sonno e sonnolenza possono essere variati in modi diversi.",
+                "Guarda le tre aree nell'ordine proposto senza trasformare piccole differenze in una classifica. Un orario variabile può dipendere dagli impegni, mentre la sonnolenza ha possibili spiegazioni diverse. Nota quali circostanze accompagnano la variabilità. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di sonno e riposo emergono soprattutto in un'area",
+                "Una delle tre aree raccoglie risposte più frequenti; le altre emergono meno nel periodo. La concentrazione in un'area non definisce da sola la qualità complessiva del sonno.",
+                "Osserva se l'area emersa riguarda il tempo disponibile, la continuità del sonno o la giornata successiva. Vincoli esterni e condizioni di salute possono contribuire senza che il test ne determini le cause. Anche le esperienze meno frequenti possono avere un impatto importante. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di sonno e riposo emergono in più aree",
+                "Almeno due delle tre aree raccolgono risposte più frequenti nelle ultime quattro settimane. L'ampiezza descrive le esperienze riferite e non stabilisce un disturbo o la sua durata futura.",
+                "Osserva se le difficoltà persistono e se interferiscono con attività importanti o con la sicurezza. Orari, condizioni materiali, salute e altri fattori possono contribuire in modi differenti. Il profilo non indica la causa né quale intervento sia adatto. " + limits);
+        saveAreaInsights(id, "tempo",
+                "Hai riferito poche occasioni di tempo o orari di sonno limitati; vincoli occasionali possono comunque contare.",
+                "Hai riferito alcune occasioni in cui tempo o orari disponibili sono cambiati.",
+                "Hai riferito più occasioni di tempo o orari limitati; questo non giudica le tue scelte né misura le ore dormite.");
+        saveAreaInsights(id, "sonno",
+                "Hai riferito poche occasioni di difficoltà nell'avvio o nella continuità del sonno.",
+                "Hai riferito alcune occasioni di veglia prolungata o risvegli nel periodo di sonno.",
+                "Hai riferito più occasioni di veglia prolungata o risvegli; il test non ne identifica la causa.");
+        saveAreaInsights(id, "giorno",
+                "Hai riferito poche occasioni di stanchezza al risveglio o sonnolenza; un singolo assopimento può comunque contare.",
+                "Hai riferito alcune occasioni di ristoro percepito ridotto o sonnolenza durante la giornata.",
+                "Hai riferito più occasioni di sonnolenza o ristoro ridotto; il test non distingue sonnolenza da altre forme di fatica.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("sonno-riposo", List.of(
+                ref("Italian adult sleep survey — Varghese e colleghi", "https://doi.org/10.1038/s41598-020-72612-4"),
+                ref("Italian PSQI validation — Curcio e colleghi", "https://pubmed.ncbi.nlm.nih.gov/22526760/"),
+                ref("Italian Sleep Condition Indicator validation — Palagini e colleghi", "https://pubmed.ncbi.nlm.nih.gov/26344179/"),
+                ref("Italian shift work and sleep study — Lotti e colleghi", "https://doi.org/10.1007/s00394-025-03600-5"),
+                ref("Catalan multidimensional sleep survey — Dalmases e colleghi", "https://doi.org/10.1371/journal.pone.0194495"),
+                ref("Sleep health conceptual model — Buysse", "https://doi.org/10.5665/sleep.3298"),
+                ref("European Insomnia Guideline — Riemann e colleghi", "https://doi.org/10.1111/jsr.14035"),
+                ref("Sleep apnea symptoms — NHLBI", "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms")));
         syncReferences("stress-percepito", List.of(
                 ref("Italian Perceived Stress Scale validation in precarious workers — Mondo, Sechi e Cabras", "https://doi.org/10.1007/s12144-019-0132-8"),
                 ref("Italian PSS-10 study in teachers — Messineo e Tosto", "https://doi.org/10.3389/fpsyg.2023.1330789"),

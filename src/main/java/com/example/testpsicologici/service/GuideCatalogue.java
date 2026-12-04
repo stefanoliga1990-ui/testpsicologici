@@ -6361,6 +6361,45 @@ public class GuideCatalogue {
                             new GuideReference("A systematic review and meta-analytic confirmatory factor analysis of the perceived stress scale — Yılmaz Koğar e Koğar", "https://doi.org/10.1002/smi.3285", "Revisione del 2024 su 76 campioni PSS-10/14; il modello a due fattori non valida le aree originali dell'app."),
                             new GuideReference("Best practices for stress measurement — Crosswell e Lockwood", "https://doi.org/10.1177/2055102920933072", "Revisione metodologica del 2020: distingue esposizione, valutazione e risposta senza certificare questa misura."),
                             new GuideReference("Burn-out an occupational phenomenon — OMS", "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon", "Chiarimento istituzionale ICD-11 sui confini occupazionali del burnout, non soglia per lo stress percepito."))
+            ),
+            new InformationGuide(
+                    "sonno-riposo", "sonno-riposo",
+                    "Sonno e riposo",
+                    "Sonno e riposo: tempo, continuità e sonnolenza",
+                    "Sonno e riposo: guida | Spazio Test",
+                    "Come leggere tempo disponibile, esperienza del sonno e sonnolenza durante la giornata, con i limiti di un questionario informativo.",
+                    "Il sonno non si riassume in un numero di ore. Tempo disponibile, addormentamento, risvegli e sensazione di ristoro possono cambiare per motivi diversi e meritano una lettura separata.",
+                    List.of(
+                            new GuideSection("In breve", "Tre aspetti del sonno riferito", List.of(
+                                    "La ricerca sulla salute del sonno considera più dimensioni oltre la durata. Le nostre tre aree editoriali osservano tempo e orari disponibili, esperienza del periodo di sonno, ristoro e sonnolenza durante la giornata.",
+                                    "Le dodici domande riguardano le ultime quattro settimane e si applicano anche a chi dorme di giorno. Non stimano quante ore siano state dormite né osservano la respirazione o le fasi del sonno."), List.of()),
+                            new GuideSection("Evidenze italiane ed europee", "Che cosa sappiamo e che cosa non trasferiamo", List.of(
+                                    "Un'indagine su 3120 adulti italiani ha rilevato che soddisfazione e durata riferite non coincidono sempre e variano con condizioni sociali. Le associazioni osservate non spiegano il singolo caso. La PSQI italiana è stata studiata in cinque piccoli gruppi, mentre lo Sleep Condition Indicator italiano è stato studiato in gruppi clinici: nessuna delle due validazioni riguarda le nostre domande.",
+                                    "In Catalogna un'indagine su 4385 persone ha considerato più dimensioni della salute del sonno, escludendo chi lavorava nel turno notturno. Non trasferiamo i punteggi di quella ricerca, né le soglie o i fattori degli strumenti esistenti, alle tre aree dell'app."), List.of()),
+                            new GuideSection("Contesto", "Orari, salute e ambiente", List.of(
+                                    "Turni, impegni di cura, rumore, abitazione, dolore, farmaci, sostanze e condizioni di salute possono incidere sul tempo disponibile o sull'esperienza del sonno. Uno studio trasversale italiano sui lavoratori mostra differenze riferite tra turnisti e non turnisti, senza stabilire cause individuali.",
+                                    "Un orario variabile non equivale automaticamente a insonnia; anche dormire abbastanza ore secondo una regola generale non garantisce di sentirsi riposati. Il questionario non attribuisce responsabilità alla persona."), List.of()),
+                            new GuideSection("Distinzioni", "Quando serve una valutazione diversa", List.of(
+                                    "L'insonnia persistente richiede una valutazione clinica che consideri storia del sonno e salute, e può usare un diario del sonno. Il nostro profilo non identifica insonnia, apnea, disturbi circadiani o altre condizioni.",
+                                    "Russamento forte, pause respiratorie osservate e sonnolenza possono essere motivi per parlarne con un medico. Il test non pone queste domande in modo sufficiente per valutare l'apnea e una risposta bassa non la esclude."), List.of()),
+                            new GuideSection("Risultati", "Come leggere le tre aree", List.of(
+                                    "Le barre mostrano solo la frequenza riferita degli item di ogni area, nell'ordine tempo, sonno e giornata. Le fasce e i quattro profili sono editoriali: non sono diagnosi, norme, percentili o misure della qualità complessiva del sonno.",
+                                    "Un'area alta invita a osservare quelle esperienze e il loro contesto. Un'area bassa non annulla un singolo episodio importante, soprattutto se la sonnolenza ha coinvolto attività che richiedono attenzione."), List.of()),
+                            new GuideSection("Supporto", "Quando parlarne", List.of(
+                                    "Se il sonno o la sonnolenza interferiscono con la vita, persistono o ti preoccupano, parlane con il medico indipendentemente dal profilo. Annotare per alcuni giorni orari, risvegli e sonnolenza può rendere più concreto il confronto, senza fare autodiagnosi.",
+                                    "Se ti assopisci alla guida o durante attività pericolose, interrompile in sicurezza e chiedi un parere medico. In caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato su esperienze riferite di sonno e riposo; nessuna diagnosi o soglia clinica.",
+                    "La guida separa vincoli sugli orari, esperienza notturna e sonnolenza, e spiega perché le scale esistenti non validano le domande originali dell'app.",
+                    List.of(
+                            new GuideReference("Sleep dissatisfaction and insufficient sleep duration in the Italian population — Varghese e colleghi", "https://doi.org/10.1038/s41598-020-72612-4", "Indagine trasversale del 2020 su 3120 adulti italiani: descrive differenze sociali senza stabilire cause individuali."),
+                            new GuideReference("Validity of the Italian version of the Pittsburgh Sleep Quality Index — Curcio e colleghi", "https://pubmed.ncbi.nlm.nih.gov/22526760/", "Studio italiano del 2013 in cinque gruppi di dieci persone; valida la PSQI, non i nostri item o le nostre soglie."),
+                            new GuideReference("Italian validation of the Sleep Condition Indicator: A clinical screening tool to evaluate Insomnia Disorder — Palagini e colleghi", "https://pubmed.ncbi.nlm.nih.gov/26344179/", "Studio del 2015 in gruppi con insonnia, apnea e controlli; riguarda uno strumento clinico distinto."),
+                            new GuideReference("Association between shift work and eating behaviours, sleep quality, and mental health among Italian workers — Lotti e colleghi", "https://doi.org/10.1007/s00394-025-03600-5", "Studio trasversale del 2025 su 322 lavoratori: il turno è un contesto possibile, non una causa dimostrata nel singolo caso."),
+                            new GuideReference("Assessing sleep health in a European population — Dalmases e colleghi", "https://doi.org/10.1371/journal.pone.0194495", "Indagine catalana del 2018 su 4385 persone, senza turnisti notturni; non fornisce norme per l'app."),
+                            new GuideReference("Sleep health: can we define it? Does it matter? — Buysse", "https://doi.org/10.5665/sleep.3298", "Proposta concettuale del 2014 sulla multidimensionalità del sonno, non validazione delle nostre aree."),
+                            new GuideReference("The European Insomnia Guideline — Riemann e colleghi", "https://doi.org/10.1111/jsr.14035", "Linea guida europea del 2023 sulla valutazione e il trattamento dell'insonnia cronica, distinta dal nostro questionario generale."),
+                            new GuideReference("Sleep apnea symptoms — NHLBI/NIH", "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms", "Fonte istituzionale per russamento, pause respiratorie e sonnolenza; i sintomi non bastano per una diagnosi."))
             )
     );
 

@@ -103,7 +103,8 @@ public class TopicClusterCatalogue {
                             "flessibilita-psicologica",
                             "apprezzamento-corpo",
                             "soddisfazione-vita",
-                            "empatia-percepita"
+                            "empatia-percepita",
+                            "sonno-riposo"
                     )),
             new TopicCluster(
                     "lavoro-studio-e-stress",
@@ -137,6 +138,10 @@ public class TopicClusterCatalogue {
         }
         if ("burnout-percepito".equals(testId)) {
             return List.of("resilienza-psicologica", "umore-depresso", "soddisfazione-vita")
+                    .stream().limit(maximum).toList();
+        }
+        if ("sonno-riposo".equals(testId)) {
+            return List.of("soddisfazione-vita", "resilienza-psicologica", "autocompassione")
                     .stream().limit(maximum).toList();
         }
         if ("autocompassione".equals(testId)) {

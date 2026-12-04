@@ -13,6 +13,14 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1038/s41598-020-72612-4", "Indagine su 3120 adulti italiani: distingue soddisfazione e durata riferite e documenta differenze sociali, senza validare l'app."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/22526760/", "Validazione italiana PSQI in 50 persone di cinque gruppi: informa le componenti del sonno, non gli item originali."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/26344179/", "Validazione italiana SCI in gruppi clinici e controlli: distingue la valutazione dell'insonnia dal questionario informativo."),
+            entry("https://doi.org/10.1007/s00394-025-03600-5", "Studio italiano trasversale su 322 lavoratori: documenta il contesto dei turni senza attribuire cause individuali."),
+            entry("https://doi.org/10.1371/journal.pone.0194495", "Indagine catalana multidimensionale, esclusi turnisti notturni: non fornisce norme o struttura per l'app."),
+            entry("https://doi.org/10.5665/sleep.3298", "Proposta sulla salute multidimensionale del sonno: fonda la distinzione concettuale, non le tre aree editoriali."),
+            entry("https://doi.org/10.1111/jsr.14035", "Linea guida europea sull'insonnia cronica: orienta al consulto clinico, non offre soglie per l'app."),
+            entry("https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms", "Fonte istituzionale sui sintomi di apnea: sostiene il rinvio al medico, non una diagnosi dall'app."),
             entry("https://doi.org/10.1007/s12144-019-0132-8", "Validazione PSS su 649 lavoratori precari italiani: informa il costrutto, non le aree o soglie dell'app."),
             entry("https://doi.org/10.3389/fpsyg.2023.1330789", "Studio italiano PSS-10 su 1179 insegnanti: struttura e invarianza della scala studiata, non degli item originali."),
             entry("https://pubmed.ncbi.nlm.nih.gov/22528542/", "Studio francese delle versioni PSS in lavoratori: evidenza europea settoriale non trasferibile all'app."),

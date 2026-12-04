@@ -96,7 +96,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("motivazione-personale", history("2026-11-30", "2026-11-30")),
             entry("coinvolgimento-lavoro", history("2026-12-01", "2026-12-01")),
             entry("recupero-dopo-lavoro", history("2026-12-02", "2026-12-02")),
-            entry("stress-percepito", history("2026-12-03", "2026-12-03"))
+            entry("stress-percepito", history("2026-12-03", "2026-12-03")),
+            entry("sonno-riposo", history("2026-12-04", "2026-12-04"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {
