@@ -1090,6 +1090,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("autoefficacia-percepita", List.of(
+                    new RecommendedReading(
+                            "Autoefficacia. Teoria e applicazioni",
+                            "Albert Bandura",
+                            "Un'opera di riferimento sulla teoria sociocognitiva dell'autoefficacia e sulle sue applicazioni in diversi contesti.",
+                            "È una trattazione specialistica: non valida il questionario originale né predice la riuscita di una singola azione.",
+                            "https://www.amazon.it/-/en/Autoefficacia-Teoria-applicazioni-Albert-Bandura/dp/8879463527?dib=eyJ2IjoiMSJ9.cDCeMRczWpx9Kqq_9wat_g.cdx1ODOhQvL5v6tNW2YCPD1spj1wYt9vgx1mx8hrDu0&dib_tag=se&keywords=9788879463522&qid=1796392929&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=d2102e38e88095644c42711b0887b7c2&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Capitale psicologico. Un asset chiave del terzo millennio",
+                            "Annalisa Rolandi (a cura di)",
+                            "Un volume collettaneo sul lavoro con un capitolo dedicato alla teoria, allo sviluppo e alla ricerca sulle convinzioni di efficacia personale.",
+                            "Tratta l'autoefficacia nel contesto organizzativo insieme ad altre risorse: non estende le conclusioni a ogni situazione quotidiana e non interpreta il questionario.",
+                            "https://www.amazon.it/-/en/Capitale-psicologico-asset-chiave-millennio/dp/8891725609?crid=38NRXNNIUVOJ3&dib=eyJ2IjoiMSJ9.849tS9iwsfN8txpEbA1EdQ.-g5YxxThdF002tvkwa1nowuXJckpE51qAhNiBkDyeuo&dib_tag=se&keywords=9788891725608&qid=1796392966&sprefix=9788891725608%2Caps%2C196&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=4fb32f9ba73904de0f2d21ed5cb2bea1&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",

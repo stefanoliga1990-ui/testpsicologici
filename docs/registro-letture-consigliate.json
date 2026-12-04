@@ -3815,7 +3815,66 @@
         }
       ]
     },
-    { "topicId": "autoefficacia-percepita", "testId": "autoefficacia-percepita", "guideSlug": "autoefficacia-percepita", "title": "Autoefficacia percepita: sentirsi in grado di agire", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "autoefficacia-percepita",
+      "testId": "autoefficacia-percepita",
+      "guideSlug": "autoefficacia-percepita",
+      "title": "Autoefficacia percepita: sentirsi in grado di agire",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": ["capitale psicologico nel lavoro"],
+      "fallbackRationale": "Il volume di Bandura espone direttamente la teoria dell'autoefficacia. Il secondo libro colloca le convinzioni di efficacia fra le risorse psicologiche studiate nel lavoro e dedica loro un capitolo con teoria, sviluppo, ricerca italiana e internazionale e misura. Il suo ambito organizzativo è più specifico delle situazioni quotidiane esplorate dal questionario: il collegamento è il costrutto, non una generalizzazione dei risultati sul lavoro a ogni contesto.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Autoefficacia",
+          "subtitle": "Teoria e applicazioni",
+          "placeholderCover": true,
+          "authors": ["Albert Bandura"],
+          "publisher": "Erickson",
+          "isbn13": "9788879463522",
+          "publicationYear": 2000,
+          "format": "brossura",
+          "editorialRole": "Opera teorica di riferimento sul costrutto dell'autoefficacia e sulle sue applicazioni in diversi contesti",
+          "audience": "Studenti, professionisti e lettori interessati a una trattazione scientifica approfondita",
+          "description": "Espone il ruolo delle convinzioni di efficacia personale nella teoria sociocognitiva e ne discute le applicazioni in istruzione, salute, lavoro e altri ambiti.",
+          "limit": "È un volume specialistico e ampio; la teoria non valida le dodici domande originali dell'app né permette di prevedere l'esito di un'azione individuale.",
+          "primarySources": [{"label": "Scheda editore", "url": "https://www.erickson.it/it/autoefficacia"}, {"label": "Anteprima editore dell'edizione cartacea con ISBN", "url": "https://static.erickson.it/prod/files/ItemVariant/itemvariant_sfoglialibro/177840_9788879463522_h62_autoefficacia.pdf"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8879463527",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Autoefficacia-Teoria-applicazioni-Albert-Bandura/dp/8879463527?dib=eyJ2IjoiMSJ9.cDCeMRczWpx9Kqq_9wat_g.cdx1ODOhQvL5v6tNW2YCPD1spj1wYt9vgx1mx8hrDu0&dib_tag=se&keywords=9788879463522&qid=1796392929&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=d2102e38e88095644c42711b0887b7c2&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Capitale psicologico",
+          "subtitle": "Un asset chiave del terzo millennio",
+          "placeholderCover": true,
+          "authors": ["Annalisa Rolandi (a cura di)"],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788891725608",
+          "publicationYear": 2015,
+          "format": "brossura",
+          "editorialRole": "Volume collettaneo di psicologia del lavoro con un capitolo dedicato alle convinzioni di efficacia personale",
+          "audience": "Studenti, professionisti delle risorse umane e lettori con interesse accademico per il lavoro",
+          "description": "Inquadra l'autoefficacia fra le componenti del capitale psicologico e include un capitolo su teoria sociocognitiva, sviluppo, ricerca italiana e internazionale e misura dell'efficacia personale.",
+          "limit": "L'autoefficacia è solo una delle risorse trattate e il contesto è quello lavorativo. Non descrive ogni situazione della vita quotidiana né interpreta il risultato del questionario originale.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea e indice", "url": "https://www.francoangeli.it/Libro/9788891733238/Capitale%20psicologico"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8891725609",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Capitale-psicologico-asset-chiave-millennio/dp/8891725609?crid=38NRXNNIUVOJ3&dib=eyJ2IjoiMSJ9.849tS9iwsfN8txpEbA1EdQ.-g5YxxThdF002tvkwa1nowuXJckpE51qAhNiBkDyeuo&dib_tag=se&keywords=9788891725608&qid=1796392966&sprefix=9788891725608%2Caps%2C196&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=4fb32f9ba73904de0f2d21ed5cb2bea1&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "speranza-obiettivi", "testId": "speranza-obiettivi", "guideSlug": "speranza-obiettivi", "title": "Speranza orientata agli obiettivi", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "ottimismo", "testId": "ottimismo", "guideSlug": "ottimismo", "title": "Ottimismo", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "gratitudine", "testId": "gratitudine", "guideSlug": "gratitudine", "title": "Gratitudine", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
