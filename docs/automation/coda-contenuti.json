@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -897,25 +897,25 @@
     {
       "order": 58,
       "slug": "sonno-riposo",
-      "workingTitle": "Sonno e riposo — Come sto vivendo il mio sonno?",
+      "workingTitle": "Sonno e riposo: come sto vivendo il mio sonno?",
       "sourceTopic": "Sonno e riposo",
       "sourceDescription": "Addormentamento, continuità del sonno e sensazione di riposo durante il giorno.",
       "contentMode": "TEST_AND_GUIDE",
       "categoryHint": "Emozioni, risorse e benessere",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Questionario informativo, senza diagnosi di insonnia o altri disturbi del sonno; considerare turni, salute e contesto; non copiare item o soglie del PSQI."
+        "areaCount": 3,
+        "itemCount": 12,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
+        "notes": "Tre aree editoriali e 12 item originali riferiti alle ultime quattro settimane; nessun totale visibile. Fasce descrittive non validate; non identifica insonnia, apnea o cause mediche e non trasferisce item, soglie o norme di strumenti esistenti. Contesto, sicurezza e limiti delle fonti sono documentati nella specifica v1.0."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-04T13:11:12+01:00",
+        "completedAt": "2026-12-04T13:11:12+01:00",
+        "commitHash": "269537937083f09c841b176c9ec3af126889fbe1",
         "blockReason": null
       }
     },
