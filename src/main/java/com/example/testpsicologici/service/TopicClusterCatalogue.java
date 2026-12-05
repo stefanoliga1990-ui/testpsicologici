@@ -104,7 +104,8 @@ public class TopicClusterCatalogue {
                             "apprezzamento-corpo",
                             "soddisfazione-vita",
                             "empatia-percepita",
-                            "sonno-riposo"
+                            "sonno-riposo",
+                            "rapporto-rabbia"
                     )),
             new TopicCluster(
                     "lavoro-studio-e-stress",
@@ -142,6 +143,10 @@ public class TopicClusterCatalogue {
         }
         if ("sonno-riposo".equals(testId)) {
             return List.of("soddisfazione-vita", "resilienza-psicologica", "autocompassione")
+                    .stream().limit(maximum).toList();
+        }
+        if ("rapporto-rabbia".equals(testId)) {
+            return List.of("intelligenza-emotiva", "autocompassione", "flessibilita-psicologica")
                     .stream().limit(maximum).toList();
         }
         if ("autocompassione".equals(testId)) {

@@ -6400,6 +6400,42 @@ public class GuideCatalogue {
                             new GuideReference("Sleep health: can we define it? Does it matter? — Buysse", "https://doi.org/10.5665/sleep.3298", "Proposta concettuale del 2014 sulla multidimensionalità del sonno, non validazione delle nostre aree."),
                             new GuideReference("The European Insomnia Guideline — Riemann e colleghi", "https://doi.org/10.1111/jsr.14035", "Linea guida europea del 2023 sulla valutazione e il trattamento dell'insonnia cronica, distinta dal nostro questionario generale."),
                             new GuideReference("Sleep apnea symptoms — NHLBI/NIH", "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms", "Fonte istituzionale per russamento, pause respiratorie e sonnolenza; i sintomi non bastano per una diagnosi."))
+            ),
+            new InformationGuide(
+                    "rapporto-rabbia", "rapporto-rabbia",
+                    "Rabbia",
+                    "Rabbia: come nasce, si esprime e persiste",
+                    "Rabbia: esperienze e reazioni | Spazio Test",
+                    "Guida per distinguere l'emozione della rabbia, le reazioni durante un confronto e ciò che resta dopo, senza etichette o diagnosi.",
+                    "Provare rabbia non equivale ad agire in modo aggressivo. Le occasioni, le reazioni e il tempo necessario per ritrovare calma possono variare: il contesto conta quanto le risposte riferite.",
+                    List.of(
+                            new GuideSection("In breve", "Emozione, azione e contesto", List.of(
+                                    "La rabbia è un'emozione comune. Può accompagnare un torto percepito, un limite violato o una minaccia reale; la sua presenza non dice da sola se una reazione sia appropriata o pericolosa.",
+                                    "Alzare la voce, interrompere o prendere distanza sono azioni diverse. Una pausa può aiutare a non intensificare un confronto, soprattutto quando viene comunicata e ripresa in condizioni sicure."), List.of()),
+                            new GuideSection("Evidenze italiane ed europee", "Che cosa mostrano gli studi", List.of(
+                                    "Uno studio italiano ha sviluppato lo strumento InAn su un campione soprattutto di dipendenti comunali di Brescia. La sua analisi fattoriale ha riguardato 381 persone e non convalida le dodici domande originali di questa app. Anche l'adattamento italiano della STAXI-2 è uno strumento differente.",
+                                    "Uno studio olandese sulla STAXI-2 distingue esperienza, espressione e controllo della rabbia in campioni di studenti, popolazione generale e pazienti. Alcuni fattori di controllo differivano dalla struttura proposta originariamente: per questo non trasferiamo fattori o norme all'app."), List.of()),
+                            new GuideSection("Prima e durante", "Che cosa osservare", List.of(
+                                    "Può essere utile distinguere situazione, sensazioni corporee, urgenza di risposta e azioni compiute. Le dodici domande chiedono la frequenza riferita nelle ultime quattro settimane; non raccolgono la gravità dell'episodio né il punto di vista delle altre persone.",
+                                    "Una minaccia, una discriminazione, un contesto coercitivo, stress, dolore o poco sonno possono cambiare le possibilità di risposta. Non usare il profilo per attribuire colpa a chi prova rabbia o per giustificare minacce e aggressioni."), List.of()),
+                            new GuideSection("Dopo", "Quando la rabbia rimane", List.of(
+                                    "Pensare ancora a un episodio e sentire riaccendersi la rabbia sono esperienze distinte dalle reazioni nel confronto. Una meta-analisi su adulti ha studiato associazioni tra rabbia e strategie come ruminazione e soppressione; i dati erano soprattutto trasversali e non spiegano il singolo caso.",
+                                    "Il questionario sulla ruminazione mentale tratta pensieri ripetitivi di molti contenuti; qui il riferimento è soltanto a episodi di rabbia. Né questo confronto né le medie dell'app stabiliscono un disturbo."), List.of()),
+                            new GuideSection("Risultati", "Come leggere tre aree separate", List.of(
+                                    "Le barre rappresentano frequenze riferite di attivazione, reazioni nel confronto e persistenza. Fasce e profili sono editoriali, non norme, percentili, diagnosi o previsioni di aggressività. Non esiste un totale di rabbia interpretabile.",
+                                    "Risposte basse possono riflettere poche occasioni di rabbia e non certificano autocontrollo. Risposte alte nell'area delle reazioni includono anche l'allontanamento, che può essere protettivo. Una media non cancella un singolo episodio dannoso."), List.of()),
+                            new GuideSection("Supporto", "Quando chiedere aiuto", List.of(
+                                    "Se episodi o reazioni ti preoccupano, persistono o interferiscono con la vita, considera un confronto con uno psicologo, psicoterapeuta o medico. Se temi di minacciare o ferire qualcuno, interrompi il confronto in sicurezza e cerca supporto competente indipendentemente dal risultato.",
+                                    "Se subisci minacce, controllo o aggressioni, la tua sicurezza conta indipendentemente dalle risposte dell'altra persona. In caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato su esperienze riferite di rabbia; nessuna diagnosi, classificazione personale o previsione di violenza.",
+                    "La guida distingue emozione, reazioni e persistenza e spiega perché gli strumenti di ricerca non convalidano i dodici item originali.",
+                    List.of(
+                            new GuideReference("Inside the anger: development and validation of a new questionnaire — Manfredi e colleghi", "https://doi.org/10.1186/s12888-025-07465-0", "Studio italiano del 2025: 381 persone nell'analisi fattoriale, soprattutto dipendenti comunali di Brescia; non valida gli item dell'app."),
+                            new GuideReference("Anger Assessment in Clinical and Nonclinical Populations — Lievaart, Franken e Hovens", "https://doi.org/10.1002/jclp.22253", "Studio olandese del 2016 su STAXI-2 in tre campioni; informa le distinzioni concettuali, non la struttura editoriale dell'app."),
+                            new GuideReference("Anger and emotion regulation strategies: a meta-analysis — Pop e colleghi", "https://pubmed.ncbi.nlm.nih.gov/40011764/", "Meta-analisi del 2025 su 81 studi adulti, prevalentemente trasversali; associazioni non causali."),
+                            new GuideReference("Emotion Regulation and Aggression: A Systematic Review and Meta-Analysis — Smith e colleghi", "https://doi.org/10.1002/ab.70055", "Meta-analisi del 2026: distingue esiti di aggressione da esperienza della rabbia; nessuna previsione individuale."),
+                            new GuideReference("Anger management — Healthdirect Australia", "https://www.healthdirect.gov.au/treatments-and-self-care/anger-management", "Fonte istituzionale secondaria sulla distinzione tra emozione, aggressione e violenza; non informa scoring o fattori."))
             )
     );
 

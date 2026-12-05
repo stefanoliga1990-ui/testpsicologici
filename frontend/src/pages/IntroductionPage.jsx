@@ -24,6 +24,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isAfterWorkRecovery = test.id === 'recupero-dopo-lavoro';
   const isPerceivedStress = test.id === 'stress-percepito';
   const isSleepRest = test.id === 'sonno-riposo';
+  const isAngerExperience = test.id === 'rapporto-rabbia';
   const attachmentStyles = [
     'Orientamento sicuro',
     'Orientamento ansioso-preoccupato',
@@ -72,6 +73,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
             ? 'Le tre aree descrivono carico, imprevisti e margine percepito nelle ultime quattro settimane. Non misurano eventi oggettivi, ansia o capacità personale.'
             : isSleepRest
             ? 'Le tre aree descrivono tempo e orari disponibili, esperienza del sonno e sonnolenza nelle ultime quattro settimane. Non identificano insonnia, apnea o cause mediche.'
+            : isAngerExperience
+            ? 'Le tre aree descrivono attivazione, reazioni nel confronto e persistenza della rabbia nelle ultime quattro settimane. Non misurano aggressività o pericolosità.'
             : isPersonalGoalMotivation
             ? 'Le quattro aree descrivono motivi riferiti a un solo obiettivo attuale. Non misurano quanta motivazione hai né definiscono la qualità della persona.'
             : isBodyAppreciation
@@ -112,6 +115,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
             ? 'Il risultato descrive tre esperienze riferite di stress percepito, senza un totale interpretabile. Le barre e le fasce sono editoriali, non norme o misure cliniche.'
             : isSleepRest
             ? 'Il risultato descrive tre aspetti riferiti del sonno e del riposo, senza un totale interpretabile. Le barre e le fasce sono editoriali, non norme o diagnosi.'
+            : isAngerExperience
+            ? 'Il risultato descrive frequenze riferite in tre aree, senza un totale di rabbia. Le fasce sono editoriali: allontanarsi da un confronto può essere una pausa protettiva.'
             : isPersonalGoalMotivation
             ? 'Il risultato descrive quattro forme di motivo senza un totale interpretabile. Le barre e le fasce sono editoriali, non previsioni di successo o giudizi sull’obiettivo.'
             : isBodyAppreciation

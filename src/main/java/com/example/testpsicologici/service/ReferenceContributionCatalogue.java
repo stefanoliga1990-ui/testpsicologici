@@ -13,6 +13,11 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1186/s12888-025-07465-0", "Studio italiano InAn in campione locale: documenta la multidimensionalità della rabbia senza validare item o soglie dell'app."),
+            entry("https://doi.org/10.1002/jclp.22253", "Studio olandese STAXI-2: distingue esperienza, espressione e controllo, con fattori non trasferibili al questionario originale."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/40011764/", "Meta-analisi di 81 studi adulti su rabbia e strategie di regolazione: informa la distinzione tra persistenza e reazione, non la causalità individuale."),
+            entry("https://doi.org/10.1002/ab.70055", "Meta-analisi su regolazione e aggressione: ricorda che un'associazione di gruppo non predice la condotta del singolo."),
+            entry("https://www.healthdirect.gov.au/treatments-and-self-care/anger-management", "Fonte sanitaria istituzionale secondaria: distingue rabbia come emozione da aggressione e violenza come azioni."),
             entry("https://doi.org/10.1038/s41598-020-72612-4", "Indagine su 3120 adulti italiani: distingue soddisfazione e durata riferite e documenta differenze sociali, senza validare l'app."),
             entry("https://pubmed.ncbi.nlm.nih.gov/22526760/", "Validazione italiana PSQI in 50 persone di cinque gruppi: informa le componenti del sonno, non gli item originali."),
             entry("https://pubmed.ncbi.nlm.nih.gov/26344179/", "Validazione italiana SCI in gruppi clinici e controlli: distingue la valutazione dell'insonnia dal questionario informativo."),

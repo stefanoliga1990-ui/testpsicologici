@@ -112,6 +112,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedAfterWorkRecoveryInformationTest();
         seedPerceivedStressInformationTest();
         seedSleepRestInformationTest();
+        seedAngerExperienceInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5868,7 +5869,77 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito più occasioni di sonnolenza o ristoro ridotto; il test non distingue sonnolenza da altre forme di fatica.");
     }
 
+    private void seedAngerExperienceInformationTest() {
+        String id = "rapporto-rabbia";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Rabbia: come la vivo e come reagisco?",
+                "Auto-osservazione informativa",
+                "Esplora comparsa, reazioni e persistenza della rabbia nelle ultime quattro settimane.",
+                "5 min · 12 domande",
+                "Questionario originale, informativo e non validato per adulti. Pensa alle ultime quattro settimane e alle occasioni in cui hai provato rabbia. Le risposte non definiscono la tua personalità, non prevedono aggressività e non sostituiscono un confronto professionale.",
+                version, false, "Esperienze riferite di rabbia", "Risposte nell'area", true, 67)
+                .withSeo("Rabbia: test informativo su reazioni e persistenza | Spazio Test",
+                        "12 domande originali su attivazione, reazioni nel confronto e persistenza della rabbia. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane, con quale frequenza ti è capitato quanto segue quando hai provato rabbia? Se non hai avuto occasioni, indica Mai.")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "attivazione", "Comparsa e attivazione", 1);
+        saveArea(id, "reazioni", "Reazioni nel confronto", 2);
+        saveArea(id, "persistenza", "Dopo l'episodio", 3);
+        saveQuestions(id, List.of(
+                q("attivazione", "Ho sentito la rabbia aumentare rapidamente."),
+                q("reazioni", "Ho alzato la voce mentre ero arrabbiato/a."),
+                q("persistenza", "Ho continuato a sentirmi arrabbiato/a dopo la fine della situazione."),
+                q("attivazione", "Ho sentito tensione nel corpo mentre ero arrabbiato/a."),
+                q("reazioni", "Ho interrotto una persona mentre parlava durante un confronto."),
+                q("persistenza", "Ho ripensato più volte a un episodio che mi aveva fatto arrabbiare."),
+                q("attivazione", "Ho sentito l'urgenza di rispondere subito mentre ero arrabbiato/a."),
+                q("reazioni", "Ho usato parole brusche mentre ero arrabbiato/a."),
+                q("persistenza", "Ho faticato a riprendere la mia attività dopo un episodio di rabbia."),
+                q("attivazione", "Ho faticato a concentrarmi su altro mentre ero arrabbiato/a."),
+                q("reazioni", "Mi sono allontanato/a da un confronto mentre ero arrabbiato/a."),
+                q("persistenza", "Ho sentito tornare la rabbia ricordando un episodio precedente.")));
+
+        String limits = "Questo questionario originale non è validato: aree, barre e fasce sono editoriali, non norme o misure cliniche. "
+                + "La rabbia è un'emozione; le risposte non valutano pericolosità, violenza o sicurezza di un rapporto. Allontanarsi da un confronto può essere una pausa protettiva. "
+                + "Se la rabbia o le reazioni ti preoccupano o interferiscono con la vita, considera un confronto con un professionista. Un singolo episodio di minacce o aggressione merita attenzione indipendentemente dal profilo; in caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di rabbia esplorate sono poco riferite",
+                "Nelle ultime quattro settimane hai riferito poche occasioni di attivazione, reazioni nel confronto e persistenza. Questo può anche dipendere da poche occasioni di rabbia e non esclude un episodio importante.",
+                "Osserva se il periodo considerato rispecchia le tue settimane abituali. Le risposte basse non certificano la capacità di gestire la rabbia né cancellano difficoltà circoscritte. Nota il contesto degli episodi che ricordi. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di rabbia variano tra le tre aree",
+                "Almeno un'area è nella fascia editoriale intermedia e nessuna in quella più alta. Attivazione, reazioni nel confronto e persistenza possono comparire con frequenze diverse.",
+                "Guarda le aree nell'ordine proposto senza trasformare differenze piccole in una classifica. Parlare con voce alta e prendere distanza sono reazioni diverse, e la seconda può proteggere. Osserva quali situazioni accompagnano questa variabilità. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di rabbia emergono soprattutto in un'area",
+                "Una delle tre aree raccoglie risposte più frequenti; le altre emergono meno nel periodo. La concentrazione in un'area non definisce da sola il tuo rapporto complessivo con la rabbia.",
+                "Osserva se emerge l'attivazione, la reazione nel confronto o ciò che rimane dopo. Situazioni di minaccia, potere e stress possono cambiare il significato delle stesse risposte. Anche esperienze meno frequenti possono avere conseguenze importanti. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di rabbia emergono in più aree",
+                "Almeno due delle tre aree raccolgono risposte più frequenti nelle ultime quattro settimane. L'ampiezza descrive solo le esperienze riferite, senza indicare aggressività o un tratto stabile.",
+                "Osserva persistenza, contesti ed eventuale interferenza nella vita quotidiana. Una maggiore frequenza non spiega perché la rabbia sia comparsa né che cosa fosse giustificato in quella situazione. Il profilo non individua un intervento adatto alla tua storia. " + limits);
+        saveAreaInsights(id, "attivazione",
+                "Hai riferito poche occasioni di aumento rapido, tensione o urgenza di risposta; il numero di occasioni può essere stato limitato.",
+                "Hai riferito alcune occasioni di attivazione mentre provavi rabbia.",
+                "Hai riferito più occasioni di attivazione; questo non indica aggressività o perdita di controllo.");
+        saveAreaInsights(id, "reazioni",
+                "Hai riferito poche occasioni delle reazioni nel confronto esplorate; singoli episodi possono comunque contare.",
+                "Hai riferito alcune occasioni di voce alzata, parole brusche, interruzione o allontanamento.",
+                "Hai riferito più occasioni delle reazioni esplorate; allontanarsi può essere una pausa protettiva, non un comportamento dannoso in sé.");
+        saveAreaInsights(id, "persistenza",
+                "Hai riferito poche occasioni in cui la rabbia è rimasta o è tornata dopo un episodio.",
+                "Hai riferito alcune occasioni di persistenza o ritorno del pensiero dopo un episodio.",
+                "Hai riferito più occasioni in cui la rabbia è rimasta o è tornata; il test non misura la durata né le cause.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("rapporto-rabbia", List.of(
+                ref("Italian Inside the Anger study — Manfredi e colleghi", "https://doi.org/10.1186/s12888-025-07465-0"),
+                ref("Dutch STAXI-2 validation — Lievaart, Franken e Hovens", "https://doi.org/10.1002/jclp.22253"),
+                ref("Anger and emotion regulation meta-analysis — Pop e colleghi", "https://pubmed.ncbi.nlm.nih.gov/40011764/"),
+                ref("Emotion regulation and aggression meta-analysis — Smith e colleghi", "https://doi.org/10.1002/ab.70055"),
+                ref("Anger management — Healthdirect Australia", "https://www.healthdirect.gov.au/treatments-and-self-care/anger-management")));
         syncReferences("sonno-riposo", List.of(
                 ref("Italian adult sleep survey — Varghese e colleghi", "https://doi.org/10.1038/s41598-020-72612-4"),
                 ref("Italian PSQI validation — Curcio e colleghi", "https://pubmed.ncbi.nlm.nih.gov/22526760/"),
