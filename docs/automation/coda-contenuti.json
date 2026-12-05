@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -922,25 +922,25 @@
     {
       "order": 59,
       "slug": "rapporto-rabbia",
-      "workingTitle": "Rapporto con la rabbia — Cosa succede quando mi arrabbio?",
+      "workingTitle": "Rabbia: come la vivo e come reagisco?",
       "sourceTopic": "Rapporto con la rabbia",
       "sourceDescription": "Situazioni in cui emerge la rabbia, modalità di espressione e ritorno alla calma.",
       "contentMode": "TEST_AND_GUIDE",
       "categoryHint": "Emozioni, risorse e benessere",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Distinguere emozione, espressione e aggressione; non etichettare la persona né inferire pericolosità; verificare sovrapposizioni con regolazione emotiva e ruminazione."
+        "areaCount": 3,
+        "itemCount": 12,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
+        "notes": "Tre aree editoriali e 12 item originali riferiti alle ultime quattro settimane; nessun totale visibile. Fasce descrittive non validate; la rabbia come emozione resta distinta da azioni, aggressività e sicurezza. L'allontanamento può essere protettivo. Sovrapposizioni con ruminazione e assertività, fonti e limiti sono nella specifica v1.0."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-05T13:11:07+01:00",
+        "completedAt": "2026-12-05T13:11:07+01:00",
+        "commitHash": "25e958fb8ef01614bf330f48d64a0f916616247c",
         "blockReason": null
       }
     },
