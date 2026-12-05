@@ -3875,7 +3875,66 @@
         }
       ]
     },
-    { "topicId": "speranza-obiettivi", "testId": "speranza-obiettivi", "guideSlug": "speranza-obiettivi", "title": "Speranza orientata agli obiettivi", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "speranza-obiettivi",
+      "testId": "speranza-obiettivi",
+      "guideSlug": "speranza-obiettivi",
+      "title": "Speranza orientata agli obiettivi",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": ["psicologia positiva", "speranza e ottimismo nella psicologia clinica"],
+      "fallbackRationale": "Non sono emersi due volumi italiani solidi e disponibili dedicati specificamente al modello di Snyder su percorsi e slancio verso gli obiettivi. Boniwell dedica un capitolo a ottimismo e speranza e un altro a valori, motivazioni e scopi di vita: offre il contesto della psicologia positiva, senza identificare tutte le forme di speranza con il modello del test. Ruini tratta gli interventi per ottimismo e speranza nell'ambito clinico: consente di approfondire il ruolo del costrutto in un campo specifico, ma non è una guida alla lettura del questionario né un manuale centrato su Snyder.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "La scienza della felicità",
+          "subtitle": "Introduzione alla psicologia positiva",
+          "placeholderCover": true,
+          "authors": ["Ilona Boniwell"],
+          "publisher": "il Mulino",
+          "isbn13": "9788815260574",
+          "publicationYear": 2016,
+          "format": "brossura",
+          "editorialRole": "Introduzione alla psicologia positiva con capitoli dedicati a ottimismo e speranza e a valori, motivazioni e scopi di vita",
+          "audience": "Lettori interessati a una panoramica della psicologia positiva e studenti",
+          "description": "Presenta i principali temi della psicologia positiva; l'indice dell'editore include un capitolo su ottimismo e speranza e uno su valori, motivazioni e scopi di vita.",
+          "limit": "La speranza è uno dei molti temi del volume. Non è una trattazione dedicata ai due aspetti della teoria di Snyder, né consente di interpretare o validare il questionario originale.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea e indice", "url": "https://www.mulino.it/isbn/9788815260574"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8815260579",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/scienza-felicit%C3%A0-Introduzione-psicologia-positiva/dp/8815260579?dib=eyJ2IjoiMSJ9.FK-fbPuB6gCRprY7YLnjUQ.RO-FeDzxNlgHXcdjg0EB2WFb46Fw_nmqR0M6oYFORUQ&dib_tag=se&keywords=9788815260574&qid=1796479258&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=08a141d9436cc6283430669de233e390&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Psicologia positiva e psicologia clinica",
+          "subtitle": "Una prospettiva integrata",
+          "placeholderCover": true,
+          "authors": ["Chiara Ruini"],
+          "publisher": "il Mulino",
+          "isbn13": "9788815293381",
+          "publicationYear": 2021,
+          "format": "brossura",
+          "editorialRole": "Manuale accademico sull'integrazione fra psicologia positiva e clinica, con una sezione sugli interventi per ottimismo e speranza",
+          "audience": "Studenti e professionisti della psicologia interessati al contesto clinico",
+          "description": "Esamina la psicologia positiva nel lavoro clinico, l'assessment del benessere e gli interventi, includendo una sezione su ottimismo e speranza.",
+          "limit": "Il focus è la psicologia clinica positiva nel suo insieme; la sezione sulla speranza non equivale a una trattazione della scala di Snyder e non offre indicazioni terapeutiche personalizzate o una validazione del test dell'app.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea e indice", "url": "https://www.mulino.it/isbn/9788815293381"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8815293388",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Psicologia-positiva-psicologia-prospettiva-integrata/dp/8815293388?crid=2Q95CZDG303WV&dib=eyJ2IjoiMSJ9.ks73y5TGOZWvlbfiM6IX8A.DMK6Oo8J4BC1cGBPIJCCWLmHPu2X47ZHXbp6DhweD5M&dib_tag=se&keywords=9788815293381&qid=1796479292&sprefix=9788815293381%2Caps%2C136&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=9875dbc319bcaa0d02739b85f23a65d7&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "ottimismo", "testId": "ottimismo", "guideSlug": "ottimismo", "title": "Ottimismo", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "gratitudine", "testId": "gratitudine", "guideSlug": "gratitudine", "title": "Gratitudine", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "assaporare-momenti-positivi", "testId": "assaporare-momenti-positivi", "guideSlug": "assaporare-momenti-positivi", "title": "Assaporare i momenti positivi", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

@@ -1108,6 +1108,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("speranza-obiettivi", List.of(
+                    new RecommendedReading(
+                            "La scienza della felicità. Introduzione alla psicologia positiva",
+                            "Ilona Boniwell",
+                            "Un'introduzione alla psicologia positiva con capitoli su ottimismo e speranza e su valori, motivazioni e scopi di vita.",
+                            "La speranza è uno dei molti temi trattati: il volume non valida le due aree del questionario né predice il raggiungimento di un obiettivo.",
+                            "https://www.amazon.it/-/en/scienza-felicit%C3%A0-Introduzione-psicologia-positiva/dp/8815260579?dib=eyJ2IjoiMSJ9.FK-fbPuB6gCRprY7YLnjUQ.RO-FeDzxNlgHXcdjg0EB2WFb46Fw_nmqR0M6oYFORUQ&dib_tag=se&keywords=9788815260574&qid=1796479258&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=08a141d9436cc6283430669de233e390&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Psicologia positiva e psicologia clinica. Una prospettiva integrata",
+                            "Chiara Ruini",
+                            "Un manuale accademico che colloca ottimismo e speranza fra i temi della psicologia positiva applicata al lavoro clinico.",
+                            "Il focus è la psicologia clinica nel suo insieme; la sezione sulla speranza non interpreta il questionario e non offre indicazioni terapeutiche personalizzate.",
+                            "https://www.amazon.it/-/en/Psicologia-positiva-psicologia-prospettiva-integrata/dp/8815293388?crid=2Q95CZDG303WV&dib=eyJ2IjoiMSJ9.ks73y5TGOZWvlbfiM6IX8A.DMK6Oo8J4BC1cGBPIJCCWLmHPu2X47ZHXbp6DhweD5M&dib_tag=se&keywords=9788815293381&qid=1796479292&sprefix=9788815293381%2Caps%2C136&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=9875dbc319bcaa0d02739b85f23a65d7&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",
