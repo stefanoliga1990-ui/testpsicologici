@@ -6402,6 +6402,42 @@ public class GuideCatalogue {
                             new GuideReference("Sleep apnea symptoms — NHLBI/NIH", "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms", "Fonte istituzionale per russamento, pause respiratorie e sonnolenza; i sintomi non bastano per una diagnosi."))
             ),
             new InformationGuide(
+                    "confronto-sociale", "confronto-sociale",
+                    "Confronto sociale",
+                    "Confronto sociale: risultati, opinioni e contesto",
+                    "Confronto sociale: significato e test informativo | Spazio Test",
+                    "Guida al confronto con gli altri: quando riguarda risultati o opinioni, cosa mostrano gli studi e come leggere risposte descrittive.",
+                    "Confrontarsi con gli altri può aiutare a orientarsi, ma il significato dipende dal contesto. Frequenza del confronto e benessere non sono la stessa cosa.",
+                    List.of(
+                            new GuideSection("In breve", "Che cos'è il confronto sociale", List.of(
+                                    "Il confronto sociale usa persone o gruppi come riferimento per valutare capacità, risultati o opinioni. La teoria di Festinger distingue capacità e opinioni; non implica che ogni confronto sia dannoso.",
+                                    "Guardare un risultato altrui può offrire informazioni, ispirazione o suscitare disagio. Confrontare opinioni può servire a capire un tema senza dover adottare il parere degli altri."), List.of()),
+                            new GuideSection("Evidenze", "Che cosa sappiamo in Italia e in Europa", List.of(
+                                    "L'INCOM è stata studiata nei Paesi Bassi e negli Stati Uniti e analizzata anche in Germania. Questi strumenti riguardano un orientamento al confronto e non validano le dieci domande originali di Spazio Test.",
+                                    "Uno studio interculturale del 2026 ha riportato un'affidabilità bassa per la sottoscala breve sul confronto di capacità nel campione italiano, escludendolo dalle analisi. Il risultato riguarda quella misura e quel campione, ma invita a non trasferire strutture o norme da altri Paesi."), List.of()),
+                            new GuideSection("Contesti", "Online, offline e direzione del confronto", List.of(
+                                    "I confronti possono avvenire in famiglia, a scuola, al lavoro e sui social. Le opportunità e la posizione delle persone coinvolte contano. Le domande non separano la direzione verso persone percepite meglio o peggio di sé.",
+                                    "Una meta-analisi di esperimenti sui social ha trovato effetti medi negativi dell'esposizione a confronti verso l'alto sulle autovalutazioni e sulle emozioni. Non significa che ogni confronto, online o offline, abbia lo stesso effetto nel singolo caso."), List.of()),
+                            new GuideSection("Confini", "Che cosa il test non misura", List.of(
+                                    "La FOMO riguarda il timore di restare fuori da esperienze, l'autostima la valutazione di sé, il perfezionismo gli standard e il camaleonte sociale l'adattamento della propria espressione. Possono coesistere con il confronto, ma non sono deducibili dalla sua frequenza.",
+                                    "Le domande non misurano motivi, umore successivo, interferenza, soddisfazione o conformismo. Un confronto raro può pesare molto e un confronto frequente può essere utile."), List.of()),
+                            new GuideSection("Risultati", "Come leggere le due aree", List.of(
+                                    "Le barre descrivono soltanto frequenze riferite di confronto su risultati e opinioni nelle ultime quattro settimane. Fasce e profili sono editoriali: non sono diagnosi, norme, percentili o misure del benessere. Non esiste un totale di confronto interpretabile.",
+                                    "Se hai avuto poche opportunità di confronto, le risposte possono essere basse. Se ne hai avute molte, possono essere alte senza indicare un problema. Osserva episodi concreti, contesto e significato personale."), List.of()),
+                            new GuideSection("Supporto", "Quando parlarne", List.of(
+                                    "Se il confronto con gli altri ti preoccupa, persiste in situazioni che vorresti vivere diversamente o interferisce con le tue scelte e relazioni, puoi parlarne con uno psicologo o psicoterapeuta indipendentemente dal profilo.",
+                                    "Osservare quando il confronto informa e quando porta a svalutarsi può aiutare a formulare una domanda più precisa, senza trarre una diagnosi dalle risposte."), List.of())
+                    ),
+                    "Questionario originale e non validato sulla frequenza riferita di confronti su risultati e opinioni; nessuna diagnosi o classificazione personale.",
+                    "La guida distingue l'atto di confronto dai possibili effetti e documenta i limiti di trasferibilità italiana delle misure esistenti.",
+                    List.of(
+                            new GuideReference("Mapping the social contours of social comparison orientation — Grönroos e colleghi", "https://doi.org/10.1016/j.actpsy.2026.107491", "Studio interculturale 2026: bassa affidabilità della sottoscala breve di capacità in Italia; non riguarda il test originale dell'app."),
+                            new GuideReference("Individual Differences in Social Comparison and its Consequences for Life Satisfaction — Schneider e Schupp", "https://doi.org/10.1007/s11205-012-0227-1", "Studio tedesco INCOM su 1058 partecipanti; struttura e norme non trasferibili."),
+                            new GuideReference("Individual differences in social comparison — Gibbons e Buunk", "https://pubmed.ncbi.nlm.nih.gov/9972558/", "Sviluppo INCOM in Stati Uniti e Paesi Bassi; informa il costrutto, non valida gli item originali."),
+                            new GuideReference("A Theory of Social Comparison Processes — Festinger", "https://doi.org/10.1177/001872675400700202", "Teoria fondativa 1954 sul confronto di capacità e opinioni, non uno studio di validazione dell'app."),
+                            new GuideReference("A Meta-Analysis of the Effects of Social Media Exposure to Upward Comparison Targets — McComb, Vanman e Tobin", "https://doi.org/10.1080/15213269.2023.2180647", "Sintesi sperimentale di 48 articoli sui confronti online verso l'alto; gli effetti medi non valgono per ogni confronto."))
+            ),
+            new InformationGuide(
                     "rapporto-rabbia", "rapporto-rabbia",
                     "Rabbia",
                     "Rabbia: come nasce, si esprime e persiste",

@@ -113,6 +113,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedPerceivedStressInformationTest();
         seedSleepRestInformationTest();
         seedAngerExperienceInformationTest();
+        seedSocialComparisonInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5933,7 +5934,70 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito più occasioni in cui la rabbia è rimasta o è tornata; il test non misura la durata né le cause.");
     }
 
+    private void seedSocialComparisonInformationTest() {
+        String id = "confronto-sociale";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Confronto sociale: quanto mi confronto con gli altri?",
+                "Auto-osservazione informativa",
+                "Esplora il confronto con altre persone su risultati e opinioni nelle ultime quattro settimane.",
+                "4 min · 10 domande",
+                "Questionario originale, informativo e non validato per adulti. Pensa alle ultime quattro settimane. Confrontarsi con gli altri può essere utile, neutro o spiacevole: le risposte non misurano autostima o benessere e non sostituiscono un confronto professionale.",
+                version, false, "Confronti riferiti", "Risposte nell'area", true, 68)
+                .withSeo("Confronto sociale: test informativo su risultati e opinioni | Spazio Test",
+                        "10 domande originali sul confronto sociale di risultati e opinioni. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane, con quale frequenza ti è capitato quanto segue? Considera le occasioni sia online sia offline; se non hai avuto occasioni, indica Mai.")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "risultati", "Confronto di risultati e capacità", 1);
+        saveArea(id, "opinioni", "Confronto di opinioni", 2);
+        saveQuestions(id, List.of(
+                q("risultati", "Ho confrontato un mio risultato con quello di altre persone."),
+                q("opinioni", "Ho confrontato una mia opinione con quella di altre persone."),
+                q("risultati", "Ho confrontato il mio modo di svolgere un'attività con quello di altre persone."),
+                q("opinioni", "Ho cercato di capire se altre persone condividono una mia idea."),
+                q("risultati", "Ho usato i progressi altrui per valutare i miei."),
+                q("opinioni", "Ho confrontato gli argomenti a favore di una mia opinione con quelli altrui."),
+                q("risultati", "Ho confrontato il tempo che impiego per un obiettivo con quello impiegato da altri."),
+                q("opinioni", "Ho confrontato la mia interpretazione di un evento con quella di altre persone."),
+                q("risultati", "Ho confrontato una tappa del mio percorso con i traguardi raggiunti da altre persone."),
+                q("opinioni", "Ho cercato il punto di vista altrui prima di formare la mia opinione su un tema.")));
+
+        String limits = "Questo questionario originale non è validato: aree, barre e fasce sono editoriali, non norme o misure cliniche. "
+                + "La frequenza del confronto non dice se ti faccia bene o male: contesto, scopo e opportunità contano. "
+                + "Se i confronti ti preoccupano, persistono o interferiscono con la vita, considera un confronto con uno psicologo o psicoterapeuta indipendentemente dal profilo.";
+        saveGlobal(id, "LOW", "Il confronto sociale esplorato è poco riferito",
+                "Nelle ultime quattro settimane hai riferito poche occasioni di confronto su risultati e opinioni. Questo può riflettere anche poche occasioni e non esclude un confronto singolo importante.",
+                "Osserva se il periodo considerato rispecchia le tue settimane abituali. Una frequenza bassa non certifica autonomia di giudizio né assenza di difficoltà circoscritte. Nota quale significato hanno avuto i confronti che ricordi. " + limits);
+        saveGlobal(id, "MIXED", "Il confronto sociale varia tra risultati e opinioni",
+                "Almeno un'area è nella fascia editoriale intermedia e nessuna in quella più alta. Il confronto sui risultati e quello sulle opinioni possono comparire con frequenze diverse.",
+                "Guarda le due aree nell'ordine proposto senza trasformare differenze piccole in una classifica. Cercare idee altrui può essere un modo di informarsi, senza rinunciare al proprio giudizio. Osserva quando il confronto aiuta e quando distrae. " + limits);
+        saveGlobal(id, "FOCUSED", "Il confronto sociale emerge soprattutto in un'area",
+                "Una delle due aree raccoglie risposte più frequenti; l'altra emerge meno nel periodo. La concentrazione non definisce da sola il tuo rapporto complessivo con gli altri.",
+                "Osserva se emerge il confronto dei risultati oppure delle opinioni. Studio, lavoro e accesso alle occasioni di confronto possono cambiare le risposte senza indicare un tratto stabile. Considera come ti senti dopo un confronto concreto. " + limits);
+        saveGlobal(id, "BROAD", "Il confronto sociale emerge in entrambe le aree",
+                "Risultati e opinioni raccolgono risposte più frequenti nelle ultime quattro settimane. L'ampiezza descrive occasioni riferite, senza indicare disagio o interferenza.",
+                "Osserva se il confronto offre informazioni utili o se in alcuni contesti ti lascia insoddisfatto/a. Frequenza, persistenza e interferenza sono cose diverse: questo test misura solo la prima. Non attribuire una causa o un'etichetta a partire dalle barre. " + limits);
+        saveAreaInsights(id, "risultati",
+                "Hai riferito poche occasioni di confronto su risultati o progressi; ciò può dipendere dalle opportunità del periodo.",
+                "Hai riferito alcune occasioni di confronto su risultati, modi di fare o progressi.",
+                "Hai riferito più occasioni di confronto su risultati e progressi; la frequenza non dice se sia stato utile o spiacevole.");
+        saveAreaInsights(id, "opinioni",
+                "Hai riferito poche occasioni di confronto su idee e punti di vista nel periodo.",
+                "Hai riferito alcune occasioni di confronto tra le tue idee e quelle altrui.",
+                "Hai riferito più occasioni di confronto su opinioni; cercare un punto di vista non equivale ad adottarlo.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("confronto-sociale", List.of(
+                ref("Italian data in cross-cultural social comparison study — Grönroos e colleghi", "https://doi.org/10.1016/j.actpsy.2026.107491"),
+                ref("German INCOM study — Schneider e Schupp", "https://doi.org/10.1007/s11205-012-0227-1"),
+                ref("Social comparison orientation — Gibbons e Buunk", "https://pubmed.ncbi.nlm.nih.gov/9972558/"),
+                ref("Theory of social comparison processes — Festinger", "https://doi.org/10.1177/001872675400700202"),
+                ref("Upward social comparison on social media meta-analysis — McComb, Vanman e Tobin", "https://doi.org/10.1080/15213269.2023.2180647")));
         syncReferences("rapporto-rabbia", List.of(
                 ref("Italian Inside the Anger study — Manfredi e colleghi", "https://doi.org/10.1186/s12888-025-07465-0"),
                 ref("Dutch STAXI-2 validation — Lievaart, Franken e Hovens", "https://doi.org/10.1002/jclp.22253"),

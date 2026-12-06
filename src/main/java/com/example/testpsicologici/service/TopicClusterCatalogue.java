@@ -79,6 +79,7 @@ public class TopicClusterCatalogue {
                             "autosabotaggio",
                             "autoefficacia-percepita",
                             "motivazione-personale",
+                            "confronto-sociale",
                             "fomo"
                     )),
             new TopicCluster(
@@ -147,6 +148,10 @@ public class TopicClusterCatalogue {
         }
         if ("rapporto-rabbia".equals(testId)) {
             return List.of("intelligenza-emotiva", "autocompassione", "flessibilita-psicologica")
+                    .stream().limit(maximum).toList();
+        }
+        if ("confronto-sociale".equals(testId)) {
+            return List.of("fomo", "autostima", "camaleonte-sociale")
                     .stream().limit(maximum).toList();
         }
         if ("autocompassione".equals(testId)) {

@@ -13,6 +13,11 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1016/j.actpsy.2026.107491", "Studio interculturale: la breve sottoscala capacità ha mostrato bassa affidabilità in Italia; non valida gli item originali."),
+            entry("https://doi.org/10.1007/s11205-012-0227-1", "Analisi tedesca INCOM su capacità e opinioni; struttura e norme non trasferibili all'app."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/9972558/", "Sviluppo INCOM in Stati Uniti e Paesi Bassi: delimita l'orientamento al confronto senza validare il test originale."),
+            entry("https://doi.org/10.1177/001872675400700202", "Teoria fondativa del confronto di capacità e opinioni; non determina aree o soglie dell'app."),
+            entry("https://doi.org/10.1080/15213269.2023.2180647", "Meta-analisi sperimentale sui confronti online verso l'alto: effetti medi, non per ogni confronto individuale."),
             entry("https://doi.org/10.1186/s12888-025-07465-0", "Studio italiano InAn in campione locale: documenta la multidimensionalità della rabbia senza validare item o soglie dell'app."),
             entry("https://doi.org/10.1002/jclp.22253", "Studio olandese STAXI-2: distingue esperienza, espressione e controllo, con fattori non trasferibili al questionario originale."),
             entry("https://pubmed.ncbi.nlm.nih.gov/40011764/", "Meta-analisi di 81 studi adulti su rabbia e strategie di regolazione: informa la distinzione tra persistenza e reazione, non la causalità individuale."),

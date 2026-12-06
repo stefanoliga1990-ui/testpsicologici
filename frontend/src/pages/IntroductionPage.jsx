@@ -25,6 +25,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isPerceivedStress = test.id === 'stress-percepito';
   const isSleepRest = test.id === 'sonno-riposo';
   const isAngerExperience = test.id === 'rapporto-rabbia';
+  const isSocialComparison = test.id === 'confronto-sociale';
   const attachmentStyles = [
     'Orientamento sicuro',
     'Orientamento ansioso-preoccupato',
@@ -75,6 +76,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
             ? 'Le tre aree descrivono tempo e orari disponibili, esperienza del sonno e sonnolenza nelle ultime quattro settimane. Non identificano insonnia, apnea o cause mediche.'
             : isAngerExperience
             ? 'Le tre aree descrivono attivazione, reazioni nel confronto e persistenza della rabbia nelle ultime quattro settimane. Non misurano aggressività o pericolosità.'
+            : isSocialComparison
+            ? 'Le due aree descrivono la frequenza dei confronti su risultati e opinioni nelle ultime quattro settimane. Non misurano autostima, benessere o conformismo.'
             : isPersonalGoalMotivation
             ? 'Le quattro aree descrivono motivi riferiti a un solo obiettivo attuale. Non misurano quanta motivazione hai né definiscono la qualità della persona.'
             : isBodyAppreciation
@@ -117,6 +120,8 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
             ? 'Il risultato descrive tre aspetti riferiti del sonno e del riposo, senza un totale interpretabile. Le barre e le fasce sono editoriali, non norme o diagnosi.'
             : isAngerExperience
             ? 'Il risultato descrive frequenze riferite in tre aree, senza un totale di rabbia. Le fasce sono editoriali: allontanarsi da un confronto può essere una pausa protettiva.'
+            : isSocialComparison
+            ? 'Il risultato descrive frequenze riferite in due aree, senza un totale di confronto sociale. Le fasce sono editoriali: confrontarsi spesso non indica un problema in sé.'
             : isPersonalGoalMotivation
             ? 'Il risultato descrive quattro forme di motivo senza un totale interpretabile. Le barre e le fasce sono editoriali, non previsioni di successo o giudizi sull’obiettivo.'
             : isBodyAppreciation
