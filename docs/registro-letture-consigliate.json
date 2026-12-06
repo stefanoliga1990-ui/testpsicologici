@@ -3935,7 +3935,66 @@
         }
       ]
     },
-    { "topicId": "ottimismo", "testId": "ottimismo", "guideSlug": "ottimismo", "title": "Ottimismo", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "ottimismo",
+      "testId": "ottimismo",
+      "guideSlug": "ottimismo",
+      "title": "Ottimismo",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": ["psicologia positiva"],
+      "fallbackRationale": "Il saggio di Anolli è dedicato direttamente all'ottimismo. Il manuale di Laudadio e Mancuso lo colloca nella psicologia positiva e distingue ottimismo disposizionale, attribuzionale e irrealistico: offre un contesto più ampio, senza identificare queste distinzioni con le aree o i risultati del questionario originale.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "L'ottimismo",
+          "subtitle": "",
+          "placeholderCover": true,
+          "authors": ["Luigi Anolli"],
+          "publisher": "il Mulino",
+          "isbn13": "9788815098665",
+          "publicationYear": 2005,
+          "format": "brossura",
+          "editorialRole": "Saggio divulgativo scientifico dedicato alla definizione, alle forme e ai limiti dell'ottimismo",
+          "audience": "Lettori interessati alla psicologia e studenti che cercano una prima introduzione",
+          "description": "Esamina le diverse accezioni dell'ottimismo, le aspettative sul futuro, i possibili effetti nei contesti di vita e le forme irrealistiche.",
+          "limit": "È una sintesi del 2005: alcune prospettive di ricerca possono essere cambiate. Non valida il questionario originale né permette di prevedere l'esperienza o la salute di una persona.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea", "url": "https://www.mulino.it/isbn/9788815098665"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8815098666",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Lottimismo-Luigi-Anolli/dp/8815098666?dib=eyJ2IjoiMSJ9.oOJG3dBebVCny-aSDVqdag.Ove1LF3DQHnQtUDettfgtMBbkAHd1oKuxMSSTHJGEWg&dib_tag=se&keywords=9788815098665&qid=1796565754&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=1d2def5add46bfc7c2ac11ff39f63399&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Manuale di psicologia positiva",
+          "subtitle": "",
+          "placeholderCover": true,
+          "authors": ["Andrea Laudadio", "Serena Mancuso"],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788891710413",
+          "publicationYear": 2015,
+          "format": "brossura",
+          "editorialRole": "Manuale accademico di psicologia positiva con un capitolo dedicato all'ottimismo e alle sue diverse concezioni",
+          "audience": "Studenti e professionisti della psicologia, e lettori interessati a una trattazione sistematica",
+          "description": "Inquadra l'ottimismo nel campo della psicologia positiva; il capitolo dedicato distingue prospettive disposizionali e attribuzionali e considera l'ottimismo irrealistico.",
+          "limit": "L'ottimismo è un tema fra molti del manuale; il volume non interpreta le risposte al questionario dell'app e non garantisce benefici individuali.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea e indice", "url": "https://www.francoangeli.it/Libro/Manuale-di-psicologia-positiva?Id=22491"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8891710415",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Manuale-psicologia-positiva-Mancuso-Laudadio/dp/8891710415?crid=OKFE0DWZI1Y4&dib=eyJ2IjoiMSJ9.fh4UFge3UfCJ6h8gfELMsw.vNVck3Rj4HMIQeMp618etq3u6SdSBVwfp-X3P45ikbY&dib_tag=se&keywords=9788891710413&qid=1796565783&sprefix=9788891710413%2Caps%2C146&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=af19d1f70bd2b3e60edd01bea7b513d6&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "gratitudine", "testId": "gratitudine", "guideSlug": "gratitudine", "title": "Gratitudine", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "assaporare-momenti-positivi", "testId": "assaporare-momenti-positivi", "guideSlug": "assaporare-momenti-positivi", "title": "Assaporare i momenti positivi", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "significato-vita", "testId": "significato-vita", "guideSlug": "significato-vita", "title": "Significato nella vita", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

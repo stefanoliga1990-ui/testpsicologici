@@ -1126,6 +1126,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("ottimismo", List.of(
+                    new RecommendedReading(
+                            "L'ottimismo",
+                            "Luigi Anolli",
+                            "Un saggio che esamina le diverse accezioni dell'ottimismo, le aspettative sul futuro e anche le forme irrealistiche.",
+                            "È una sintesi del 2005: alcune prospettive di ricerca possono essere cambiate. Non valida il questionario originale né permette di prevedere l'esperienza o la salute di una persona.",
+                            "https://www.amazon.it/-/en/Lottimismo-Luigi-Anolli/dp/8815098666?dib=eyJ2IjoiMSJ9.oOJG3dBebVCny-aSDVqdag.Ove1LF3DQHnQtUDettfgtMBbkAHd1oKuxMSSTHJGEWg&dib_tag=se&keywords=9788815098665&qid=1796565754&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=1d2def5add46bfc7c2ac11ff39f63399&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Manuale di psicologia positiva",
+                            "Andrea Laudadio e Serena Mancuso",
+                            "Un manuale accademico che colloca l'ottimismo nella psicologia positiva e ne distingue prospettive disposizionali, attribuzionali e irrealistiche.",
+                            "L'ottimismo è un tema fra molti del manuale; il volume non interpreta le risposte al questionario dell'app e non garantisce benefici individuali.",
+                            "https://www.amazon.it/-/en/Manuale-psicologia-positiva-Mancuso-Laudadio/dp/8891710415?crid=OKFE0DWZI1Y4&dib=eyJ2IjoiMSJ9.fh4UFge3UfCJ6h8gfELMsw.vNVck3Rj4HMIQeMp618etq3u6SdSBVwfp-X3P45ikbY&dib_tag=se&keywords=9788891710413&qid=1796565783&sprefix=9788891710413%2Caps%2C146&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=af19d1f70bd2b3e60edd01bea7b513d6&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",
