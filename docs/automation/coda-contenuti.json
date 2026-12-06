@@ -947,25 +947,25 @@
     {
       "order": 60,
       "slug": "confronto-sociale",
-      "workingTitle": "Confronto sociale — Quanto mi confronto con gli altri?",
+      "workingTitle": "Confronto sociale: quanto mi confronto con gli altri?",
       "sourceTopic": "Confronto sociale",
       "sourceDescription": "Uso di risultati, opinioni e percorsi altrui come riferimento per sé.",
       "contentMode": "TEST_AND_GUIDE",
       "categoryHint": "Autostima, approvazione e obiettivi",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Verificare distinzione da FOMO, autostima, perfezionismo e camaleonte sociale; non considerare ogni confronto dannoso; documentare limiti delle evidenze italiane."
+        "areaCount": 2,
+        "itemCount": 10,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
+        "notes": "Due aree editoriali e 10 item originali riferiti alle ultime quattro settimane; nessun totale visibile. Fasce descrittive non validate: la frequenza del confronto non indica benessere o danno. Distinzione da FOMO, autostima, perfezionismo e camaleonte sociale; evidenze italiane e limiti nella specifica v1.0."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-06T13:15:47+01:00",
+        "completedAt": "2026-12-06T13:15:47+01:00",
+        "commitHash": "9db93094571c402e05e44a5a9663eb62be040d10",
         "blockReason": null
       }
     },
