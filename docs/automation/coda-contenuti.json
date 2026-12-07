@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -972,25 +972,25 @@
     {
       "order": 61,
       "slug": "stili-decisionali",
-      "workingTitle": "Stili decisionali — Come prendo le mie decisioni?",
+      "workingTitle": "Stili decisionali: come prendo le mie decisioni?",
       "sourceTopic": "Stili decisionali",
       "sourceDescription": "Ricorso ad analisi, intuizione, consigli, rapidità o rinvio nelle decisioni.",
       "contentMode": "TEST_AND_GUIDE",
-      "categoryHint": "Personalità e tratti",
+      "categoryHint": "Autostima, approvazione e obiettivi",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 5,
+        "itemCount": 20,
+        "answerScale": "FREQUENCY",
+        "resultModel": "DECISION_STYLES",
         "notes": "Restituire un profilo descrittivo senza uno stile universalmente migliore; non applicare automaticamente LOW/MIXED/FOCUSED/BROAD né certificare qualità delle decisioni."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-07T13:18:40+01:00",
+        "completedAt": "2026-12-07T13:18:40+01:00",
+        "commitHash": "3ce29e20fc62ae022b6772b2eb11002a4c45453b",
         "blockReason": null
       }
     },
