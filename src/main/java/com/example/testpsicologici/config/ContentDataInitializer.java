@@ -114,6 +114,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedSleepRestInformationTest();
         seedAngerExperienceInformationTest();
         seedSocialComparisonInformationTest();
+        seedDecisionStylesInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -5991,7 +5992,90 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito più occasioni di confronto su opinioni; cercare un punto di vista non equivale ad adottarlo.");
     }
 
+    private void seedDecisionStylesInformationTest() {
+        String id = "stili-decisionali";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Stili decisionali: come prendo le mie decisioni?",
+                "Auto-osservazione informativa",
+                "Esplora cinque modalità riferite nell'affrontare decisioni quotidiane negli ultimi tre mesi.",
+                "5 min · 20 domande",
+                "Questionario originale, informativo e non validato per adulti. Pensa alle decisioni che hai potuto prendere negli ultimi tre mesi. Le risposte non misurano competenza, correttezza o uno stile permanente; contesto, tempo e possibilità di scelta contano.",
+                version, false, "Modalità riferite", "Risposte nell'area", true, 69)
+                .withSeo("Stili decisionali: test informativo sulle scelte | Spazio Test",
+                        "20 domande originali su analisi, impressioni, consigli, rinvio e rapidità nelle decisioni. Risultato descrittivo non validato.")
+                .withResponseInstruction("Pensando alle decisioni che hai potuto prendere negli ultimi tre mesi, con quale frequenza ti è capitato quanto segue? Se non hai avuto occasioni, indica Mai.")
+                .withAnswerScale("FREQUENCY")
+                .withScoringModel("DECISION_STYLES"));
+
+        saveArea(id, "analisi", "Esame delle alternative", 1);
+        saveArea(id, "impressioni", "Ascolto delle impressioni", 2);
+        saveArea(id, "consigli", "Consultazione di altre persone", 3);
+        saveArea(id, "rinvio", "Rinvio della scelta", 4);
+        saveArea(id, "rapidita", "Scelta rapida", 5);
+        saveQuestions(id, List.of(
+                q("analisi", "Ho raccolto informazioni prima di scegliere tra alternative."),
+                q("impressioni", "Ho considerato la mia prima impressione prima di decidere."),
+                q("consigli", "Ho chiesto un parere a una persona di fiducia prima di decidere."),
+                q("rinvio", "Ho rimandato una decisione che potevo prendere."),
+                q("rapidita", "Ho preso una decisione poco dopo aver visto le alternative."),
+                q("analisi", "Ho confrontato le conseguenze possibili delle alternative."),
+                q("impressioni", "Ho prestato attenzione a come mi sentivo davanti a ciascuna alternativa."),
+                q("consigli", "Ho cercato il punto di vista di una persona coinvolta nella scelta."),
+                q("rinvio", "Ho lasciato passare un'occasione di decidere per avere più tempo."),
+                q("rapidita", "Ho scelto una delle prime opzioni disponibili."),
+                q("analisi", "Ho verificato un'informazione rilevante prima della scelta."),
+                q("impressioni", "Ho seguito un'impressione maturata durante la scelta."),
+                q("consigli", "Ho parlato di una scelta con qualcuno prima di concluderla."),
+                q("rinvio", "Ho rinviato una scelta dopo aver considerato le alternative."),
+                q("rapidita", "Ho deciso prima di esplorare tutte le opzioni disponibili."),
+                q("analisi", "Ho considerato più di un'alternativa prima di scegliere."),
+                q("impressioni", "Ho usato la sensazione che una scelta fosse adatta a me per orientarmi."),
+                q("consigli", "Ho chiesto un consiglio per orientarmi tra alternative."),
+                q("rinvio", "Ho atteso che una scadenza si avvicinasse prima di decidere."),
+                q("rapidita", "Ho scelto rapidamente quando si è presentata un'opportunità.")));
+
+        String limits = "Il questionario originale non è validato: aree, barre e soglie sono editoriali, non norme o misure di competenza. "
+                + "Non esiste una modalità migliore in ogni situazione e il risultato non giudica le tue scelte. "
+                + "Se decidere ti causa disagio persistente o interferisce con la vita, considera un confronto con uno psicologo indipendentemente dal profilo.";
+        saveGlobal(id, "FEW", "Poche modalità decisionali esplorate sono riferite",
+                "Negli ultimi tre mesi hai riferito poche occasioni delle cinque modalità esplorate. Questo può riflettere anche poche decisioni disponibili o situazioni diverse da quelle descritte.",
+                "Osserva quali scelte hai effettivamente potuto fare nel periodo. Risposte basse non certificano facilità nel decidere né assenza di difficoltà circoscritte. Le modalità possono comparire in occasioni non rappresentate dagli item. " + limits);
+        saveGlobal(id, "VARIED", "Modalità decisionali variabili nelle risposte",
+                "Le cinque modalità compaiono con frequenze vicine o senza una prevalenza chiara secondo le soglie editoriali. Potresti usare approcci diversi secondo la scelta e il contesto.",
+                "Guarda le aree nell'ordine proposto senza trasformare differenze piccole in una classifica. Tempo disponibile, posta in gioco e possibilità di consultare altri possono influire su ciò che fai. Nota quando una modalità ti aiuta e quando vorresti più margine. " + limits);
+        saveGlobal(id, "ANALYSIS", "Modalità decisionali: esame delle alternative più riferito",
+                "L'esame delle alternative emerge più delle altre modalità nelle risposte del periodo. Questo descrive la frequenza riferita, senza stabilire che le decisioni siano migliori.",
+                "Raccogliere informazioni può essere utile quando sono disponibili e la scelta lo consente. Osserva se il tempo dedicato è proporzionato a ciò che conta per te. Una modalità più riferita non esclude l'uso delle altre in contesti specifici. " + limits);
+        saveGlobal(id, "IMPRESSIONS", "Modalità decisionali: ascolto delle impressioni più riferito",
+                "Le impressioni personali emergono più delle altre modalità nelle risposte del periodo. Questo non misura l'accuratezza delle intuizioni né la qualità delle decisioni.",
+                "Un'impressione può riassumere esperienza precedente o reagire a una situazione nuova. Osserva quando ti offre un'indicazione utile e quando desideri verificare ulteriori informazioni. Le altre modalità restano possibili anche se qui compaiono meno. " + limits);
+        saveGlobal(id, "ADVICE", "Modalità decisionali: consultazione di altre persone più riferita",
+                "La consultazione di altre persone emerge più delle altre modalità nelle risposte del periodo. Chiedere pareri non indica di per sé dipendenza o mancanza di autonomia.",
+                "Il valore di un consiglio dipende dalla persona, dalla scelta e dal margine che hai per decidere. Osserva quando ascoltare altri amplia le alternative e quando restringe il tuo spazio. Il risultato non dice chi abbia preso la decisione finale. " + limits);
+        saveGlobal(id, "POSTPONEMENT", "Modalità decisionali: rinvio più riferito",
+                "Il rinvio emerge più delle altre modalità nelle risposte del periodo. Non distingue da solo una pausa utile da una decisione resa difficile dalle circostanze.",
+                "Attendere può offrire tempo per informazioni o diventare fonte di pressione quando una scadenza si avvicina. Osserva quali risorse mancavano nelle scelte rinviate e se il rinvio ha avuto conseguenze per te. Non attribuire una causa personale a partire da questa media. " + limits);
+        saveGlobal(id, "SPEED", "Modalità decisionali: scelta rapida più riferita",
+                "La scelta rapida emerge più delle altre modalità nelle risposte del periodo. Rapidità non equivale automaticamente a impulsività, efficacia o errore.",
+                "Talvolta il tempo è poco e talvolta le opzioni sono familiari. Osserva se hai avuto spazio sufficiente per considerare ciò che contava nella scelta concreta. Questo profilo non giudica le conseguenze delle decisioni. " + limits);
+        saveAreaInsights(id, "analisi", "Hai riferito poche occasioni di esame delle alternative.", "Hai riferito alcune occasioni di esame delle alternative.", "Hai riferito frequenti occasioni di esame delle alternative; non è una misura di qualità.");
+        saveAreaInsights(id, "impressioni", "Hai riferito poche occasioni di ascolto delle impressioni.", "Hai riferito alcune occasioni di ascolto delle impressioni.", "Hai riferito frequenti occasioni di ascolto delle impressioni; non misura accuratezza.");
+        saveAreaInsights(id, "consigli", "Hai riferito poche occasioni di consultazione di altre persone.", "Hai riferito alcune occasioni di consultazione di altre persone.", "Hai riferito frequenti occasioni di consultazione; non indica dipendenza.");
+        saveAreaInsights(id, "rinvio", "Hai riferito poche occasioni di rinvio.", "Hai riferito alcune occasioni di rinvio.", "Hai riferito frequenti occasioni di rinvio; considera il contesto.");
+        saveAreaInsights(id, "rapidita", "Hai riferito poche occasioni di scelta rapida.", "Hai riferito alcune occasioni di scelta rapida.", "Hai riferito frequenti occasioni di scelta rapida; non indica impulsività.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("stili-decisionali", List.of(
+                ref("Italian GDMS validation — Gambetti e colleghi", "https://doi.org/10.1016/j.paid.2007.10.017"),
+                ref("Italian adolescent GDMS-R study — Baiocco e colleghi", "https://iris.uniroma1.it/handle/11573/143461"),
+                ref("Spanish GDMS validation — Alacreu-Crespo e colleghi", "https://doi.org/10.1017/S1930297500005453"),
+                ref("Original GDMS development — Scott e Bruce", "https://doi.org/10.1177/0013164495055005017"),
+                ref("Italian decision process pilot study — Crivelli e colleghi", "https://doi.org/10.3390/brainsci14070734")));
         syncReferences("confronto-sociale", List.of(
                 ref("Italian data in cross-cultural social comparison study — Grönroos e colleghi", "https://doi.org/10.1016/j.actpsy.2026.107491"),
                 ref("German INCOM study — Schneider e Schupp", "https://doi.org/10.1007/s11205-012-0227-1"),

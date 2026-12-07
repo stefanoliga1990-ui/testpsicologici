@@ -6438,6 +6438,42 @@ public class GuideCatalogue {
                             new GuideReference("A Meta-Analysis of the Effects of Social Media Exposure to Upward Comparison Targets — McComb, Vanman e Tobin", "https://doi.org/10.1080/15213269.2023.2180647", "Sintesi sperimentale di 48 articoli sui confronti online verso l'alto; gli effetti medi non valgono per ogni confronto."))
             ),
             new InformationGuide(
+                    "stili-decisionali", "stili-decisionali",
+                    "Stili decisionali",
+                    "Stili decisionali: analisi, impressioni, consigli e tempi della scelta",
+                    "Stili decisionali: come prendiamo le decisioni | Spazio Test",
+                    "Guida alle modalità decisionali, alle evidenze italiane ed europee e ai limiti del test informativo.",
+                    "Prendere una decisione può voler dire cercare informazioni, ascoltare un'impressione, chiedere consiglio, attendere o scegliere rapidamente. Le stesse persone possono usare modalità diverse secondo la situazione.",
+                    List.of(
+                            new GuideSection("In breve", "Cinque modalità, non cinque tipi di persona", List.of(
+                                    "La ricerca sul General Decision-Making Style distingue un approccio razionale, intuitivo, dipendente, evitante e spontaneo. Qui usiamo termini più descrittivi: esame delle alternative, impressioni, consultazione, rinvio e scelta rapida.",
+                                    "Sono modi possibili di affrontare scelte, non identità fisse o diagnosi. Analizzare e ascoltare un'impressione possono coesistere; chiedere un consiglio non significa rinunciare alla decisione."), List.of()),
+                            new GuideSection("Ricerca italiana", "Che cosa sostiene la cornice", List.of(
+                                    "Gambetti e colleghi hanno studiato la struttura del GDMS in italiano e riportato un adattamento a cinque fattori. Uno studio italiano del GDMS-R su 500 studenti di scuola secondaria ha esaminato le stesse cinque modalità in adolescenza.",
+                                    "Le due ricerche riguardano strumenti e campioni specifici. Non forniscono norme per gli adulti italiani né convalidano le venti domande originali di questa app."), List.of()),
+                            new GuideSection("Ricerca europea", "Le modalità possono essere correlate", List.of(
+                                    "Una validazione spagnola ha sostenuto cinque fattori correlati e ha esaminato l'invarianza per sesso. Due item della scala studiata sono stati eliminati durante le analisi: anche in strumenti consolidati, struttura e formulazioni vanno verificate empiricamente.",
+                                    "Le associazioni riportate tra stili, coping e personalità sono di gruppo. Non spiegano perché una persona abbia preso una scelta specifica e non dimostrano che una modalità sia sempre la migliore."), List.of()),
+                            new GuideSection("Contesto", "Quando tempo e possibilità cambiano la scelta", List.of(
+                                    "Una scelta urgente può richiedere rapidità; una scelta con conseguenze ampie può richiedere più informazioni. Consultare altre persone dipende anche da chi è disponibile e da chi è coinvolto nelle conseguenze.",
+                                    "Rinviare può dare tempo per chiarire un'informazione oppure aumentare la pressione vicino a una scadenza. Le risposte non distinguono completamente questi casi e non misurano il potere reale di decidere."), List.of()),
+                            new GuideSection("Risultati", "Come leggere il profilo informativo", List.of(
+                                    "Le cinque barre descrivono frequenze riferite negli ultimi tre mesi. Il profilo nomina una modalità soltanto se emerge con un margine editoriale rispetto alle altre; altrimenti parla di variabilità. Se tutte le aree sono basse, considera anche quante occasioni di scelta hai avuto.",
+                                    "Non c'è un totale di competenza, né un percentile, una norma o una previsione sulla qualità delle decisioni. Una modalità più frequente nel periodo non è uno stile permanente: osserva le scelte concrete e il loro contesto."), List.of()),
+                            new GuideSection("Supporto", "Quando parlarne con qualcuno", List.of(
+                                    "Se il processo di scegliere ti causa disagio persistente o interferisce con attività e relazioni, parlarne con uno psicologo può aiutare a distinguere richieste, vincoli e margini disponibili.",
+                                    "Per scelte cliniche, legali o finanziarie importanti servono informazioni e professionisti competenti per quel campo. Questo test non indica quale decisione prendere."), List.of())
+                    ),
+                    "Questionario originale e non validato su cinque modalità decisionali riferite; nessuna valutazione di competenza, stile stabile o qualità delle scelte.",
+                    "La guida distingue modalità di scelta e qualità dell'esito, includendo il ruolo del contesto e i limiti delle evidenze italiane ed europee.",
+                    List.of(
+                            new GuideReference("A contribution to the Italian validation of the General Decision-making Style Inventory — Gambetti e colleghi", "https://doi.org/10.1016/j.paid.2007.10.017", "Studio italiano del 2008 sulla struttura del GDMS; non convalida item, profili o soglie dell'app."),
+                            new GuideReference("La valutazione degli stili nella presa di decisione in adolescenza — Baiocco e colleghi", "https://iris.uniroma1.it/handle/11573/143461", "Studio italiano del 2007 su 500 studenti; non è una norma per gli adulti."),
+                            new GuideReference("Spanish validation of General Decision-Making Style scale — Alacreu-Crespo e colleghi", "https://doi.org/10.1017/S1930297500005453", "Validazione spagnola con cinque fattori correlati e invarianza per sesso; struttura non trasferibile all'app."),
+                            new GuideReference("Decision-Making Style: The Development and Assessment of a New Measure — Scott e Bruce", "https://doi.org/10.1177/0013164495055005017", "Sviluppo originario del GDMS in quattro campioni; informa le categorie, non gli item originali."),
+                            new GuideReference("Emotional and Cognitive ‘Route’ in Decision-Making Process — Crivelli, Acconito e Balconi", "https://doi.org/10.3390/brainsci14070734", "Pilota italiano del 2024 su autodescrizione e scenari decisionali; correlazioni esplorative, non misura di competenza."))
+            ),
+            new InformationGuide(
                     "rapporto-rabbia", "rapporto-rabbia",
                     "Rabbia",
                     "Rabbia: come nasce, si esprime e persiste",

@@ -48,6 +48,9 @@ public class TestResultService {
         if ("PREVALENT_PROFILE".equals(test.scoringModel())) {
             return analyzePrevalentProfile(test, attempt);
         }
+        if ("DECISION_STYLES".equals(test.scoringModel())) {
+            return analyzeDecisionStyles(test, attempt);
+        }
 
         List<AreaScore> areaScores = test.areas().stream()
                 .map(area -> new AreaScore(area, scoreForArea(test, attempt, area.code())))
@@ -83,6 +86,30 @@ public class TestResultService {
                 : scores.stream().allMatch(area -> area.score() < LOW_LIMIT) ? "INTROVERT_LEANING"
                 : scores.stream().allMatch(area -> area.score() >= HIGH_LIMIT) ? "EXTRAVERT_LEANING"
                 : "INTERMEDIATE";
+        return new TestResult(attempt.score(), 0,
+                catalogue.findGlobalInterpretation(test.id(), profile),
+                scores.stream().map(this::toAreaResult).toList(), List.of());
+    }
+
+    private TestResult analyzeDecisionStyles(PsychologicalTest test, TestAttempt attempt) {
+        List<AreaScore> scores = test.areas().stream()
+                .map(area -> new AreaScore(area, scoreForArea(test, attempt, area.code())))
+                .toList();
+        List<AreaScore> ranked = scores.stream()
+                .sorted(Comparator.comparingDouble(AreaScore::score).reversed())
+                .toList();
+        String profile = scores.stream().allMatch(area -> area.score() < LOW_LIMIT) ? "FEW"
+                : ranked.get(0).score() >= HIGH_LIMIT
+                && ranked.get(0).score() - ranked.get(1).score() >= 0.75
+                ? switch (ranked.get(0).area().code()) {
+                    case "analisi" -> "ANALYSIS";
+                    case "impressioni" -> "IMPRESSIONS";
+                    case "consigli" -> "ADVICE";
+                    case "rinvio" -> "POSTPONEMENT";
+                    case "rapidita" -> "SPEED";
+                    default -> throw new IllegalStateException("Area decisionale non configurata");
+                }
+                : "VARIED";
         return new TestResult(attempt.score(), 0,
                 catalogue.findGlobalInterpretation(test.id(), profile),
                 scores.stream().map(this::toAreaResult).toList(), List.of());

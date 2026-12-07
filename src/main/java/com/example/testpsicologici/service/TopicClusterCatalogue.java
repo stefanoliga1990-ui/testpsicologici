@@ -79,6 +79,7 @@ public class TopicClusterCatalogue {
                             "autosabotaggio",
                             "autoefficacia-percepita",
                             "motivazione-personale",
+                            "stili-decisionali",
                             "confronto-sociale",
                             "fomo"
                     )),
@@ -152,6 +153,10 @@ public class TopicClusterCatalogue {
         }
         if ("confronto-sociale".equals(testId)) {
             return List.of("fomo", "autostima", "camaleonte-sociale")
+                    .stream().limit(maximum).toList();
+        }
+        if ("stili-decisionali".equals(testId)) {
+            return List.of("autoefficacia-percepita", "motivazione-personale", "autosabotaggio")
                     .stream().limit(maximum).toList();
         }
         if ("autocompassione".equals(testId)) {

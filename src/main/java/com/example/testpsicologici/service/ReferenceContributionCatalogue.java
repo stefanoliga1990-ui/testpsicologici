@@ -13,6 +13,11 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1016/j.paid.2007.10.017", "Validazione italiana GDMS: informa cinque modalità, senza convalidare gli item o le soglie originali dell'app."),
+            entry("https://iris.uniroma1.it/handle/11573/143461", "Studio italiano GDMS-R in 500 adolescenti: conferma la rilevanza delle cinque modalità ma non offre norme adulte."),
+            entry("https://doi.org/10.1017/S1930297500005453", "Validazione spagnola GDMS: cinque fattori correlati e invarianza per sesso nello strumento studiato, non nell'app."),
+            entry("https://doi.org/10.1177/0013164495055005017", "Sviluppo originario GDMS in quattro campioni: cornice teorica, non item o cut-off trasferibili."),
+            entry("https://doi.org/10.3390/brainsci14070734", "Pilota italiano su autodescrizione e scenari decisionali: associazioni esplorative, non misura di competenza nell'app."),
             entry("https://doi.org/10.1016/j.actpsy.2026.107491", "Studio interculturale: la breve sottoscala capacità ha mostrato bassa affidabilità in Italia; non valida gli item originali."),
             entry("https://doi.org/10.1007/s11205-012-0227-1", "Analisi tedesca INCOM su capacità e opinioni; struttura e norme non trasferibili all'app."),
             entry("https://pubmed.ncbi.nlm.nih.gov/9972558/", "Sviluppo INCOM in Stati Uniti e Paesi Bassi: delimita l'orientamento al confronto senza validare il test originale."),

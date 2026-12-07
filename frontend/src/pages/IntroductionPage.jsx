@@ -26,6 +26,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isSleepRest = test.id === 'sonno-riposo';
   const isAngerExperience = test.id === 'rapporto-rabbia';
   const isSocialComparison = test.id === 'confronto-sociale';
+  const isDecisionStyles = test.id === 'stili-decisionali';
   const attachmentStyles = [
     'Orientamento sicuro',
     'Orientamento ansioso-preoccupato',
@@ -64,7 +65,9 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
         <div className="editorial-heading">
           <p className="eyebrow">Prima di rispondere</p>
           <h2>Che cosa esplora questo questionario</h2>
-          <p>{isPerceivedSocialSupport
+          <p>{isDecisionStyles
+            ? 'Le cinque aree descrivono modalità riferite nell’affrontare decisioni negli ultimi tre mesi. Non misurano competenza, correttezza o uno stile permanente.'
+            : isPerceivedSocialSupport
             ? 'Le tre aree descrivono quanto ascolto, confronto e aiuto pratico sembrano accessibili nella rete attuale. Non valutano il numero o la qualità delle relazioni.'
             : isWorkEngagement
             ? 'Le tre aree descrivono energia, interesse e attenzione riferiti alle ultime quattro settimane lavorate. Non misurano prestazione, burnout o disponibilità a lavorare senza pause.'
@@ -108,7 +111,9 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
               : isOccurrenceScale
               ? 'Per ogni affermazione indicherai quante volte è accaduta, da “Mai” a “Molte volte”, nel periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'
               : 'Per ogni affermazione indicherai una frequenza da “Mai” a “Quasi sempre”, riferita al periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'}</p></Card>
-          <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isPerceivedSocialSupport
+          <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isDecisionStyles
+            ? 'Il risultato mostra cinque frequenze riferite, senza un totale di competenza. Una modalità è nominata solo se emerge chiaramente; le soglie sono editoriali e non indicano la qualità delle decisioni.'
+            : isPerceivedSocialSupport
             ? 'Il risultato descrive tre forme di supporto percepito, senza un totale interpretabile. Le barre sono editoriali: non garantiscono aiuto futuro e non misurano solitudine o salute mentale.'
             : isWorkEngagement
             ? 'Il risultato descrive tre esperienze riferite nel lavoro, senza un totale interpretabile. Le barre e le fasce sono editoriali: non certificano rendimento, salute o assenza di fatica.'

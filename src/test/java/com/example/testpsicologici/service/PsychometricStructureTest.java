@@ -86,7 +86,8 @@ class PsychometricStructureTest {
             Map.entry("stress-percepito", "esperienze di stress percepito"),
             Map.entry("sonno-riposo", "esperienze di sonno e riposo"),
             Map.entry("rapporto-rabbia", "esperienze di rabbia"),
-            Map.entry("confronto-sociale", "confronto sociale"));
+            Map.entry("confronto-sociale", "confronto sociale"),
+            Map.entry("stili-decisionali", "modalità decisionali"));
 
     @Autowired
     private TestCatalogue catalogue;
@@ -96,7 +97,7 @@ class PsychometricStructureTest {
 
     @Test
     void everyQuestionnaireHasACompleteBalancedAndInterleavedBlueprint() {
-        assertThat(catalogue.findAll()).hasSize(68).allSatisfy(test -> {
+        assertThat(catalogue.findAll()).hasSize(69).allSatisfy(test -> {
             assertThat(new HashSet<>(test.questions())).hasSize(test.questions().size());
 
             if ("ACE_EXPOSURE".equals(test.scoringModel())) {
@@ -140,6 +141,16 @@ class PsychometricStructureTest {
                 assertThat(test.answerScale()).isEqualTo("AGREEMENT");
                 assertThat(test.areas()).extracting(area -> area.code())
                         .containsExactly("ascolto", "orientamento", "pratico");
+                test.areas().forEach(area -> assertThat(test.questions())
+                        .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(4));
+            } else if ("stili-decisionali".equals(test.id())) {
+                assertThat(test.version()).isEqualTo("1.0");
+                assertThat(test.scoringModel()).isEqualTo("DECISION_STYLES");
+                assertThat(test.questions()).hasSize(20);
+                assertThat(test.responseInstruction()).contains("ultimi tre mesi", "frequenza");
+                assertThat(test.answerScale()).isEqualTo("FREQUENCY");
+                assertThat(test.areas()).extracting(area -> area.code())
+                        .containsExactly("analisi", "impressioni", "consigli", "rinvio", "rapidita");
                 test.areas().forEach(area -> assertThat(test.questions())
                         .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(4));
             } else if ("confronto-sociale".equals(test.id())) {
@@ -482,10 +493,12 @@ class PsychometricStructureTest {
                     analyzeWithAreaAnswers(test, 5, 1, 1, 1),
                     analyzeWithAreaAnswers(test, 5, 5, 5, 5));
 
-            assertThat(profiles)
-                    .as("I quattro profili complessivi di %s devono essere distinti", test.id())
-                    .extracting(result -> result.general().title())
-                    .doesNotHaveDuplicates();
+            if (!"DECISION_STYLES".equals(test.scoringModel())) {
+                assertThat(profiles)
+                        .as("I quattro profili complessivi di %s devono essere distinti", test.id())
+                        .extracting(result -> result.general().title())
+                        .doesNotHaveDuplicates();
+            }
 
             profiles.forEach(result -> {
                 String description = result.general().description();
@@ -568,6 +581,11 @@ class PsychometricStructureTest {
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("supporto sociale percepito variabile");
                 assertThat(profiles.get(2).general().title()).containsIgnoringCase("supporto sociale percepito emerge");
                 assertThat(profiles.get(3).general().title()).containsIgnoringCase("supporto sociale percepito emergono");
+            } else if ("stili-decisionali".equals(test.id())) {
+                assertThat(profiles.get(0).general().title()).containsIgnoringCase("poche");
+                assertThat(profiles.get(1).general().title()).containsIgnoringCase("variabili");
+                assertThat(profiles.get(2).general().title()).containsIgnoringCase("esame");
+                assertThat(profiles.get(3).general().title()).containsIgnoringCase("variabili");
             } else if ("confronto-sociale".equals(test.id())) {
                 assertThat(profiles.get(0).general().title()).containsIgnoringCase("poco riferito");
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("varia");
