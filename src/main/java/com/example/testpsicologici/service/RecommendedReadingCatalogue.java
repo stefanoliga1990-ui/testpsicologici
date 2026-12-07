@@ -1144,6 +1144,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("gratitudine", List.of(
+                    new RecommendedReading(
+                            "Saper dire grazie. Perché conviene",
+                            "Camillo Regalia e Giorgia Paleari",
+                            "Un saggio introduttivo che presenta che cosa si intende per gratitudine, quando si prova e come si lega alle relazioni nelle diverse fasi della vita.",
+                            "È una sintesi divulgativa; non implica che si debba provare gratitudine in ogni relazione e non valida o interpreta il questionario originale dell'app.",
+                            "https://www.amazon.it/-/en/Saper-dire-grazie-Perch%C3%A9-conviene/dp/8815263721?dib=eyJ2IjoiMSJ9.x_sZQzVDX-BvoUqzXsQ-QA.wEIEBaISnxXm4hz2PnoKAQLMyEc803Om4oMJ4bi_L1U&dib_tag=se&keywords=9788815263728&qid=1796651824&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=6d9807fe5cdac5238bc68e46171fed50&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "«Io ti ringrazio». Coltivare la gratitudine per il benessere di tutti",
+                            "Camillo Regalia e Francesca Danioni",
+                            "Un saggio divulgativo sull'esperienza della gratitudine e sulla reciprocità nelle relazioni familiari e sociali.",
+                            "Ha un'enfasi sui benefici relazionali; la gratitudine non è un obbligo verso chi ha arrecato danno e il libro non garantisce benessere né interpreta il test dell'app.",
+                            "https://www.amazon.it/-/en/%C2%ABIo-ti-ringrazio%C2%BB-Camillo-Regalia/dp/8892223593?dib=eyJ2IjoiMSJ9.MJf2778jBwG5VvKQFx6Mwg.JOX6OkpaJPP5EN-Ei7SkfyGAW0MbLGzoLzmQmhXAEvQ&dib_tag=se&keywords=9788892223592&qid=1796651880&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=3d8c1408aea48e85d0fc2ec1ce820178&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stonewalling", List.of(
                     new RecommendedReading(
                             "D'amore e non d'accordo. Quando litigare rafforza la coppia",
