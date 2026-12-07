@@ -4069,6 +4069,7 @@
     { "topicId": "stress-percepito", "testId": "stress-percepito", "guideSlug": "stress-percepito", "title": "Stress percepito", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "sonno-riposo", "testId": "sonno-riposo", "guideSlug": "sonno-riposo", "title": "Sonno e riposo: tempo, continuità e sonnolenza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "rapporto-rabbia", "testId": "rapporto-rabbia", "guideSlug": "rapporto-rabbia", "title": "Rabbia: come nasce, si esprime e persiste", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
-    { "topicId": "confronto-sociale", "testId": "confronto-sociale", "guideSlug": "confronto-sociale", "title": "Confronto sociale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] }
+    { "topicId": "confronto-sociale", "testId": "confronto-sociale", "guideSlug": "confronto-sociale", "title": "Confronto sociale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    { "topicId": "stili-decisionali", "testId": "stili-decisionali", "guideSlug": "stili-decisionali", "title": "Stili decisionali", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] }
   ]
 }
