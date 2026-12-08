@@ -4055,7 +4055,66 @@
         }
       ]
     },
-    { "topicId": "assaporare-momenti-positivi", "testId": "assaporare-momenti-positivi", "guideSlug": "assaporare-momenti-positivi", "title": "Assaporare i momenti positivi", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "assaporare-momenti-positivi",
+      "testId": "assaporare-momenti-positivi",
+      "guideSlug": "assaporare-momenti-positivi",
+      "title": "Assaporare i momenti positivi",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": ["serenità ed emozioni positive", "psicologia positiva"],
+      "fallbackRationale": "Non sono emersi due libri italiani editorialmente solidi e disponibili dedicati in modo specifico all'assaporare i momenti positivi. André include una sezione intitolata «Assaporare i momenti felici» in un volume divulgativo più ampio sulla serenità. Boniwell introduce le emozioni positive e il benessere soggettivo nel quadro della psicologia positiva: offre un contesto teorico vicino al tema, ma non una trattazione specifica del savoring. Nessuno dei due interpreta o valida il questionario originale dell'app.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Serenità",
+          "subtitle": "Piccoli suggerimenti per raggiungere l'equilibrio interiore",
+          "placeholderCover": true,
+          "authors": ["Christophe André"],
+          "publisher": "Corbaccio",
+          "isbn13": "9788863805956",
+          "publicationYear": 2013,
+          "format": "copertina rigida",
+          "editorialRole": "Saggio divulgativo sulla serenità con una sezione dedicata ad assaporare i momenti felici",
+          "audience": "Lettori adulti interessati alle emozioni e al benessere quotidiano",
+          "description": "Attraverso brevi storie e riflessioni propone modi per osservare la propria esperienza; l'indice include una sezione sull'assaporare i momenti felici.",
+          "limit": "Il volume tratta la serenità in senso ampio e non è un manuale di ricerca sul savoring; le proposte non garantiscono benessere individuale né interpretano il questionario dell'app.",
+          "primarySources": [{"label": "Scheda del gruppo editoriale sull'opera, autore e anno", "url": "https://ebook.illibraio.it/it/products/serenita"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8863805954",
+            "formatVerified": "Hardcover (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Serenit%C3%A0-suggerimenti-raggiungere-lequilibrio-interiore/dp/8863805954?dib=eyJ2IjoiMSJ9.sH0bOvQeSfKFRotXNC7zsw.JJNQ_TJsNZW_hquVl2xhpuj83XeqKRQ5T8p8qjrpcC8&dib_tag=se&keywords=9788863805956&qid=1796738703&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=10e331d5f25176f3112da4a684a2cc6a&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "La scienza della felicità",
+          "subtitle": "Introduzione alla psicologia positiva",
+          "placeholderCover": true,
+          "authors": ["Ilona Boniwell"],
+          "publisher": "il Mulino",
+          "isbn13": "9788815260574",
+          "publicationYear": 2016,
+          "format": "brossura",
+          "editorialRole": "Introduzione alla psicologia positiva con capitoli sulle emozioni, il benessere soggettivo e gli interventi",
+          "audience": "Lettori interessati alla psicologia positiva e studenti",
+          "description": "Presenta le emozioni positive e il benessere soggettivo nel contesto della psicologia positiva, offrendo una cornice per comprendere l'attenzione alle esperienze piacevoli.",
+          "limit": "Il volume non è dedicato specificamente al savoring e non dimostra l'efficacia di una pratica per il singolo lettore né valida il questionario originale.",
+          "primarySources": [{"label": "Scheda editore dell'edizione cartacea e indice", "url": "https://www.mulino.it/isbn/9788815260574"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8815260579",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/scienza-felicit%C3%A0-Introduzione-psicologia-positiva/dp/8815260579?dib=eyJ2IjoiMSJ9.FK-fbPuB6gCRprY7YLnjUQ.RO-FeDzxNlgHXcdjg0EB2WFb46Fw_nmqR0M6oYFORUQ&dib_tag=se&keywords=9788815260574&qid=1796738818&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=1e74de5b229ec76cebd3f608d471fcb5&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "significato-vita", "testId": "significato-vita", "guideSlug": "significato-vita", "title": "Significato nella vita", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "curiosita-esplorazione", "testId": "curiosita-esplorazione", "guideSlug": "curiosita-esplorazione", "title": "Curiosità ed esplorazione nella vita quotidiana", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "esperienze-flow", "testId": "esperienze-flow", "guideSlug": "esperienze-flow", "title": "Flow: immersione, fluidità e gratificazione nelle attività", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

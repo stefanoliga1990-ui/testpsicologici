@@ -1144,6 +1144,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("assaporare-momenti-positivi", List.of(
+                    new RecommendedReading(
+                            "Serenità. Piccoli suggerimenti per raggiungere l'equilibrio interiore",
+                            "Christophe André",
+                            "Un saggio divulgativo sulla serenità che include una sezione dedicata ad assaporare i momenti felici.",
+                            "Tratta la serenità in senso ampio e non è un manuale di ricerca sul savoring; non garantisce benessere individuale né interpreta il questionario dell'app.",
+                            "https://www.amazon.it/-/en/Serenit%C3%A0-suggerimenti-raggiungere-lequilibrio-interiore/dp/8863805954?dib=eyJ2IjoiMSJ9.sH0bOvQeSfKFRotXNC7zsw.JJNQ_TJsNZW_hquVl2xhpuj83XeqKRQ5T8p8qjrpcC8&dib_tag=se&keywords=9788863805956&qid=1796738703&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=10e331d5f25176f3112da4a684a2cc6a&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "La scienza della felicità. Introduzione alla psicologia positiva",
+                            "Ilona Boniwell",
+                            "Un'introduzione alla psicologia positiva con capitoli sulle emozioni e sul benessere soggettivo, utili per inquadrare l'attenzione alle esperienze piacevoli.",
+                            "Non è dedicato specificamente al savoring e non dimostra l'efficacia di una pratica per il singolo lettore né valida il questionario originale.",
+                            "https://www.amazon.it/-/en/scienza-felicit%C3%A0-Introduzione-psicologia-positiva/dp/8815260579?dib=eyJ2IjoiMSJ9.FK-fbPuB6gCRprY7YLnjUQ.RO-FeDzxNlgHXcdjg0EB2WFb46Fw_nmqR0M6oYFORUQ&dib_tag=se&keywords=9788815260574&qid=1796738818&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=1e74de5b229ec76cebd3f608d471fcb5&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("gratitudine", List.of(
                     new RecommendedReading(
                             "Saper dire grazie. Perché conviene",
