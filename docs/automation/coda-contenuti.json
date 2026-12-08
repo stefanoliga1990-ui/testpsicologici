@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1004,13 +1004,13 @@
       "categoryHint": "Personalità e tratti",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 3,
+        "itemCount": 18,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
         "notes": "Prima dell'implementazione verificare la sostenibilità scientifica di un questionario originale; distinguere da prudenza contestuale, esperienze reali di minaccia, trauma e altri quadri clinici. Non diagnosticare né attribuire intenzioni."
       },
-      "workflow": { "status": "PENDING", "attempts": 0, "lastAttemptAt": null, "completedAt": null, "commitHash": null, "blockReason": null }
+      "workflow": { "status": "COMPLETED", "attempts": 1, "lastAttemptAt": "2026-12-08T13:21:03+01:00", "completedAt": "2026-12-08T13:21:03+01:00", "commitHash": "7678591b805e7f0d0e70fc263925d1e6f29a37ac", "blockReason": null }
     },
     {
       "order": 63,
