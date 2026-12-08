@@ -4099,6 +4099,51 @@ public class GuideCatalogue {
                     )
             ),
             new InformationGuide(
+                    "disturbo-paranoide-personalita",
+                    "tratti-paranoidi-personalita-adulti",
+                    "Disturbo paranoide di personalità",
+                    "Disturbo paranoide di personalità: sospetto, contesto e valutazione",
+                    "Disturbo paranoide di personalità: caratteristiche | Spazio Test",
+                    "Una guida ai tratti associati al disturbo paranoide di personalità, ai limiti dell'autovalutazione e all'importanza delle minacce reali e del contesto.",
+                    "Il disturbo paranoide di personalità è una categoria clinica descritta da un pattern ampio di sfiducia e sospettosità. Un dubbio, un'esperienza di minaccia o un test online non stabiliscono un disturbo.",
+                    List.of(
+                            new GuideSection("In breve", "Tratti riferiti e diagnosi richiedono letture diverse",
+                                    List.of(
+                                            "Cautela e sospetto possono comparire quando le informazioni sono incomplete. Una valutazione clinica considera durata, funzionamento, storia, contesto sociale e spiegazioni alternative, non conta semplicemente le risposte a domande online.",
+                                            "L'ICD-11 descrive i disturbi di personalità con una valutazione dimensionale del funzionamento e dei tratti; non conserva una categoria separata di disturbo paranoide di personalità. Il questionario collegato non conferma né esclude una diagnosi."), List.of()),
+                            new GuideSection("Esperienze", "Tre lenti editoriali sulle risposte",
+                                    List.of(
+                                            "Le domande esplorano la lettura di segnali ambigui, la cautela nel condividere o affidarsi e la persistenza dei dubbi dopo chiarimenti. Le tre aree servono a organizzare la lettura, ma non sono fattori psicometrici validati.",
+                                            "Le risposte chiedono la frequenza di esperienze negli ultimi sei mesi. Non verificano se un'altra persona avesse intenzioni ostili o se la protezione fosse necessaria."), List.of()),
+                            new GuideSection("Contesto", "Un sospetto può rispondere a fatti reali",
+                                    List.of(
+                                            "Abuso, minacce, discriminazione, bullismo, coercizione, violazioni dei confini e precedenti relazionali possono rendere prudente una persona. Definire un dubbio infondato senza conoscere le circostanze può negare un'esperienza reale di pericolo.",
+                                            "Anche trauma, stress, ansia, depressione, altre condizioni cliniche e fattori culturali possono influire sulla fiducia. Il significato di un'esperienza non si ricava dalla sola frequenza con cui viene riferita."), List.of()),
+                            new GuideSection("Risultati", "Come leggere barre e profili",
+                                    List.of(
+                                            "Le risposte da 1 a 5 sono mediate per area e riportate in barre da 0 a 100. Le fasce LOW, MIXED, FOCUSED e BROAD descrivono una distribuzione editoriale: non sono percentuali di disturbo, probabilità, gravità o misure di sicurezza.",
+                                            "Un profilo contenuto non esclude un problema in una situazione specifica. Un profilo ampio non dice che i sospetti siano irragionevoli; sono necessari episodi concreti, contesto e dialogo per comprenderli."), List.of()),
+                            new GuideSection("Supporto", "Quando parlare con qualcuno",
+                                    List.of(
+                                            "Se il dubbio o la tensione nelle relazioni causano sofferenza o limitano la vita quotidiana, puoi parlarne con uno psicologo, psicoterapeuta, medico o servizio di salute mentale indipendentemente dal risultato. Un professionista può considerare insieme storia, contesto e bisogni di sicurezza.",
+                                            "Se c'è una minaccia attuale, la priorità è la sicurezza: in Italia chiama il 112 in caso di pericolo immediato. Il questionario non valuta emergenze e non sostituisce un aiuto concreto."), List.of()),
+                            new GuideSection("Ricerca e limiti", "Fonti utili, test originale non validato",
+                                    List.of(
+                                            "Una revisione italiana documenta l'eterogeneità delle manifestazioni paranoidi nei disturbi di personalità. La ricerca italiana su un'altra scala di pensieri paranoidi non valida gli item originali di questa app né permette di trasferirne norme o soglie.",
+                                            "Le fonti servono a delimitare il tema e a rendere prudente il linguaggio. Questo questionario richiede ancora revisione di esperti e utenti, interviste cognitive, pilota e studi psicometrici prima di qualsiasi affermazione di affidabilità o validità."), List.of())
+                    ),
+                    "Questionario originale per adulti, informativo e non validato. Non stabilisce disturbo paranoide di personalità, fondatezza dei sospetti, intenzioni altrui o sicurezza. Le soglie sono editoriali.",
+                    "La guida distingue esperienze riferite, contesti di minaccia e valutazione clinica. Un risultato non può confermare né smentire una situazione reale.",
+                    List.of(
+                            new GuideReference("In search of hidden threats — Fanti e colleghi", "https://doi.org/10.1002/cpp.2913", "Revisione italiana sulle diverse manifestazioni paranoidi nella patologia di personalità; non valida gli item dell'app."),
+                            new GuideReference("Psychometric Validation of the Italian 8-Item Green Paranoid Thoughts Scale — Preti e colleghi", "https://doi.org/10.1002/mpr.70097", "Validazione italiana in 243 studenti di uno strumento diverso sulle idee paranoidi; non valida questo questionario né rappresenta tutti gli adulti."),
+                            new GuideReference("Explaining paranoia — Freeman e colleghi", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649488/", "Studio sui processi cognitivi e sociali; le associazioni di gruppo non spiegano un singolo caso."),
+                            new GuideReference("Clinical descriptions and diagnostic requirements for ICD-11 — WHO", "https://iris.who.int/bitstream/handle/10665/375767/9789240077263-eng.pdf?sequence=1", "Descrizioni cliniche per il modello dimensionale della personalità; non sono una scala di autovalutazione."),
+                            new GuideReference("Mistrustful and Misunderstood — Lee", "https://pubmed.ncbi.nlm.nih.gov/29399432/", "Revisione clinica sui confini del disturbo e sul ruolo degli stress sociali; non fornisce soglie online."),
+                            new GuideReference("Culture and ICD-11 personality disorder — Hualparuca-Olivera e colleghi", "https://doi.org/10.1177/00207640241288205", "Revisione sui fattori culturali; non interpreta i sospetti di una singola persona.")
+                    )
+            ),
+            new InformationGuide(
                     "disturbo-evitante-personalita",
                     "tratti-evitanti-personalita-adulti",
                     "Disturbo evitante di personalità",

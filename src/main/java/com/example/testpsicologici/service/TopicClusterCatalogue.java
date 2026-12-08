@@ -50,7 +50,8 @@ public class TopicClusterCatalogue {
                     List.of(
                             "introversione-estroversione",
                             "tratti-borderline-adulti",
-                            "tratti-evitanti-personalita-adulti"
+                            "tratti-evitanti-personalita-adulti",
+                            "tratti-paranoidi-personalita-adulti"
                     )),
             new TopicCluster(
                     "ambiguita-e-manipolazione-relazionale",

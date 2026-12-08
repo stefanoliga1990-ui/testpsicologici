@@ -81,6 +81,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedRelationshipWellbeingInformationTest();
         seedPerceivedEmotionalInvalidationTest();
         seedRelationalTriangulationTest();
+        seedParanoidPersonalityTraitsInformationTest();
         seedAvoidantPersonalityTraitsInformationTest();
         seedEmotionalAvailabilityInformationTest();
         seedAlexithymiaInformationTest();
@@ -3627,6 +3628,83 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Ambiguità, pressione o difficoltà a esprimere limiti in presenza di terzi risultano frequenti. Il dato non prova infedeltà, abuso o intenzione manipolativa, ma l'impatto riferito merita attenzione.");
     }
 
+    private void seedParanoidPersonalityTraitsInformationTest() {
+        String id = "tratti-paranoidi-personalita-adulti";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(
+                id, "Tratti associati al disturbo paranoide di personalità", "Autovalutazione informativa",
+                "Esplora letture di segnali ambigui, cautela nelle relazioni e persistenza dei dubbi, senza giudicare se siano fondati.",
+                "5 min · 18 domande",
+                "Questionario originale per adulti, informativo e non validato: pensa agli ultimi sei mesi e a relazioni e ambienti diversi. Le risposte non diagnosticano né escludono un disturbo paranoide di personalità e non stabiliscono se un sospetto sia fondato; minacce, abuso, discriminazione, trauma o violazioni reali dei confini possono rendere la cautela appropriata. Puoi interromperti in qualsiasi momento; se sei in pericolo immediato in Italia chiama il 112.",
+                version, false, "Frequenza complessiva delle esperienze riferite", "Frequenza delle esperienze nell'area",
+                true, 69).withSeo(
+                "Disturbo paranoide di personalità: test informativo | Spazio Test",
+                "Questionario informativo sui tratti associati al disturbo paranoide di personalità. 18 domande originali, nessuna diagnosi.")
+                .withResponseInstruction("Pensando agli ultimi sei mesi e a relazioni e ambienti diversi, con quale frequenza ti è capitata questa esperienza?"));
+
+        saveReference(id, "In search of hidden threats — Fanti e colleghi", "https://doi.org/10.1002/cpp.2913", 1);
+        saveReference(id, "Psychometric Validation of the Italian 8-Item Green Paranoid Thoughts Scale — Preti e colleghi", "https://doi.org/10.1002/mpr.70097", 2);
+        saveReference(id, "Explaining paranoia — Freeman e colleghi", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649488/", 3);
+        saveReference(id, "Clinical descriptions and diagnostic requirements for ICD-11 — WHO", "https://iris.who.int/bitstream/handle/10665/375767/9789240077263-eng.pdf?sequence=1", 4);
+        saveReference(id, "Mistrustful and Misunderstood — Lee", "https://pubmed.ncbi.nlm.nih.gov/29399432/", 5);
+        saveReference(id, "Culture and ICD-11 personality disorder — Hualparuca-Olivera e colleghi", "https://doi.org/10.1177/00207640241288205", 6);
+
+        saveArea(id, "interpretazione", "Lettura di segnali ambigui", 1);
+        saveArea(id, "cautela", "Cautela nelle relazioni", 2);
+        saveArea(id, "persistenza", "Persistenza dei dubbi", 3);
+        saveQuestions(id, List.of(
+                q("interpretazione", "Ho pensato che un commento ambiguo contenesse una critica rivolta a me."),
+                q("cautela", "Ho evitato di condividere un'informazione personale per timore che venisse usata contro di me."),
+                q("persistenza", "Dopo una rassicurazione, ho continuato a dubitare delle intenzioni dell'altra persona."),
+                q("interpretazione", "Ho cercato un significato nascosto in una frase detta da qualcuno."),
+                q("cautela", "Ho temuto che una persona approfittasse della mia disponibilità."),
+                q("persistenza", "Ho ripensato a lungo a un episodio per capire se qualcuno volesse danneggiarmi."),
+                q("interpretazione", "Ho interpretato un gesto poco chiaro come segno di ostilità verso di me."),
+                q("cautela", "Ho controllato con attenzione ciò che dicevo per timore che fosse riferito ad altri."),
+                q("persistenza", "Anche dopo una spiegazione, ho continuato a cercare indizi di un'intenzione ostile."),
+                q("interpretazione", "Ho pensato che un'esclusione non spiegata fosse intenzionale."),
+                q("cautela", "Ho esitato a chiedere aiuto per timore che mi venisse poi chiesto qualcosa in cambio."),
+                q("persistenza", "Un dubbio sulle intenzioni di qualcuno è rimasto nei miei pensieri per molto tempo."),
+                q("interpretazione", "Ho letto una battuta ambigua come un possibile attacco personale."),
+                q("cautela", "Ho tenuto per me un'opinione per timore che qualcuno la usasse contro di me."),
+                q("persistenza", "Dopo aver chiarito un malinteso, ho continuato a chiedermi se ci fosse altro dietro."),
+                q("interpretazione", "Ho pensato che un cambiamento nel comportamento di qualcuno nascondesse un'intenzione negativa."),
+                q("cautela", "Ho evitato di affidare un compito a qualcuno per timore che agisse contro il mio interesse."),
+                q("persistenza", "Ho continuato a osservare il comportamento di qualcuno dopo che un sospetto sembrava risolto.")));
+
+        String limits = "Il profilo e le soglie sono editoriali e non validati: non accertano un disturbo, la fondatezza dei sospetti, le intenzioni altrui o la sicurezza della situazione. "
+                + "Minacce, abuso, discriminazione, violazioni dei confini, trauma, stress e altri vissuti possono incidere sulle risposte; una cautela motivata non è un segno clinico. "
+                + "Se i dubbi causano sofferenza o limitano la vita quotidiana, puoi parlarne con uno psicologo, psicoterapeuta, medico o servizio di salute mentale a prescindere dal profilo. Se sei in pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di sospetto e cautela risultano poco presenti nelle tue risposte",
+                "Negli ultimi sei mesi le esperienze esplorate risultano poco frequenti nelle tre aree. Questo profilo descrive soltanto la distribuzione delle risposte.",
+                "Un livello contenuto non esclude un episodio importante o una difficoltà circoscritta. La prudenza può variare in base a persone e situazioni. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di sospetto e cautela risultano presenti in modo variabile",
+                "Le frequenze sono intermedie o diverse tra le aree, senza un'area nella fascia editoriale più alta. La variabilità può riguardare contesti e relazioni differenti.",
+                "Osserva in quali situazioni compaiono i dubbi e quali informazioni erano disponibili. Le differenze piccole tra barre non indicano cause o stabilità. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di sospetto e cautela emergono in una o due aree",
+                "Una o due aree raccolgono esperienze riferite con maggiore frequenza, mentre le altre sono più contenute. Il profilo orienta verso aspetti specifici senza estendersi a ogni relazione.",
+                "Considera episodi concreti, persistenza e interferenza delle aree emerse. Una differenza tra aree non dice se il sospetto fosse giustificato. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di sospetto e cautela emergono in più aree",
+                "Le risposte riferiscono esperienze frequenti di interpretazione, cautela e persistenza dei dubbi. La distribuzione è ampia nelle tre lenti editoriali.",
+                "Osserva quanto questi vissuti persistano in contesti diversi e se interferiscano con relazioni o attività. Un quadro ampio non è una diagnosi e non smentisce minacce reali. " + limits);
+
+        saveAreaInsights(id, "interpretazione",
+                "Letture negative di segnali ambigui sono poco riferite; non esclude episodi specifici.",
+                "Letture negative di segnali ambigui compaiono in parte; il contesto può cambiare il loro significato.",
+                "Letture negative di segnali ambigui sono frequenti; l'area non verifica intenzioni o prove disponibili.");
+        saveAreaInsights(id, "cautela",
+                "Cautela nel condividere e affidarsi è poco riferita; non misura la sicurezza degli ambienti.",
+                "Cautela nel condividere e affidarsi compare in alcune situazioni; considera confini e precedenti reali.",
+                "Cautela nel condividere e affidarsi è frequente; può essere protettiva in situazioni di minaccia o abuso.");
+        saveAreaInsights(id, "persistenza",
+                "Dubbi che restano dopo chiarimenti sono poco riferiti; non esclude una preoccupazione importante.",
+                "Alcuni dubbi persistono dopo chiarimenti; osserva durata e informazioni successive.",
+                "Dubbi che restano dopo chiarimenti sono frequenti; questo non stabilisce se fossero fondati.");
+    }
+
     private void seedAvoidantPersonalityTraitsInformationTest() {
         String id = "tratti-evitanti-personalita-adulti";
         String version = "1.1";
@@ -6455,6 +6533,13 @@ public class ContentDataInitializer implements ApplicationRunner {
                 ref("Validation of the Italian brief Multidimensional Jealousy Scale — Diotaiuti e colleghi", "https://doi.org/10.3389/fpsyg.2022.1013584"),
                 ref("Definizioni e indicatori sulla violenza psicologica — Istat", "https://www.istat.it/statistiche-per-temi/focus/violenza-sulle-donne/il-contesto/definizioni-e-indicatori/"),
                 ref("1522 — Numero Anti Violenza e Stalking", "https://www.1522.eu/cose-1522/")));
+        syncReferences("tratti-paranoidi-personalita-adulti", List.of(
+                ref("In search of hidden threats — Fanti e colleghi", "https://doi.org/10.1002/cpp.2913"),
+                ref("Psychometric Validation of the Italian 8-Item Green Paranoid Thoughts Scale — Preti e colleghi", "https://doi.org/10.1002/mpr.70097"),
+                ref("Explaining paranoia — Freeman e colleghi", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649488/"),
+                ref("Clinical descriptions and diagnostic requirements for ICD-11 — WHO", "https://iris.who.int/bitstream/handle/10665/375767/9789240077263-eng.pdf?sequence=1"),
+                ref("Mistrustful and Misunderstood — Lee", "https://pubmed.ncbi.nlm.nih.gov/29399432/"),
+                ref("Culture and ICD-11 personality disorder — Hualparuca-Olivera e colleghi", "https://doi.org/10.1177/00207640241288205")));
         syncReferences("tratti-evitanti-personalita-adulti", List.of(
                 ref("Avoidant personality disorder: current insights — Lampe e Malhi", "https://pubmed.ncbi.nlm.nih.gov/29563846/"),
                 ref("Differentiating social phobia from avoidant personality disorder — Lampe", "https://pubmed.ncbi.nlm.nih.gov/26129819/"),

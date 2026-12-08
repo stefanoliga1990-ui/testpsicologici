@@ -49,6 +49,7 @@ public class GuideEditorialHistoryCatalogue {
             entry("invalidazione-emotiva", history("2026-09-02", "2026-09-05")),
             entry("triangolazione-relazionale", history("2026-09-04", "2026-09-04")),
             entry("disturbo-evitante-personalita", history("2026-09-05", "2026-09-07")),
+            entry("disturbo-paranoide-personalita", history("2026-12-08", "2026-12-08")),
             entry("disponibilita-emotiva", history("2026-09-07", "2026-09-08")),
             entry("alessitimia", history("2026-09-08", "2026-09-30")),
             entry("situationship", history("2026-09-15", "2026-09-15")),

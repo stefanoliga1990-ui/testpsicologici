@@ -13,6 +13,11 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1002/cpp.2913", "Revisione italiana sulle manifestazioni paranoidi eterogenee nei disturbi di personalità; non valida gli item originali."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/29399432/", "Revisione clinica sui confini del disturbo paranoide di personalità e gli stress sociali; non fornisce soglie online."),
+            entry("https://doi.org/10.1177/00207640241288205", "Revisione sui fattori culturali nella valutazione della personalità; non giudica i sospetti individuali."),
+            entry("https://doi.org/10.1002/mpr.70097", "Validazione italiana di uno strumento diverso sulle idee paranoidi; non valida il questionario originale dell'app."),
+            entry("https://pmc.ncbi.nlm.nih.gov/articles/PMC10649488/", "Studio su processi sociali e cognitivi delle idee paranoidi; associazioni di gruppo, non cause individuali."),
             entry("https://doi.org/10.1016/j.paid.2007.10.017", "Validazione italiana GDMS: informa cinque modalità, senza convalidare gli item o le soglie originali dell'app."),
             entry("https://iris.uniroma1.it/handle/11573/143461", "Studio italiano GDMS-R in 500 adolescenti: conferma la rilevanza delle cinque modalità ma non offre norme adulte."),
             entry("https://doi.org/10.1017/S1930297500005453", "Validazione spagnola GDMS: cinque fattori correlati e invarianza per sesso nello strumento studiato, non nell'app."),
