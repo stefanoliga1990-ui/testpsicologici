@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("significato-vita", List.of(
+                    new RecommendedReading(
+                            "Il senso della vita tra logoterapia e cognitivismo esistenziale. Un approccio umanistico-esistenziale alla psicologia clinica",
+                            "Aureliano Pacciolla e Giuseppe Crea (a cura di)",
+                            "Un volume collettaneo di studi sul senso della vita e sulla ricerca di significato nel contesto della logoterapia e del cognitivismo esistenziale.",
+                            "Il contesto è clinico e teorico; i modelli presentati non validano il questionario dell'app né permettono diagnosi o indicazioni individuali.",
+                            "https://www.amazon.it/-/en/logoterapia-cognitivismo-esistenziale-umanistico-esistenziale-psicologia/dp/883511893X?dib=eyJ2IjoiMSJ9.eYjWBR8HtLXwRF0NRiKJ0A.T8e3ngumwqXeB9aquSzomNFg6Jupoes7K3XaAn8taMM&dib_tag=se&keywords=9788835118930&qid=1796824745&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=e8059c8377a39993eddc8bb9d935a921&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Orientamento e ricerca di senso. La prospettiva di Viktor E. Frankl",
+                            "Pina Del Core e Daniela Pavoncello (a cura di)",
+                            "Una raccolta di saggi ed esperienze sulla ricerca di senso nella progettualità futura e nell'orientamento educativo e professionale.",
+                            "È centrata sull'orientamento in contesti specifici; non descrive ogni forma di significato nella vita e non interpreta il test dell'app.",
+                            "https://www.amazon.it/-/en/Orientamento-ricerca-senso-prospettiva-Viktor/dp/8835149606?dib=eyJ2IjoiMSJ9.Wc9XVmnhmSKDZwpwyJ1--A.G_8LZzOPJnsraLKhJbQN5cZwdJoWsiweql6vG49c3rs&dib_tag=se&keywords=9788835149606&qid=1796824782&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=f3b7d1d803480401795839a9d5e5713f&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("gratitudine", List.of(
                     new RecommendedReading(
                             "Saper dire grazie. Perché conviene",

@@ -4115,7 +4115,66 @@
         }
       ]
     },
-    { "topicId": "significato-vita", "testId": "significato-vita", "guideSlug": "significato-vita", "title": "Significato nella vita", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "significato-vita",
+      "testId": "significato-vita",
+      "guideSlug": "significato-vita",
+      "title": "Significato nella vita",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": ["logoterapia e cognitivismo esistenziale", "orientamento e ricerca di senso"],
+      "fallbackRationale": "I due volumi italiani verificati affrontano la ricerca di significato in ambiti specifici, non l'intera esperienza quotidiana indagata dal questionario. Pacciolla e Crea raccolgono contributi clinici e di ricerca sul senso della vita e sugli strumenti di misurazione; Del Core e Pavoncello collegano la ricerca di senso all'orientamento educativo e professionale. Sono cornici per approfondire il tema, senza trasferire al test modelli clinici, finalità terapeutiche o conclusioni su singole persone.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Il senso della vita tra logoterapia e cognitivismo esistenziale",
+          "subtitle": "Un approccio umanistico-esistenziale alla psicologia clinica",
+          "placeholderCover": true,
+          "authors": ["Aureliano Pacciolla (a cura di)", "Giuseppe Crea (a cura di)"],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788835118930",
+          "publicationYear": 2021,
+          "format": "brossura",
+          "editorialRole": "Volume collettaneo di studi clinici e teorici sul senso della vita, la logoterapia e la misurazione della ricerca di senso",
+          "audience": "Psicologi, psicoterapeuti, ricercatori e studenti interessati alla psicologia esistenziale",
+          "description": "Raccoglie saggi sulla logoterapia, sul cognitivismo esistenziale e sulle dimensioni della ricerca di senso; l'indice dell'editore comprende un capitolo sugli strumenti di misurazione.",
+          "limit": "Il contesto è clinico e teorico. I modelli presentati non validano il questionario originale dell'app né permettono diagnosi, indicazioni terapeutiche o inferenze individuali.",
+          "primarySources": [{"label": "Scheda editore dell'edizione a stampa e indice", "url": "https://www.francoangeli.it/libro/?Id=27213"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "883511893X",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/logoterapia-cognitivismo-esistenziale-umanistico-esistenziale-psicologia/dp/883511893X?dib=eyJ2IjoiMSJ9.eYjWBR8HtLXwRF0NRiKJ0A.T8e3ngumwqXeB9aquSzomNFg6Jupoes7K3XaAn8taMM&dib_tag=se&keywords=9788835118930&qid=1796824745&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=e8059c8377a39993eddc8bb9d935a921&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Orientamento e ricerca di senso",
+          "subtitle": "La prospettiva di Viktor E. Frankl",
+          "placeholderCover": true,
+          "authors": ["Pina Del Core (a cura di)", "Daniela Pavoncello (a cura di)"],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788835149606",
+          "publicationYear": 2023,
+          "format": "brossura",
+          "editorialRole": "Raccolta di saggi ed esperienze sul rapporto tra orientamento e ricerca di senso",
+          "audience": "Operatori dell'orientamento, educatori, formatori, psicologi, insegnanti e studenti universitari",
+          "description": "Esamina la ricerca di senso nella progettualità futura e in contesti di orientamento educativo e professionale, attraverso contributi teorici e alcune esperienze applicative.",
+          "limit": "Il volume è centrato sull'orientamento, anche con esempi riferiti a giovani e persone in condizioni specifiche; non descrive ogni forma di significato nella vita e non interpreta il test dell'app.",
+          "primarySources": [{"label": "Scheda editore dell'edizione a stampa e indice", "url": "https://www.francoangeli.it/Libro/Orientamento-e-ricerca-di-senso-La-prospettiva-di-Viktor-E.-Frankl?Id=28845"}],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8835149606",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Orientamento-ricerca-senso-prospettiva-Viktor/dp/8835149606?dib=eyJ2IjoiMSJ9.Wc9XVmnhmSKDZwpwyJ1--A.G_8LZzOPJnsraLKhJbQN5cZwdJoWsiweql6vG49c3rs&dib_tag=se&keywords=9788835149606&qid=1796824782&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=f3b7d1d803480401795839a9d5e5713f&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "curiosita-esplorazione", "testId": "curiosita-esplorazione", "guideSlug": "curiosita-esplorazione", "title": "Curiosità ed esplorazione nella vita quotidiana", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "esperienze-flow", "testId": "esperienze-flow", "guideSlug": "esperienze-flow", "title": "Flow: immersione, fluidità e gratificazione nelle attività", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "presenza-mentale", "testId": "presenza-mentale", "guideSlug": "presenza-mentale", "title": "Presenza mentale: attenzione ed esperienza quotidiana", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
