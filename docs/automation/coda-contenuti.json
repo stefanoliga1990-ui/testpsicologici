@@ -1064,7 +1064,7 @@
         "resultModel": null,
         "notes": "Verificare qualità delle evidenze, bias di genere e culturali, e differenza da espressività non problematica o ricerca di approvazione. Non costruire etichette morali o diagnosi da auto-risposte; bloccare se non sostenibile."
       },
-      "workflow": { "status": "PENDING", "attempts": 0, "lastAttemptAt": null, "completedAt": null, "commitHash": null, "blockReason": null }
+      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:13:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "Le evidenze sulla validità del disturbo istrionico come costrutto distinto sono contrastanti: Bakkevig e Karterud (2010, PMID 20728002) hanno rilevato scarsa validità della categoria in un campione clinico norvegese; altri studi descrivono risultati diversi. Uno studio sui giudizi clinici con vignette ha trovato effetti del genere attribuito al caso (Samuel e Widiger 2009), mentre la concordanza tra intervistatori della SCID-5-PD italiana (Somma et al. 2017) non valida un nuovo self-report. Con item originali su attenzione ed espressione emotiva, il profilo automatico non distinguerebbe in modo responsabile espressività e norme culturali da difficoltà personali, né dai test esistenti su approvazione, adattamento sociale e relazioni. Serve una delimitazione del costrutto e una revisione empirica degli item per evitare etichette stereotipate." }
     },
     {
       "order": 66,
