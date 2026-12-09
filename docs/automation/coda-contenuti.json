@@ -1046,7 +1046,7 @@
         "resultModel": null,
         "notes": "Argomento sensibile: verificare trasferibilità, differenze culturali e rischio di etichettare esperienze insolite; nessuna diagnosi o inferenza di psicosi da un questionario originale. Bloccare se la restituzione non è sostenibile."
       },
-      "workflow": { "status": "PENDING", "attempts": 0, "lastAttemptAt": null, "completedAt": null, "commitHash": null, "blockReason": null }
+      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:10:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "La schizotipia ha evidenza multidimensionale anche in studi italiani e interculturali (Battaglia et al. 1997, DOI 10.1093/schbul/23.1.83; Fonseca-Pedrero et al. 2018, DOI 10.1017/S0033291717001829), ma tali dati riguardano interviste o SPQ e non validano item originali. L'ICD-11 OMS colloca il disturbo schizotipico nello spettro dei disturbi psicotici e richiede di distinguere esperienze percettive e credenze da condizioni cliniche, contesto culturale e pratiche condivise. Un profilo automatico originale con item brevi non può accertare queste distinzioni né restituire responsabilmente esperienze insolite; le componenti relazionali e di sospetto si sovrappongono inoltre a test già pubblicati. Servono progettazione clinica, revisione di esperti e utenti e prove di comprensione prima di proporre il test." }
     },
     {
       "order": 65,
