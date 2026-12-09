@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1028,7 +1028,7 @@
         "resultModel": null,
         "notes": "Verificare distinguibilità da introversione, isolamento dovuto al contesto, depressione, neurodivergenza e attaccamento evitante; non forzare un test se non è possibile una restituzione responsabile."
       },
-      "workflow": { "status": "PENDING", "attempts": 0, "lastAttemptAt": null, "completedAt": null, "commitHash": null, "blockReason": null }
+      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:06:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "La validità del disturbo schizoide come categoria autonoma è scarsamente sostenuta (Siever 2012, PMID 23281676; van Hummelen et al. 2014, PMID 25248009). Nello studio italiano SCID-5-PD di Somma et al. 2017 nessun caso categoriale schizoide è stato rilevato: la concordanza di un'intervista clinica non valida un nuovo self-report. Con i contenuti già presenti su introversione, attaccamento evitante, alessitimia, depressione e disponibilità emotiva, una scala originale di vicinanza e distacco non consentirebbe una restituzione specifica del tema senza sovrapposizioni e rischio di patologizzare la solitudine scelta. Serve una delimitazione scientifica e un disegno valutato da esperti prima di proporre il test." }
     },
     {
       "order": 64,
