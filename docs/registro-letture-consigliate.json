@@ -4181,38 +4181,75 @@
       "guideSlug": "curiosita-esplorazione",
       "title": "Curiosità ed esplorazione nella vita quotidiana",
       "contentMode": "TEST_AND_GUIDE",
-      "fallbackTopics": ["curiosità nella scienza", "curiosità nella cultura e nella letteratura"],
+      "fallbackTopics": [
+        "curiosità nella scienza",
+        "curiosità nella cultura e nella letteratura"
+      ],
       "fallbackRationale": "I due saggi italiani verificati trattano la curiosità da prospettive più ampie o specifiche rispetto alle esplorazioni quotidiane del questionario. Livio esamina domande, apprendimento e scoperta soprattutto nella scienza; Manguel percorre la storia culturale e letteraria delle domande. Offrono cornici di lettura, senza misurare la curiosità individuale o interpretare le risposte al test.",
-      "researchStatus": "PENDING_PUBLICATION",
-      "pendingReason": "Le schede ufficiali degli editori identificano due edizioni cartacee candidate, ma il browser interno non è disponibile in questa esecuzione (inventario browser vuoto). Non è stato possibile verificare su Amazon.it ISBN, formato e ASIN né generare e confrontare i link SiteStripe con spaziotest-21; occorre ripetere questi controlli prima di pubblicare.",
-      "lastAttemptAt": "2026-12-10T14:00:49Z",
-      "researchCandidates": [
+      "researchStatus": "PUBLISHED",
+      "books": [
         {
           "title": "Curiosi",
-          "authors": ["Mario Livio"],
+          "authors": [
+            "Mario Livio"
+          ],
           "publisher": "Rizzoli",
           "isbn13": "9788817096003",
           "publicationYear": 2017,
           "format": "cartaceo",
-          "primarySource": "https://www.rizzolilibri.it/libri/curiosi/",
           "editorialRole": "Saggio divulgativo scientifico sulla curiosità, con esempi dalla storia della scienza e riferimenti alla ricerca sul tema",
           "audience": "Lettori adulti interessati alla curiosità e alla divulgazione scientifica",
-          "limit": "Privilegia scienza, creatività e casi biografici; non offre una misura della curiosità quotidiana né indicazioni sul profilo di una persona."
+          "limit": "Privilegia scienza, creatività e casi biografici; non offre una misura della curiosità quotidiana né indicazioni sul profilo di una persona.",
+          "subtitle": "L'arte di fare le domande giuste nella scienza e nella vita",
+          "description": "Una divulgazione scientifica su come nasce la curiosità, con esempi di domande e scoperte dalla storia della scienza.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale dell'editore",
+              "url": "https://www.rizzolilibri.it/libri/curiosi/"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8817096008",
+            "formatVerified": "Hardcover (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Curiosi-Larte-domande-giuste-scienza/dp/8817096008?dib=eyJ2IjoiMSJ9.NCBp3JHJGlXHau9Zr4iI9Q.t6JhE9B2qNeWqIXz7nuf8S3p6LHMFOaDVw9iH30hlNQ&dib_tag=se&keywords=9788817096003&qid=1796941099&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=3a9a3d70dd972d6887028de48d3e7494&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
         },
         {
           "title": "Una storia naturale della curiosità",
-          "authors": ["Alberto Manguel"],
+          "authors": [
+            "Alberto Manguel"
+          ],
           "publisher": "Giangiacomo Feltrinelli Editore",
           "isbn13": "9788807491931",
           "publicationYear": 2015,
-          "format": "brossura",
-          "primarySource": "https://www.feltrinellieditore.it/opera/una-storia-naturale-della-curiosita/",
+          "format": "cartaceo (brossura nella scheda Feltrinelli)",
           "editorialRole": "Saggio culturale e letterario sul porre domande e sull'esplorazione della conoscenza",
           "audience": "Lettori adulti interessati alla letteratura e alla storia delle idee",
-          "limit": "È una riflessione letteraria, non un manuale di psicologia sperimentale; non interpreta il questionario dell'app."
+          "limit": "È una riflessione letteraria, non un manuale di psicologia sperimentale; non interpreta il questionario dell'app.",
+          "description": "Un saggio letterario che esplora come le domande aprano nuove prospettive attraverso la lettura, a partire da Dante.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale dell'editore",
+              "url": "https://www.feltrinellieditore.it/opera/una-storia-naturale-della-curiosita/"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8807491931",
+            "formatVerified": "Cartaceo con ISBN corrispondente; Amazon indica Hardcover, Feltrinelli brossura",
+            "affiliateUrl": "https://www.amazon.it/-/en/Una-storia-naturale-della-curiosit%C3%A0/dp/8807491931?dib=eyJ2IjoiMSJ9.Fl591vGurtQRmTdZVzEsNw.OEEZpatXwDHS4AvxKGVdxYa5vh9sODeFeKxNmOeQlnM&dib_tag=se&keywords=9788807491931&qid=1796941240&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=3bd753bac6a692a94a738c4ea21b8405&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
         }
-      ],
-      "books": []
+      ]
     },
     { "topicId": "esperienze-flow", "testId": "esperienze-flow", "guideSlug": "esperienze-flow", "title": "Flow: immersione, fluidità e gratificazione nelle attività", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "presenza-mentale", "testId": "presenza-mentale", "guideSlug": "presenza-mentale", "title": "Presenza mentale: attenzione ed esperienza quotidiana", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

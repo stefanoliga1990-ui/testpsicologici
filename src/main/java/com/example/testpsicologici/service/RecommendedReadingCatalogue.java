@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("curiosita-esplorazione", List.of(
+                    new RecommendedReading(
+                            "Curiosi. L'arte di fare le domande giuste nella scienza e nella vita",
+                            "Mario Livio",
+                            "Una divulgazione scientifica su come nasce la curiosità, con esempi di domande e scoperte dalla storia della scienza.",
+                            "Privilegia scienza, creatività e casi biografici; non offre una misura della curiosità quotidiana né indicazioni sul profilo di una persona.",
+                            "https://www.amazon.it/-/en/Curiosi-Larte-domande-giuste-scienza/dp/8817096008?dib=eyJ2IjoiMSJ9.NCBp3JHJGlXHau9Zr4iI9Q.t6JhE9B2qNeWqIXz7nuf8S3p6LHMFOaDVw9iH30hlNQ&dib_tag=se&keywords=9788817096003&qid=1796941099&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=3a9a3d70dd972d6887028de48d3e7494&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Una storia naturale della curiosità",
+                            "Alberto Manguel",
+                            "Un saggio letterario che esplora come le domande aprano nuove prospettive attraverso la lettura, a partire da Dante.",
+                            "È una riflessione letteraria, non un manuale di psicologia sperimentale; non interpreta il questionario dell'app.",
+                            "https://www.amazon.it/-/en/Una-storia-naturale-della-curiosit%C3%A0/dp/8807491931?dib=eyJ2IjoiMSJ9.Fl591vGurtQRmTdZVzEsNw.OEEZpatXwDHS4AvxKGVdxYa5vh9sODeFeKxNmOeQlnM&dib_tag=se&keywords=9788807491931&qid=1796941240&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=3bd753bac6a692a94a738c4ea21b8405&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("significato-vita", List.of(
                     new RecommendedReading(
                             "Il senso della vita tra logoterapia e cognitivismo esistenziale. Un approccio umanistico-esistenziale alla psicologia clinica",
