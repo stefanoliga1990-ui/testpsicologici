@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-17",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1112,18 +1112,18 @@
       "categoryHint": "Emozioni, risorse e benessere",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 3,
+        "itemCount": 12,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
         "notes": "Partire da chi assiste un familiare con demenza. Verificare la trasferibilità ad altre forme di assistenza. Distinguere il carico della cura da burnout e codipendenza. Fonte iniziale: studio italiano CBI, PMID 15847122."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-17T22:52:39+01:00",
+        "completedAt": "2026-12-17T22:52:39+01:00",
+        "commitHash": "4ac6ace21a1fe15216bf775ce2d74d5b0ced616e",
         "blockReason": null
       }
     },
