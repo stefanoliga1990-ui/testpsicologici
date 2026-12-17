@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1101,6 +1101,286 @@
         "notes": "Prima dell'implementazione definire il costrutto e verificare se un questionario originale sul nichilismo sia scientificamente ed editorialmente sostenibile. Distinguere convinzioni filosofiche, ricerca di significato, disagio esistenziale e umore depresso; verificare la sovrapposizione con significato-vita. Non trattare il nichilismo come disturbo, deficit o rischio clinico e non assegnare un'etichetta identitaria da un punteggio. Se non è possibile una restituzione responsabile, applicare la procedura BLOCKED della coda."
       },
       "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:15:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "Il titolo 'quanto sono nichilista' mescola una posizione filosofica con vissuti di vuoto, umore e ricerca di significato e trasformerebbe un orientamento in un'etichetta identitaria. La Existential Nihilism Scale di Forsythe e Mongrain (2023, DOI 10.1007/s10862-023-10052-w) delimita il nichilismo esistenziale come convinzione ed è unidimensionale con otto item; non giustifica le 2-8 aree e i 10-32 item richiesti per un nuovo test originale dell'app. Le misure italiane reperite su ricerca esistenziale o significato riguardano costrutti diversi, già in parte esplorati nel test 'significato-vita'; unirli al nichilismo produrrebbe scoring e profili non interpretabili. Gli studi sugli stereotipi associati all'etichetta (Scott e Cohen 2021, PMID 33775227) rafforzano la cautela. Occorre ridefinire il mandato editoriale, eventualmente come sola guida filosofica, prima di creare un questionario." }
+    },
+    {
+      "order": 68,
+      "slug": "carico-caregiver-familiare",
+      "workingTitle": "Carico del caregiver familiare: quanto spazio resta per me?",
+      "sourceTopic": "Carico del caregiver familiare",
+      "sourceDescription": "Tempo dedicato all'assistenza, fatica e spazio per la propria vita.",
+      "contentMode": "TEST_AND_GUIDE",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": true,
+        "areaCount": null,
+        "itemCount": null,
+        "answerScale": null,
+        "resultModel": null,
+        "notes": "Partire da chi assiste un familiare con demenza. Verificare la trasferibilità ad altre forme di assistenza. Distinguere il carico della cura da burnout e codipendenza. Fonte iniziale: studio italiano CBI, PMID 15847122."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 69,
+      "slug": "solitudine-emotiva-sociale",
+      "workingTitle": "Solitudine emotiva e sociale: quale vicinanza mi manca?",
+      "sourceTopic": "Solitudine emotiva e sociale",
+      "sourceDescription": "Mancanza percepita di un legame intimo e di appartenenza a una rete sociale.",
+      "contentMode": "TEST_AND_GUIDE",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": true,
+        "areaCount": null,
+        "itemCount": null,
+        "answerScale": null,
+        "resultModel": null,
+        "notes": "Distinguere i due vissuti da isolamento oggettivo, introversione, solitudine scelta e sostegno disponibile. Fonti iniziali: studio italiano IPARLS, indagine europea JRC e rapporto OMS sulla connessione sociale."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 70,
+      "slug": "conflitto-lavoro-famiglia",
+      "workingTitle": "Conflitto tra lavoro e famiglia: in quale direzione si crea più attrito?",
+      "sourceTopic": "Conflitto tra lavoro e famiglia",
+      "sourceDescription": "Interferenze percepite del lavoro sulla famiglia e della famiglia sul lavoro, con attenzione a tempo e tensione.",
+      "contentMode": "TEST_AND_GUIDE",
+      "categoryHint": "Lavoro, studio e stress",
+      "questionnaire": {
+        "enabled": true,
+        "areaCount": null,
+        "itemCount": null,
+        "answerScale": null,
+        "resultModel": null,
+        "notes": "Restituire separatamente le due direzioni e considerare vincoli materiali e responsabilità di cura. Fonte iniziale: validazione italiana WFCS, DOI 10.1177/2158244019861495."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 71,
+      "slug": "equita-percepita-lavoro",
+      "workingTitle": "Equità percepita al lavoro: come vengono prese e comunicate le decisioni?",
+      "sourceTopic": "Equità percepita al lavoro",
+      "sourceDescription": "Percezione di procedure, distribuzione di risorse e riconoscimenti, rispetto e qualità delle spiegazioni.",
+      "contentMode": "TEST_AND_GUIDE",
+      "categoryHint": "Lavoro, studio e stress",
+      "questionnaire": {
+        "enabled": true,
+        "areaCount": null,
+        "itemCount": null,
+        "answerScale": null,
+        "resultModel": null,
+        "notes": "Descrivere la prospettiva del lavoratore senza accertare violazioni o attribuire intenzioni. Fonte iniziale: studio italiano OJS, DOI 10.1108/IJOA-01-2017-1113."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 72,
+      "slug": "noia-attivita-quotidiane",
+      "workingTitle": "Noia nelle attività quotidiane: quando faccio fatica a coinvolgermi?",
+      "sourceTopic": "Noia nelle attività quotidiane",
+      "sourceDescription": "Disinteresse situazionale, tenuta dell'attenzione e percezione del tempo in attività concrete.",
+      "contentMode": "TEST_AND_GUIDE",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": true,
+        "areaCount": null,
+        "itemCount": null,
+        "answerScale": null,
+        "resultModel": null,
+        "notes": "Delimitare la noia di stato e distinguerla da motivazione, flow e perdita generalizzata di piacere. Fonte iniziale: adattamento italiano MSBS di Craparo e colleghi (2017)."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 73,
+      "slug": "dolore-persistente-interferenza",
+      "workingTitle": "Dolore persistente: quanto interferisce con la mia vita quotidiana?",
+      "sourceTopic": "Interferenza del dolore persistente",
+      "sourceDescription": "Limitazioni riferite nelle attività, nelle relazioni e nella partecipazione quotidiana.",
+      "contentMode": "TEST_AND_GUIDE",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": true,
+        "areaCount": null,
+        "itemCount": null,
+        "answerScale": null,
+        "resultModel": null,
+        "notes": "Esplorare la sola interferenza riferita, senza dedurre causa o gravità clinica. Considerare accessibilità e supporti. Fonte iniziale: Brief Pain Inventory italiano nel dolore cronico, PMID 12244292."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 74,
+      "slug": "preoccupazione-clima",
+      "workingTitle": "Preoccupazione per il clima: quanto spazio occupa nella mia giornata?",
+      "sourceTopic": "Preoccupazione per il clima",
+      "sourceDescription": "Preoccupazioni legate ai cambiamenti climatici e loro possibile interferenza nella quotidianità.",
+      "contentMode": "TEST_AND_GUIDE",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": true,
+        "areaCount": null,
+        "itemCount": null,
+        "answerScale": null,
+        "resultModel": null,
+        "notes": "Distinguere preoccupazione per un problema reale e interferenza riferita. Verificare la struttura prima di definire le aree. Fonti iniziali: CCAS italiana, DOI 10.1007/s10389-026-02841-w, e studio di lingua tedesca, DOI 10.1007/s10584-021-03234-6."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 75,
+      "slug": "lutto-dopo-una-perdita",
+      "workingTitle": "Lutto dopo una perdita: come può cambiare nel tempo e quando cercare sostegno",
+      "sourceTopic": "Lutto dopo una perdita",
+      "sourceDescription": "Vissuti dopo una perdita, impatto quotidiano e valutazione professionale del lutto prolungato, con attenzione al contesto culturale e senza imporre una scadenza. Fonte iniziale: studio sugli adulti italiani in BJPsych Open (2025).",
+      "contentMode": "GUIDE_ONLY",
+      "categoryHint": "Ansia, umore e trauma",
+      "questionnaire": {
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 76,
+      "slug": "attacchi-panico-agorafobia",
+      "workingTitle": "Attacchi di panico e agorafobia: cosa succede durante e dopo un episodio",
+      "sourceTopic": "Attacchi di panico e agorafobia",
+      "sourceDescription": "Distinguere episodio, paura che si ripeta e evitamento dei luoghi. Spiegare quando i sintomi fisici richiedono valutazione medica. Fonte iniziale: NICE CG113.",
+      "contentMode": "GUIDE_ONLY",
+      "categoryHint": "Ansia, umore e trauma",
+      "questionnaire": {
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 77,
+      "slug": "misofonia",
+      "workingTitle": "Misofonia: quando suoni specifici provocano reazioni intense",
+      "sourceTopic": "Misofonia",
+      "sourceDescription": "Reazioni a suoni specifici, contesti e conseguenze quotidiane. Distinguere il tema dalla sensibilità sensoriale generale. Fonte iniziale: definizione di consenso, PMID 35368272.",
+      "contentMode": "GUIDE_ONLY",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 78,
+      "slug": "gioco-azzardo-danni-supporto",
+      "workingTitle": "Gioco d’azzardo: riconoscere i danni e trovare supporto",
+      "sourceTopic": "Danni legati al gioco d'azzardo",
+      "sourceDescription": "Tentativi di recuperare le perdite, conseguenze economiche e relazionali, risorse italiane per chi gioca e per i familiari. Fonti iniziali: NICE NG248 e ISS.",
+      "contentMode": "GUIDE_ONLY",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
+    },
+    {
+      "order": 79,
+      "slug": "perimenopausa-benessere-psicologico",
+      "workingTitle": "Perimenopausa e benessere psicologico: umore, sonno e vita quotidiana",
+      "sourceTopic": "Perimenopausa e benessere psicologico",
+      "sourceDescription": "Cambiamenti dell'umore e del sonno nella transizione menopausale e come descriverli a un professionista. Fonti iniziali: ISS e NICE NG23.",
+      "contentMode": "GUIDE_ONLY",
+      "categoryHint": "Emozioni, risorse e benessere",
+      "questionnaire": {
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
+      },
+      "workflow": {
+        "status": "PENDING",
+        "attempts": 0,
+        "lastAttemptAt": null,
+        "completedAt": null,
+        "commitHash": null,
+        "blockReason": null
+      }
     }
   ]
 }
