@@ -108,7 +108,8 @@ public class TopicClusterCatalogue {
                             "soddisfazione-vita",
                             "empatia-percepita",
                             "sonno-riposo",
-                            "rapporto-rabbia"
+                            "rapporto-rabbia",
+                            "carico-caregiver-familiare"
                     )),
             new TopicCluster(
                     "lavoro-studio-e-stress",
@@ -139,6 +140,10 @@ public class TopicClusterCatalogue {
     public List<String> findRelatedTestIds(String testId, int maximum) {
         if (maximum <= 0) {
             return List.of();
+        }
+        if ("carico-caregiver-familiare".equals(testId)) {
+            return List.of("sonno-riposo", "autocompassione", "resilienza-psicologica")
+                    .stream().limit(maximum).toList();
         }
         if ("burnout-percepito".equals(testId)) {
             return List.of("resilienza-psicologica", "umore-depresso", "soddisfazione-vita")

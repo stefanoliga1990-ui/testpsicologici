@@ -6370,6 +6370,38 @@ public class GuideCatalogue {
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             ),
             new InformationGuide(
+                    "carico-caregiver-familiare", "carico-caregiver-familiare",
+                    "Carico del caregiver familiare",
+                    "Carico del caregiver familiare nella demenza: tempo, fatica e sostegno",
+                    "Carico del caregiver familiare nella demenza: guida | Spazio Test",
+                    "Come osservare il carico quotidiano nell'assistenza a un familiare con demenza e orientarsi verso il sostegno.",
+                    "Assistere un familiare con demenza può cambiare la giornata di chi se ne occupa. Questa guida aiuta a nominare i vincoli di tempo, la fatica fisica e le rinunce a incontri o interessi per parlarne con chi può offrire sostegno.",
+                    List.of(
+                            new GuideSection("In breve", "Che cosa osserva il carico della cura", List.of(
+                                    "Prestare assistenza può occupare tempo, richiedere energie fisiche e ridurre le occasioni per attività che contano. Il questionario riguarda adulti che assistono regolarmente un familiare con demenza a casa o nella comunità.",
+                                    "Le domande si riferiscono a un solo familiare e alle ultime quattro settimane. Offrono spunti per descrivere esigenze concrete a chi può condividere la cura o organizzare un sostegno."), List.of()),
+                            new GuideSection("Le evidenze", "Che cosa sappiamo dai campioni studiati", List.of(
+                                    "Uno studio italiano ha studiato più aspetti del carico in 419 coppie di persone con demenza e caregiver, reclutate in 16 centri geriatrici. Le tre aree editoriali dell'app selezionano una parte di quelle esperienze e usano domande originali.",
+                                    "Nel confronto osservazionale tra campioni italiani e svedesi, l'uso dei servizi e il tempo di assistenza differivano. Le caratteristiche delle persone e le modalità di rilevazione non erano identiche. Il confronto non spiega il carico di una singola persona."), List.of()),
+                            new GuideSection("Il contesto", "Assistenza, risorse e possibilità di riposo", List.of(
+                                    "Organizzare appuntamenti e tenersi disponibili può frammentare la giornata anche quando non si presta assistenza continua. Convivenza, condizioni di salute, aiuti di altri familiari e servizi raggiungibili possono cambiare il margine per una pausa.",
+                                    "Il carico qui riguarda compiti di assistenza informale. Lo stress percepito descrive richieste più generali e il burnout lavorativo si riferisce al lavoro. Le domande non permettono di trarre conclusioni sulla relazione con il familiare."), List.of()),
+                            new GuideSection("Leggere il risultato", "Tre aree da leggere separatamente", List.of(
+                                    "Le barre mostrano la frequenza riferita per vincoli di tempo, fatica fisica e spazio per relazioni e interessi. Le fasce sono editoriali e il questionario originale non è validato.",
+                                    "Puoi partire da un esempio concreto: un rientro anticipato, un compito fisicamente faticoso o un'attività che vorresti riprendere. Anche una difficoltà isolata merita attenzione."), List.of()),
+                            new GuideSection("Supporto", "A chi portare queste osservazioni", List.of(
+                                    "Se l'assistenza interferisce con salute, riposo o attività importanti, puoi discuterne con il medico di famiglia, il CDCD o i servizi sociali del territorio. Puoi chiedere quali possibilità di formazione, sostegno o sollievo siano disponibili nella tua zona.",
+                                    "La linea guida italiana prevede il coinvolgimento del familiare e sostegno adattato alle esigenze di chi assiste. Puoi chiedere un confronto indipendentemente dal risultato. In caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato per adulti che assistono un familiare con demenza. Le risposte descrivono esperienze delle ultime quattro settimane.",
+                    "La guida collega tre aspetti concreti del carico a domande da portare a un colloquio e distingue le osservazioni personali dagli esiti degli studi.",
+                    List.of(
+                            new GuideReference("The Caregiver Burden Inventory in evaluating the burden of caregivers of elderly demented patients — Marvardi e colleghi (2005)", "https://pubmed.ncbi.nlm.nih.gov/15847122/", "Studio trasversale italiano su 419 coppie di persone con demenza e caregiver in 16 centri geriatrici. Informa la distinzione tra aspetti del carico, senza convalidare gli item dell'app."),
+                            new GuideReference("Diagnosi e trattamento di demenza e Mild Cognitive Impairment — SNLG ISS (2024)", "https://www.salute.gov.it/new/it/tema/demenze/linee-guida-sulla-diagnosi-e-trattamento-di-demenza-e-mild-cognitive-impairment/", "Inquadra in Italia il coinvolgimento del caregiver, la formazione e il sostegno personalizzato nella presa in carico."),
+                            new GuideReference("Utilization of Formal and Informal Care by Community-Living People with Dementia — Chiatti e colleghi (2018)", "https://doi.org/10.3390/ijerph15122679", "Il confronto osservazionale tra campioni italiani e svedesi informa il ruolo dei servizi e del tempo di assistenza. Campioni e misure differiscono tra Paesi."),
+                            new GuideReference("Dementia: assessment, management and support — NICE NG97 (2018)", "https://www.nice.org.uk/guidance/ng97/chapter/recommendations", "Le raccomandazioni per i caregiver sostengono formazione e supporto adattati ai bisogni. I percorsi di accesso descritti sono britannici."))
+            ),
+            new InformationGuide(
                     "stress-percepito", "stress-percepito",
                     "Stress percepito",
                     "Stress percepito: richieste quotidiane e margine di gestione",

@@ -13,6 +13,10 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://pubmed.ncbi.nlm.nih.gov/15847122/", "Studio trasversale italiano su 419 coppie di persone con demenza e caregiver in 16 centri geriatrici. Informa la distinzione tra aspetti del carico, senza convalidare gli item dell'app."),
+            entry("https://www.salute.gov.it/new/it/tema/demenze/linee-guida-sulla-diagnosi-e-trattamento-di-demenza-e-mild-cognitive-impairment/", "Inquadra in Italia il coinvolgimento del caregiver, la formazione e il sostegno personalizzato nella presa in carico."),
+            entry("https://doi.org/10.3390/ijerph15122679", "Il confronto osservazionale tra campioni italiani e svedesi informa il ruolo dei servizi e del tempo di assistenza. Campioni e misure differiscono tra Paesi."),
+            entry("https://www.nice.org.uk/guidance/ng97/chapter/recommendations", "Le raccomandazioni per i caregiver sostengono formazione e supporto adattati ai bisogni. I percorsi di accesso descritti sono britannici."),
             entry("https://doi.org/10.1002/cpp.2913", "Revisione italiana sulle manifestazioni paranoidi eterogenee nei disturbi di personalità; non valida gli item originali."),
             entry("https://pubmed.ncbi.nlm.nih.gov/29399432/", "Revisione clinica sui confini del disturbo paranoide di personalità e gli stress sociali; non fornisce soglie online."),
             entry("https://doi.org/10.1177/00207640241288205", "Revisione sui fattori culturali nella valutazione della personalità; non giudica i sospetti individuali."),

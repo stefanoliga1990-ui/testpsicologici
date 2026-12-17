@@ -116,6 +116,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedAngerExperienceInformationTest();
         seedSocialComparisonInformationTest();
         seedDecisionStylesInformationTest();
+        seedFamilyCaregiverBurdenInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -6147,7 +6148,74 @@ public class ContentDataInitializer implements ApplicationRunner {
         saveAreaInsights(id, "rapidita", "Hai riferito poche occasioni di scelta rapida.", "Hai riferito alcune occasioni di scelta rapida.", "Hai riferito frequenti occasioni di scelta rapida; non indica impulsività.");
     }
 
+    private void seedFamilyCaregiverBurdenInformationTest() {
+        String id = "carico-caregiver-familiare";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Carico del caregiver familiare: quanto spazio resta per me?",
+                "Auto-osservazione informativa",
+                "Esplora tempo, fatica fisica e spazio personale mentre assisti un familiare con demenza.",
+                "5 min · 12 domande",
+                "Questionario originale, informativo e non validato per adulti che hanno assistito regolarmente un familiare con demenza a casa o nella comunità nelle ultime quattro settimane. Se assisti più persone, scegli un solo familiare per tutte le risposte. Le risposte descrivono le tue esperienze durante l'assistenza e non valutano la qualità della cura.",
+                version, false, "Esperienze di carico nella cura familiare", "Risposte nell'area", true, 71)
+                .withSeo("Carico del caregiver familiare: test informativo | Spazio Test",
+                        "12 domande originali su tempo, fatica fisica e spazio personale per chi assiste un familiare con demenza.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane di assistenza allo stesso familiare con demenza, con quale frequenza ti è capitato?")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "tempo", "Vincoli di tempo", 1);
+        saveArea(id, "fatica", "Fatica fisica nella cura", 2);
+        saveArea(id, "partecipazione", "Spazio per relazioni e interessi", 3);
+        saveQuestions(id, List.of(
+                q("tempo", "Ho dovuto programmare la giornata intorno agli orari dell'assistenza."),
+                q("fatica", "Ho concluso un compito di assistenza sentendomi fisicamente affaticato."),
+                q("partecipazione", "Ho rinunciato a un incontro con amici per un impegno di assistenza."),
+                q("tempo", "Ho rimandato una commissione personale per occuparmi dell'assistenza."),
+                q("fatica", "Ho avuto bisogno di una pausa fisica mentre prestavo assistenza."),
+                q("partecipazione", "Ho interrotto un'attività che mi piaceva per occuparmi dell'assistenza."),
+                q("tempo", "Ho dovuto accorciare un'uscita per rientrare a prestare assistenza."),
+                q("fatica", "Ho sentito stanchezza fisica prima di riprendere un compito di assistenza."),
+                q("partecipazione", "Ho partecipato meno a un gruppo che frequentavo per via dell'assistenza."),
+                q("tempo", "Ho dovuto tenere libera una parte della giornata per eventuali necessità di assistenza."),
+                q("fatica", "Ho sentito le braccia affaticate dopo un compito di assistenza."),
+                q("partecipazione", "Ho messo da parte un interesse personale durante le settimane di assistenza.")));
+
+        String limits = "Questo questionario originale non è validato. Le fasce sono editoriali e descrivono le risposte; non valutano salute, sicurezza, qualità della cura o gravità della demenza. Se la fatica persiste o hai bisogno di un cambio, puoi parlarne con il medico di famiglia, il centro per i disturbi cognitivi e le demenze (CDCD) o i servizi sociali locali, a qualsiasi livello del profilo. In caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di carico nella cura familiare sono poco riferite",
+                "Nelle ultime quattro settimane hai riportato esperienze poco frequenti nelle tre aree. Anche un singolo compito o un periodo breve possono aver richiesto molto.",
+                "Considera quali aiuti o condizioni hanno alleggerito il periodo. Se un compito ti mette in difficoltà, puoi parlarne anche se tendenzialmente hai avuto margine. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di carico nella cura familiare variano tra le aree",
+                "Le risposte mostrano almeno un'area nella fascia intermedia e nessuna nella fascia più alta. Le esigenze di assistenza e gli aiuti possono essere cambiati da una settimana all'altra.",
+                "Nota in quali giorni hai avuto meno margine e quale compito o cambiamento ha coinciso con quel momento. Piccole differenze tra barre non indicano che un'area sia più importante di un'altra. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di carico nella cura familiare emergono soprattutto in un'area",
+                "Una delle tre aree raccoglie risposte più frequenti, mentre le altre due restano in fasce più contenute. Nelle ultime quattro settimane il carico riferito si concentra soprattutto nelle esperienze di quell'area.",
+                "Prendi un episodio concreto dall'area emersa e considera quale aiuto avrebbe fatto differenza in quel momento. Può trattarsi di un cambio, di un compito da condividere o di una possibilità di riposare. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di carico nella cura familiare emergono in più aree",
+                "Almeno due delle tre aree raccolgono risposte più frequenti. La distribuzione descrive difficoltà riferite in aspetti diversi della vita quotidiana durante le ultime quattro settimane.",
+                "Osserva se queste esperienze persistono e quali attività importanti stanno diventando difficili da mantenere. Annotare un compito da condividere e un bisogno da portare a un colloquio può aiutarti a rendere concreti i cambiamenti che desideri. " + limits);
+        saveAreaInsights(id, "tempo",
+                "Hai riferito pochi vincoli di tempo tra quelli esplorati. Una singola giornata impegnativa può comunque contare.",
+                "Hai riferito alcuni vincoli di tempo legati alla cura. Osserva quali impegni lasciano meno margine.",
+                "Hai riferito vincoli di tempo frequenti. Osserva quali compiti richiedono la tua presenza e quali potrebbero essere condivisi.");
+        saveAreaInsights(id, "fatica",
+                "Hai riferito poca fatica fisica nelle situazioni esplorate. Singoli compiti possono comunque richiedere aiuto.",
+                "Hai riferito fatica fisica in alcune occasioni. Può essere utile annotare in quali momenti o compiti compare.",
+                "Hai riferito fatica fisica frequente durante o dopo la cura. Puoi portare esempi concreti al medico o all'équipe che segue il familiare.");
+        saveAreaInsights(id, "partecipazione",
+                "Hai riferito poche rinunce tra quelle esplorate. Il margine per le attività personali può comunque variare.",
+                "Hai riferito qualche rinuncia a incontri o interessi. Nota quali attività desideri poter riprendere.",
+                "Hai riferito rinunce frequenti a incontri o interessi. La disponibilità di un cambio e l'accesso ai servizi possono influire sul margine di scelta.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("carico-caregiver-familiare", List.of(
+                ref("The Caregiver Burden Inventory in evaluating the burden of caregivers of elderly demented patients — Marvardi e colleghi (2005)", "https://pubmed.ncbi.nlm.nih.gov/15847122/"),
+                ref("Diagnosi e trattamento di demenza e Mild Cognitive Impairment — SNLG ISS (2024)", "https://www.salute.gov.it/new/it/tema/demenze/linee-guida-sulla-diagnosi-e-trattamento-di-demenza-e-mild-cognitive-impairment/"),
+                ref("Utilization of Formal and Informal Care by Community-Living People with Dementia — Chiatti e colleghi (2018)", "https://doi.org/10.3390/ijerph15122679"),
+                ref("Dementia: assessment, management and support — NICE NG97 (2018)", "https://www.nice.org.uk/guidance/ng97/chapter/recommendations")));
         syncReferences("stili-decisionali", List.of(
                 ref("Italian GDMS validation — Gambetti e colleghi", "https://doi.org/10.1016/j.paid.2007.10.017"),
                 ref("Italian adolescent GDMS-R study — Baiocco e colleghi", "https://iris.uniroma1.it/handle/11573/143461"),

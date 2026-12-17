@@ -101,7 +101,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("sonno-riposo", history("2026-12-04", "2026-12-04")),
             entry("rapporto-rabbia", history("2026-12-05", "2026-12-05")),
             entry("confronto-sociale", history("2026-12-06", "2026-12-06")),
-            entry("stili-decisionali", history("2026-12-07", "2026-12-07"))
+            entry("stili-decisionali", history("2026-12-07", "2026-12-07")),
+            entry("carico-caregiver-familiare", history("2026-12-17", "2026-12-17"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {
