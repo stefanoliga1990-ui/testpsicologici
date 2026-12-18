@@ -13,6 +13,10 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.3389/fpsyg.2021.655410", "Due studi italiani su solitudine interpersonale e adattamento. La validazione IPARLS su adulti campani informa il vissuto soggettivo, non questa struttura né i punteggi."),
+            entry("https://doi.org/10.1007/s10433-010-0144-6", "Analisi di due dimensioni su campioni di adulti di sette Paesi, inclusi Paesi europei. La struttura studiata riguarda una scala diversa e non fornisce norme italiane."),
+            entry("https://joint-research-centre.ec.europa.eu/scientific-activities/survey-methods-and-analysis-centre/loneliness/eu-loneliness-survey_en", "Indagine europea sulla solitudine con campioni a reclutamento diverso, incluso un campione italiano nel disegno EU4. Informa il contesto, senza trasferire stime individuali."),
+            entry("https://www.who.int/groups/commission-on-social-connection/report", "Rapporto istituzionale internazionale che distingue disconnessione soggettiva, isolamento e aspetti delle relazioni e discute azioni di sostegno."),
             entry("https://pubmed.ncbi.nlm.nih.gov/15847122/", "Studio trasversale italiano su 419 coppie di persone con demenza e caregiver in 16 centri geriatrici. Informa la distinzione tra aspetti del carico, senza convalidare gli item dell'app."),
             entry("https://www.salute.gov.it/new/it/tema/demenze/linee-guida-sulla-diagnosi-e-trattamento-di-demenza-e-mild-cognitive-impairment/", "Inquadra in Italia il coinvolgimento del caregiver, la formazione e il sostegno personalizzato nella presa in carico."),
             entry("https://doi.org/10.3390/ijerph15122679", "Il confronto osservazionale tra campioni italiani e svedesi informa il ruolo dei servizi e del tempo di assistenza. Campioni e misure differiscono tra Paesi."),

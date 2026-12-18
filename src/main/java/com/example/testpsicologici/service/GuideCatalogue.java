@@ -6370,6 +6370,38 @@ public class GuideCatalogue {
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             ),
             new InformationGuide(
+                    "solitudine-emotiva-sociale", "solitudine-emotiva-sociale",
+                    "Solitudine emotiva e sociale",
+                    "Solitudine emotiva e sociale: legami, appartenenza e sostegno",
+                    "Solitudine emotiva e sociale: guida | Spazio Test",
+                    "Distinguere solitudine emotiva, solitudine sociale, isolamento e sostegno percepito.",
+                    "Ci sono molti modi di essere in relazione. Questa guida esplora la mancanza di vicinanza affettiva e di appartenenza, con attenzione alle possibilità e ai bisogni della persona.",
+                    List.of(
+                            new GuideSection("In breve", "Il divario tra vicinanza desiderata e vissuta", List.of(
+                                    "La solitudine può emergere quando i legami che vivi ti offrono meno connessione di quella che desideri. Può riguardare anche una persona con molti contatti, mentre chi passa molto tempo da solo può essere soddisfatto.",
+                                    "La solitudine emotiva riguarda la profondità e l'intimità dei legami. La solitudine sociale riguarda la compagnia e la sensazione di partecipare a una cerchia o comunità. Possono presentarsi separatamente o insieme."), List.of()),
+                            new GuideSection("Le evidenze", "Come si studia la solitudine", List.of(
+                                    "Due studi italiani sulla misura IPARLS hanno esplorato solitudine interpersonale e adattamento. La prima ricerca comprendeva 688 adulti reclutati per convenienza in Campania, mentre una seconda ha coinvolto 205 adulti. La validazione riguarda quella misura, non le domande originali dell'app.",
+                                    "Uno studio dei Paesi Bassi ha esaminato la distinzione tra le due forme di solitudine con una scala breve in sette Paesi, che non includevano l'Italia. L'indagine europea JRC ha raccolto anche dati italiani; i diversi disegni di campionamento richiedono attenzione nel confrontare gli esiti."), List.of()),
+                            new GuideSection("Contesti", "Perché il vissuto può cambiare", List.of(
+                                    "Un trasferimento, un lutto, orari difficili, disabilità, distanza geografica o ambienti poco accoglienti possono ridurre le occasioni di essere in relazione. Una preferenza per la tranquillità e una mancanza vissuta di connessione sono esperienze diverse.",
+                                    "L'isolamento descrive caratteristiche osservabili della rete, mentre la solitudine descrive un vissuto. Il supporto sociale percepito riguarda la disponibilità attesa di aiuto; qui interessa quanto senti mancare un tipo di connessione."), List.of()),
+                            new GuideSection("Leggere il risultato", "Due aree distinte senza una misura totale", List.of(
+                                    "Le dieci frasi chiedono la frequenza riferita nelle ultime quattro settimane. Le due barre rappresentano quanto hai riconosciuto esperienze di solitudine emotiva e sociale rispettivamente. Le fasce sono editoriali e il questionario originale non è validato.",
+                                    "Puoi ripensare ai contesti in cui avresti desiderato una vicinanza diversa o la possibilità di partecipare. Una differenza tra barre non indica una causa, una carenza personale o la qualità oggettiva dei tuoi rapporti."), List.of()),
+                            new GuideSection("Supporto", "Dare spazio al bisogno di connessione", List.of(
+                                    "Il rapporto OMS sulla connessione sociale invita a considerare sia le possibilità individuali sia le condizioni che rendono gli incontri accessibili. Può essere utile individuare un'occasione sostenibile di contatto, un gruppo legato a un interesse o una persona con cui condividere un vissuto, rispettando i propri tempi e confini.",
+                                    "Se la solitudine diventa persistente o dolorosa, puoi discuterne con il medico o uno psicologo indipendentemente dal risultato. In caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale e non validato. Descrive esperienze riferite di solitudine nelle ultime quattro settimane.",
+                    "La guida collega la distinzione tra due forme di solitudine a esempi di riflessione sulle occasioni di connessione ed esplicita il confine con i contenuti sul supporto sociale.",
+                    List.of(
+                            new GuideReference("The Relationship Between Loneliness and Psychological Adjustment: Validation of the Italian Version of the IPARLS — Senese e colleghi (2021)", "https://doi.org/10.3389/fpsyg.2021.655410", "Due studi italiani su solitudine interpersonale e adattamento. La validazione IPARLS su adulti campani informa il vissuto soggettivo, non questa struttura né i punteggi."),
+                            new GuideReference("The De Jong Gierveld short scales for emotional and social loneliness — De Jong Gierveld e Van Tilburg (2010)", "https://doi.org/10.1007/s10433-010-0144-6", "Analisi di due dimensioni su campioni di adulti di sette Paesi, inclusi Paesi europei. La struttura studiata riguarda una scala diversa e non fornisce norme italiane."),
+                            new GuideReference("EU Loneliness Survey — Commissione europea, Joint Research Centre", "https://joint-research-centre.ec.europa.eu/scientific-activities/survey-methods-and-analysis-centre/loneliness/eu-loneliness-survey_en", "Indagine europea sulla solitudine con campioni a reclutamento diverso, incluso un campione italiano nel disegno EU4. Informa il contesto, senza trasferire stime individuali."),
+                            new GuideReference("From loneliness to social connection — WHO Commission on Social Connection (2025)", "https://www.who.int/groups/commission-on-social-connection/report", "Rapporto istituzionale internazionale che distingue disconnessione soggettiva, isolamento e aspetti delle relazioni e discute azioni di sostegno."))
+            ),
+            new InformationGuide(
                     "carico-caregiver-familiare", "carico-caregiver-familiare",
                     "Carico del caregiver familiare",
                     "Carico del caregiver familiare nella demenza: tempo, fatica e sostegno",

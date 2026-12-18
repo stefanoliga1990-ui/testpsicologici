@@ -117,6 +117,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedSocialComparisonInformationTest();
         seedDecisionStylesInformationTest();
         seedFamilyCaregiverBurdenInformationTest();
+        seedEmotionalSocialLonelinessInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -6210,7 +6211,67 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito rinunce frequenti a incontri o interessi. La disponibilità di un cambio e l'accesso ai servizi possono influire sul margine di scelta.");
     }
 
+    private void seedEmotionalSocialLonelinessInformationTest() {
+        String id = "solitudine-emotiva-sociale";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+
+        saveTest(new TestDefinitionEntity(id,
+                "Solitudine emotiva e sociale: quale vicinanza mi manca?",
+                "Auto-osservazione informativa",
+                "Esplora la mancanza percepita di vicinanza affettiva, compagnia e appartenenza nelle ultime quattro settimane.",
+                "4 min · 10 domande",
+                "Questionario originale, informativo e non validato per adulti. Pensa alle esperienze delle ultime quattro settimane, anche se hai avuto molti contatti o hai scelto di trascorrere del tempo in solitudine. Il risultato riguarda quanto hai sentito mancare connessione, senza misurare il numero di persone nella rete o il sostegno disponibile.",
+                version, false, "Esperienze di solitudine riferite", "Frequenza riferita nell'area", true, 72)
+                .withSeo("Solitudine emotiva e sociale: test informativo | Spazio Test",
+                        "10 domande originali su vicinanza affettiva e appartenenza desiderate. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane, con quale frequenza ti è capitato quanto segue?")
+                .withAnswerScale("FREQUENCY"));
+
+        saveArea(id, "emotiva", "Solitudine emotiva", 1);
+        saveArea(id, "sociale", "Solitudine sociale", 2);
+        saveQuestions(id, List.of(
+                q("emotiva", "Ho sentito la mancanza di un legame affettivo profondo."),
+                q("sociale", "Ho sentito la mancanza di occasioni per stare in compagnia."),
+                q("emotiva", "Ho desiderato più intimità emotiva nelle relazioni che per me contano."),
+                q("sociale", "Ho vissuto con dispiacere la mancanza di un gruppo con cui condividere interessi."),
+                q("emotiva", "Ho sentito una distanza affettiva maggiore di quella che avrei desiderato."),
+                q("sociale", "Ho sentito il bisogno di più scambi informali nella vita quotidiana."),
+                q("emotiva", "Ho avvertito la mancanza di momenti di complicità con qualcuno."),
+                q("sociale", "Ho sentito la mancanza di occasioni per partecipare a una vita di gruppo."),
+                q("emotiva", "Ho provato nostalgia per la vicinanza emotiva che desideravo condividere."),
+                q("sociale", "Ho sentito la mancanza di un senso di appartenenza a una cerchia di persone.")));
+
+        String limits = "Il questionario originale non è validato. Le fasce sono editoriali e si riferiscono alle risposte, senza valutare salute mentale, numero di contatti o valore personale. Lutto, cambiamenti, barriere e condizioni di vita possono incidere sul vissuto. Se la solitudine ti fa soffrire o limita la vita quotidiana, puoi parlarne con una persona fidata, il medico o uno psicologo a prescindere dal profilo. In caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di solitudine sono poco riferite nelle due aree",
+                "Nelle ultime quattro settimane hai riferito raramente la mancanza di vicinanza emotiva e sociale considerata dalle domande. Questo lascia spazio a singoli momenti di solitudine o esigenze particolari.",
+                "Puoi osservare quali forme di relazione ti sono state sufficienti nel periodo. Anche se la maggior parte degli incontri ti soddisfa, un bisogno circoscritto può meritare attenzione. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di solitudine variano tra le due aree",
+                "Almeno una delle due aree raccoglie risposte nella fascia intermedia e nessuna raggiunge la fascia editoriale più alta. Vicinanza affettiva e appartenenza sociale possono avere risposto in misura diversa ai tuoi desideri nel periodo.",
+                "Osserva se il vissuto cambia secondo il luogo, il momento della giornata o le persone con cui entri in contatto. Piccole differenze tra barre non stabiliscono quale relazione dovresti cercare. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di solitudine emergono soprattutto in un'area",
+                "Una delle due aree raccoglie risposte più frequenti nelle ultime quattro settimane, mentre l'altra rimane in una fascia più contenuta. Il profilo indica quale tipo di connessione hai sentito mancare più spesso nelle situazioni esplorate.",
+                "Si può desiderare un rapporto più intimo pur avendo occasioni di partecipazione, oppure il contrario. Guarda quale area emerge e prova a individuare una situazione in cui avresti voluto un'esperienza diversa. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di solitudine emergono in entrambe le aree",
+                "Nelle ultime quattro settimane hai riferito spesso una mancanza sia di vicinanza affettiva sia di compagnia e appartenenza. Entrambe le aree raggiungono la fascia editoriale più alta descrivendo aspetti distinti del tuo vissuto.",
+                "Considera se la mancanza persiste e se ostacola attività importanti per te. Può essere utile distinguere il bisogno di una relazione più intima da quello di occasioni accessibili di partecipazione, anche quando i due bisogni si presentano insieme. " + limits);
+        saveAreaInsights(id, "emotiva",
+                "Hai riferito poche occasioni di mancanza affettiva tra quelle proposte. Possono comunque esserci momenti o relazioni in cui desideri più vicinanza.",
+                "Hai riferito momenti di mancanza di intimità emotiva. Puoi osservare quali forme di vicinanza contano per te in questo periodo.",
+                "Hai riferito spesso il desiderio di una vicinanza affettiva che sentivi mancare. Può essere utile riconoscere che tipo di legame desideri, nel rispetto delle tue possibilità e dei tuoi confini.");
+        saveAreaInsights(id, "sociale",
+                "Hai riferito poche occasioni di mancanza di compagnia e appartenenza. Il tempo trascorso da solo può essere una scelta soddisfacente.",
+                "Hai riferito in alcuni momenti una distanza tra gli scambi sociali desiderati e quelli vissuti. Puoi riflettere sulle occasioni di partecipazione che ti interessano.",
+                "Hai riferito spesso una mancanza di appartenenza o compagnia. Considera quali occasioni di incontro sono accessibili e quali ostacoli rendono difficile partecipare.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("solitudine-emotiva-sociale", List.of(
+                ref("The Relationship Between Loneliness and Psychological Adjustment: Validation of the Italian Version of the IPARLS — Senese e colleghi (2021)", "https://doi.org/10.3389/fpsyg.2021.655410"),
+                ref("The De Jong Gierveld short scales for emotional and social loneliness — De Jong Gierveld e Van Tilburg (2010)", "https://doi.org/10.1007/s10433-010-0144-6"),
+                ref("EU Loneliness Survey — Commissione europea, Joint Research Centre", "https://joint-research-centre.ec.europa.eu/scientific-activities/survey-methods-and-analysis-centre/loneliness/eu-loneliness-survey_en"),
+                ref("From loneliness to social connection — WHO Commission on Social Connection (2025)", "https://www.who.int/groups/commission-on-social-connection/report")));
         syncReferences("carico-caregiver-familiare", List.of(
                 ref("The Caregiver Burden Inventory in evaluating the burden of caregivers of elderly demented patients — Marvardi e colleghi (2005)", "https://pubmed.ncbi.nlm.nih.gov/15847122/"),
                 ref("Diagnosi e trattamento di demenza e Mild Cognitive Impairment — SNLG ISS (2024)", "https://www.salute.gov.it/new/it/tema/demenze/linee-guida-sulla-diagnosi-e-trattamento-di-demenza-e-mild-cognitive-impairment/"),
