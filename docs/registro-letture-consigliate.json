@@ -4251,7 +4251,47 @@
         }
       ]
     },
-    { "topicId": "esperienze-flow", "testId": "esperienze-flow", "guideSlug": "esperienze-flow", "title": "Flow: immersione, fluidità e gratificazione nelle attività", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "esperienze-flow",
+      "testId": "esperienze-flow",
+      "guideSlug": "esperienze-flow",
+      "title": "Flow: immersione, fluidità e gratificazione nelle attività",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PENDING_PUBLICATION",
+      "pendingReason": "Le due schede ufficiali degli editori sono state consultate. Il browser interno non è disponibile nell'esecuzione programmata (inventario dei browser vuoto). Restano da verificare su Amazon.it le edizioni cartacee, gli ISBN, gli ASIN e i link completi SiteStripe con spaziotest-21.",
+      "lastAttemptAt": "2026-12-18T14:01:00Z",
+      "researchCandidates": [
+        {
+          "title": "Flow",
+          "subtitle": "Psicologia dell’esperienza ottimale",
+          "authors": ["Mihály Csíkszentmihályi"],
+          "publisher": "ROI Edizioni",
+          "isbn13": "9788836200382",
+          "publicationYear": 2021,
+          "format": "cartaceo",
+          "primarySource": "https://www.roiedizioni.it/prodotto/libri/flow-mihaly-csikszentmihalyi/",
+          "editorialRole": "Saggio fondativo sulla psicologia del flow, pubblicato originariamente nel 1990",
+          "audience": "Lettori adulti interessati alla psicologia positiva e alle esperienze quotidiane",
+          "limit": "Un quadro teorico storico; non garantisce di raggiungere uno stato di flow, non interpreta o valida il questionario di Spazio Test."
+        },
+        {
+          "title": "Flow, benessere e prestazione eccellente",
+          "subtitle": "Dai modelli teorici alle applicazioni nello sport e in azienda",
+          "authors": ["Marisa Muzio (a cura di)", "Giuseppe Riva (a cura di)", "Luca Argenton (a cura di)"],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788820406530",
+          "publicationYear": 2012,
+          "format": "cartaceo (ristampa 2025)",
+          "primarySource": "https://www.francoangeli.it/Libro/9788820406530/Flow,-benessere-e-prestazione-eccellente.-Dai-modelli-teorici-alle-applicazioni-nello-sport-e-in-azienda?id=20410",
+          "editorialRole": "Volume accademico collettaneo su teoria, misurazione e applicazioni del flow",
+          "audience": "Studenti, ricercatori e professionisti della psicologia dello sport e delle organizzazioni",
+          "limit": "Le applicazioni si concentrano su sport e lavoro; gli strumenti di misura descritti non validano il questionario originale di Spazio Test."
+        }
+      ],
+      "books": []
+    },
     { "topicId": "presenza-mentale", "testId": "presenza-mentale", "guideSlug": "presenza-mentale", "title": "Presenza mentale: attenzione ed esperienza quotidiana", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "flessibilita-psicologica", "testId": "flessibilita-psicologica", "guideSlug": "flessibilita-psicologica", "title": "Flessibilità psicologica: vissuti difficili e azioni importanti", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "supporto-sociale-percepito", "testId": "supporto-sociale-percepito", "guideSlug": "supporto-sociale-percepito", "title": "Supporto sociale percepito: ascolto, confronto e aiuto pratico", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
