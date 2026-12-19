@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1162,18 +1162,18 @@
       "categoryHint": "Lavoro, studio e stress",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 2,
+        "itemCount": 10,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
         "notes": "Restituire separatamente le due direzioni e considerare vincoli materiali e responsabilità di cura. Fonte iniziale: validazione italiana WFCS, DOI 10.1177/2158244019861495."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-19T13:11:54+01:00",
+        "completedAt": "2026-12-19T13:11:54+01:00",
+        "commitHash": "0a96d126eda77972c01a45ff9a56749948c9e6ea",
         "blockReason": null
       }
     },
