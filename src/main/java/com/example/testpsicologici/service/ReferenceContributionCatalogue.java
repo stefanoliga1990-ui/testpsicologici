@@ -13,6 +13,10 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1177/2158244019861495", "Studio psicometrico su 684 adulti prevalentemente italiani, con maggiore rappresentazione del Centro-Sud. Sostiene la distinzione tra direzioni e forme, senza validare gli item dell'app."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/12769054/", "Studio prospettico su lavoratori nei Paesi Bassi. Informa il ruolo di orari, richieste domestiche e sostegno, senza spiegare la causa del singolo caso."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/21280939/", "Meta-analisi di 427 dimensioni di effetto in due direzioni. Sostiene una lettura distinta delle interferenze e delle associazioni con esiti lavorativi e familiari."),
+            entry("https://www.eurofound.europa.eu/en/surveys-and-data/surveys/european-working-conditions-survey/ewcts-2021", "Indagine comparativa europea sulle condizioni di lavoro, inclusi orari e conciliazione. Il contesto del 2021 e le differenze nazionali limitano il trasferimento."),
             entry("https://doi.org/10.3389/fpsyg.2021.655410", "Due studi italiani su solitudine interpersonale e adattamento. La validazione IPARLS su adulti campani informa il vissuto soggettivo, non questa struttura né i punteggi."),
             entry("https://doi.org/10.1007/s10433-010-0144-6", "Analisi di due dimensioni su campioni di adulti di sette Paesi, inclusi Paesi europei. La struttura studiata riguarda una scala diversa e non fornisce norme italiane."),
             entry("https://joint-research-centre.ec.europa.eu/scientific-activities/survey-methods-and-analysis-centre/loneliness/eu-loneliness-survey_en", "Indagine europea sulla solitudine con campioni a reclutamento diverso, incluso un campione italiano nel disegno EU4. Informa il contesto, senza trasferire stime individuali."),

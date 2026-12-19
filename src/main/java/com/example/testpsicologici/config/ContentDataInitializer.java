@@ -118,6 +118,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedDecisionStylesInformationTest();
         seedFamilyCaregiverBurdenInformationTest();
         seedEmotionalSocialLonelinessInformationTest();
+        seedWorkFamilyConflictInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -6266,7 +6267,65 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito spesso una mancanza di appartenenza o compagnia. Considera quali occasioni di incontro sono accessibili e quali ostacoli rendono difficile partecipare.");
     }
 
+    private void seedWorkFamilyConflictInformationTest() {
+        String id = "conflitto-lavoro-famiglia";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+        saveTest(new TestDefinitionEntity(id,
+                "Conflitto tra lavoro e famiglia: in quale direzione si crea più attrito?",
+                "Auto-osservazione informativa",
+                "Esplora la frequenza delle interferenze percepite tra lavoro retribuito e vita familiare nelle ultime quattro settimane.",
+                "4 min · 10 domande",
+                "Questionario originale, informativo e non validato per adulti che hanno lavorato e avuto impegni familiari nelle ultime quattro settimane. Considera i legami e le responsabilità familiari che fanno parte della tua vita, anche senza figli o convivenza. Se uno dei due ambiti non era presente nel periodo, il questionario non è adatto.",
+                version, false, "Interferenze tra lavoro e famiglia riferite", "Frequenza riferita nell'area", true, 73)
+                .withSeo("Conflitto tra lavoro e famiglia: test informativo | Spazio Test",
+                        "10 domande originali sulle interferenze nelle due direzioni. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane, con quale frequenza ti è capitato quanto segue?")
+                .withAnswerScale("FREQUENCY"));
+        saveArea(id, "lavoro-famiglia", "Interferenza del lavoro sulla famiglia", 1);
+        saveArea(id, "famiglia-lavoro", "Interferenza della famiglia sul lavoro", 2);
+        saveQuestions(id, List.of(
+                q("lavoro-famiglia", "Ho dovuto spostare un impegno familiare per un impegno di lavoro."),
+                q("famiglia-lavoro", "Ho dovuto spostare un impegno di lavoro per un impegno familiare."),
+                q("lavoro-famiglia", "Ho avuto meno tempo per una responsabilità familiare a causa dell'orario di lavoro."),
+                q("famiglia-lavoro", "Ho avuto meno tempo per una mansione lavorativa a causa di responsabilità familiari."),
+                q("lavoro-famiglia", "Ho rinunciato a un momento familiare per completare un'attività di lavoro."),
+                q("famiglia-lavoro", "Ho dovuto ridurre la mia disponibilità lavorativa per esigenze familiari."),
+                q("lavoro-famiglia", "Ho avuto difficoltà a concentrarmi su un'attività familiare per pensieri legati al lavoro."),
+                q("famiglia-lavoro", "Ho avuto difficoltà a concentrarmi sul lavoro per pensieri legati alla famiglia."),
+                q("lavoro-famiglia", "Ho sentito che la stanchezza del lavoro limitava le mie attività familiari."),
+                q("famiglia-lavoro", "Ho sentito che la stanchezza legata agli impegni familiari limitava le mie attività lavorative.")));
+        String limits = "Il questionario originale non è validato. Le fasce sono editoriali e riguardano le risposte. Vincoli economici, orari, responsabilità di cura e accesso ai servizi possono influenzare le interferenze. Se le difficoltà persistono o incidono sul benessere, puoi confrontarti con il medico, uno psicologo o i servizi di supporto disponibili, indipendentemente dal profilo. In caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le interferenze tra lavoro e famiglia sono poco riferite",
+                "Nelle ultime quattro settimane hai riferito poco frequentemente interferenze dal lavoro alla famiglia e nella direzione opposta. Anche con risposte contenute in entrambe le aree possono esserci singoli impegni difficili da conciliare.",
+                "Osserva quali accordi, tempi e risorse hanno favorito la gestione degli impegni. Un episodio circoscritto può richiedere attenzione anche quando gli altri momenti sono stati gestibili. " + limits);
+        saveGlobal(id, "MIXED", "Le interferenze tra lavoro e famiglia variano tra le aree",
+                "Almeno una delle due direzioni raccoglie risposte nella fascia intermedia e nessuna raggiunge quella più alta. Nel periodo le richieste dei due ambiti possono essersi sovrapposte in modo variabile.",
+                "Puoi ripensare ai giorni in cui il passaggio da un ambito all'altro ha richiesto più sforzo. Nota quali condizioni pratiche hanno accompagnato gli episodi, evitando di interpretare piccole differenze come una graduatoria. " + limits);
+        saveGlobal(id, "FOCUSED", "Le interferenze tra lavoro e famiglia emergono soprattutto in un'area",
+                "Una direzione raggiunge la fascia editoriale più alta e l'altra rimane in una fascia più contenuta. Le risposte descrivono una maggiore frequenza di interferenze nel verso indicato dall'area emergente.",
+                "Individua quale ambito è stato limitato più spesso dalle richieste dell'altro e in quali circostanze. Puoi riflettere su margini di modifica degli orari, condivisione delle responsabilità o sostegno disponibile, tenendo conto delle possibilità reali. " + limits);
+        saveGlobal(id, "BROAD", "Le interferenze tra lavoro e famiglia emergono in entrambe le aree",
+                "Nelle ultime quattro settimane hai riferito frequenti interferenze sia del lavoro sulla famiglia sia della famiglia sul lavoro. Le due aree raggiungono entrambe la fascia editoriale più alta e descrivono esperienze distinte.",
+                "Considera quanto a lungo si ripetono gli ostacoli e se incidono su attività importanti. Può essere utile riconoscere quali richieste sono modificabili e quali richiedono risorse o accordi più ampi. " + limits);
+        saveAreaInsights(id, "lavoro-famiglia",
+                "Hai riferito poche interferenze delle richieste lavorative sugli impegni familiari. Alcuni episodi possono comunque meritare attenzione.",
+                "Hai riferito interferenze in alcuni momenti. Osserva gli orari, le transizioni e le occasioni familiari interessate.",
+                "Hai riferito spesso che richieste o tensioni del lavoro hanno limitato attività familiari. Può essere utile esplorare il margine di modifica delle condizioni lavorative.");
+        saveAreaInsights(id, "famiglia-lavoro",
+                "Hai riferito poche interferenze degli impegni familiari sul lavoro. Possono comunque esserci richieste specifiche difficili da gestire.",
+                "Hai riferito interferenze in alcune situazioni. Osserva le occasioni in cui le responsabilità familiari hanno richiesto di riorganizzare il lavoro.",
+                "Hai riferito spesso che impegni o tensioni familiari hanno limitato attività lavorative. Considera le possibilità di condivisione delle responsabilità e di supporto pratico.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("conflitto-lavoro-famiglia", List.of(
+                ref("Work–Family Conflict Scale: Psychometric Properties of the Italian Version — Loscalzo e colleghi (2019)", "https://doi.org/10.1177/2158244019861495"),
+                ref("Antecedents and consequences of work-family conflict: a prospective cohort study — Jansen e colleghi (2003)", "https://pubmed.ncbi.nlm.nih.gov/12769054/"),
+                ref("A meta-analysis of work-family conflict and various outcomes — Amstad e colleghi (2011)", "https://pubmed.ncbi.nlm.nih.gov/21280939/"),
+                ref("European Working Conditions Telephone Survey — Eurofound (2021)", "https://www.eurofound.europa.eu/en/surveys-and-data/surveys/european-working-conditions-survey/ewcts-2021")));
+
         syncReferences("solitudine-emotiva-sociale", List.of(
                 ref("The Relationship Between Loneliness and Psychological Adjustment: Validation of the Italian Version of the IPARLS — Senese e colleghi (2021)", "https://doi.org/10.3389/fpsyg.2021.655410"),
                 ref("The De Jong Gierveld short scales for emotional and social loneliness — De Jong Gierveld e Van Tilburg (2010)", "https://doi.org/10.1007/s10433-010-0144-6"),

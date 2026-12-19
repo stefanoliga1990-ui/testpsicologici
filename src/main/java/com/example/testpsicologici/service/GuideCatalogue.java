@@ -6370,6 +6370,38 @@ public class GuideCatalogue {
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             ),
             new InformationGuide(
+                    "conflitto-lavoro-famiglia", "conflitto-lavoro-famiglia",
+                    "Conflitto tra lavoro e famiglia",
+                    "Conflitto tra lavoro e famiglia: riconoscere le interferenze tra ruoli",
+                    "Conflitto tra lavoro e famiglia: guida | Spazio Test",
+                    "Due direzioni di interferenza tra lavoro e famiglia, con attenzione a tempo, tensione e risorse.",
+                    "Quando richieste lavorative e familiari si sovrappongono, trovare spazio per entrambe può richiedere sforzo. La guida esplora il vissuto concreto e le condizioni che lo accompagnano.",
+                    List.of(
+                            new GuideSection("In breve", "Due direzioni di interferenza", List.of(
+                                    "Le richieste di lavoro possono limitare le occasioni e le responsabilità familiari. Anche esigenze familiari possono ridurre il tempo o l'attenzione disponibili per il lavoro.",
+                                    "Le due direzioni possono presentarsi insieme o in periodi diversi. La ricerca distingue anche forme legate al tempo, alla tensione e ai comportamenti richiesti dai ruoli."), List.of()),
+                            new GuideSection("Le evidenze", "Studi italiani ed europei", List.of(
+                                    "Lo studio italiano di Loscalzo e colleghi ha esaminato la struttura della WFCS in 684 adulti, in prevalenza del Centro e Sud Italia. Ha sostenuto una struttura a sei fattori che incrocia tre forme di interferenza e due direzioni.",
+                                    "Una meta-analisi di Amstad e colleghi ha trovato associazioni tra entrambe le direzioni e diversi esiti lavorativi, familiari e generali. Non permette di attribuire una causa o prevedere il singolo caso."), List.of()),
+                            new GuideSection("Contesti", "Tempo, tensione e risorse", List.of(
+                                    "Turni, spostamenti, orari poco modificabili, responsabilità domestiche e necessità di assistenza possono rendere più difficile conciliare i compiti. La ricerca prospettica nei Paesi Bassi e le indagini europee sulle condizioni di lavoro invitano a considerare queste circostanze.",
+                                    "L'interferenza percepita può cambiare senza che cambino l'affetto per i familiari o l'interesse per il lavoro. Il recupero fuori dal lavoro, il carico di cura e il sostegno percepito sono aspetti collegati con finalità di osservazione differenti."), List.of()),
+                            new GuideSection("Il risultato", "Interpretare separatamente le aree", List.of(
+                                    "Il questionario originale riguarda le ultime quattro settimane con dieci domande riferite alle interferenze temporali e di tensione. Si rivolge ad adulti con entrambi gli ambiti presenti, anche senza figli.",
+                                    "Le due barre riassumono frequenze riferite con fasce editoriali. Non viene mostrato un totale; la restituzione non valida la qualità della relazione o della prestazione lavorativa e non comprende tutte le forme del costrutto."), List.of()),
+                            new GuideSection("Supporto", "Esplorare le possibilità di conciliazione", List.of(
+                                    "Può essere utile individuare situazioni ricorrenti, distinguere responsabilità modificabili e vincoli materiali, e discutere accordi sostenibili con chi condivide gli impegni o con il datore di lavoro quando possibile.",
+                                    "Se la difficoltà persiste o limita il benessere, puoi cercare supporto professionale, organizzativo o sociale indipendentemente dal risultato. In caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale informativo e non validato. Riguarda le interferenze percepite tra lavoro e famiglia.",
+                    "La guida usa la distinzione direzionale per collegare le risposte a episodi concreti, mettendo in luce il ruolo di orari, condivisione degli impegni e condizioni materiali.",
+                    List.of(
+                            new GuideReference("Work–Family Conflict Scale: Psychometric Properties of the Italian Version — Loscalzo e colleghi (2019)", "https://doi.org/10.1177/2158244019861495", "Studio psicometrico su 684 adulti prevalentemente italiani, con maggiore rappresentazione del Centro-Sud. Sostiene la distinzione tra direzioni e forme, senza validare gli item dell'app."),
+                            new GuideReference("Antecedents and consequences of work-family conflict: a prospective cohort study — Jansen e colleghi (2003)", "https://pubmed.ncbi.nlm.nih.gov/12769054/", "Studio prospettico su lavoratori nei Paesi Bassi. Informa il ruolo di orari, richieste domestiche e sostegno, senza spiegare la causa del singolo caso."),
+                            new GuideReference("A meta-analysis of work-family conflict and various outcomes — Amstad e colleghi (2011)", "https://pubmed.ncbi.nlm.nih.gov/21280939/", "Meta-analisi di 427 dimensioni di effetto in due direzioni. Sostiene una lettura distinta delle interferenze e delle associazioni con esiti lavorativi e familiari."),
+                            new GuideReference("European Working Conditions Telephone Survey — Eurofound (2021)", "https://www.eurofound.europa.eu/en/surveys-and-data/surveys/european-working-conditions-survey/ewcts-2021", "Indagine comparativa europea sulle condizioni di lavoro, inclusi orari e conciliazione. Il contesto del 2021 e le differenze nazionali limitano il trasferimento."))
+            ),
+            new InformationGuide(
                     "solitudine-emotiva-sociale", "solitudine-emotiva-sociale",
                     "Solitudine emotiva e sociale",
                     "Solitudine emotiva e sociale: legami, appartenenza e sostegno",
