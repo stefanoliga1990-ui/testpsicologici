@@ -4292,7 +4292,86 @@
       ],
       "books": []
     },
-    { "topicId": "presenza-mentale", "testId": "presenza-mentale", "guideSlug": "presenza-mentale", "title": "Presenza mentale: attenzione ed esperienza quotidiana", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "presenza-mentale",
+      "testId": "presenza-mentale",
+      "guideSlug": "presenza-mentale",
+      "title": "Presenza mentale: attenzione ed esperienza quotidiana",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [
+        "mindfulness e meditazione di consapevolezza"
+      ],
+      "fallbackRationale": "Le letture affrontano la presenza attraverso la mindfulness e le pratiche meditative. Il questionario riguarda anche l'attenzione nelle attività quotidiane, indipendentemente da una pratica formale.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Meditare con la vita",
+          "subtitle": "Tutto quello che c'è da sapere sulla mindfulness",
+          "authors": [
+            "Antonella Montano",
+            "Valentina Iadeluca"
+          ],
+          "publisher": "Erickson",
+          "isbn13": "9788859027478",
+          "publicationYear": 2022,
+          "format": "brossura",
+          "editorialRole": "Guida introduttiva alla meditazione di consapevolezza e alle pratiche quotidiane",
+          "audience": "Adulti interessati alla mindfulness, psicologi e psicoterapeuti",
+          "description": "Introduce varie forme di meditazione e propone esempi per osservare l'esperienza nelle attività e nelle relazioni quotidiane.",
+          "limit": "Le pratiche sono facoltative e il volume include riferimenti psicoterapeutici; non interpreta il questionario di Spazio Test né garantisce benefici individuali.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Erickson",
+              "url": "https://www.erickson.it/it/meditare-con-la-vita"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8859027470",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Meditare-vita-quello-sapere-mindfulness/dp/8859027470?dib=eyJ2IjoiMSJ9.pEDSigFHhabWo_6l4e_ROw.n8B3mrzyRdfwa9JUwfquLIzA4QcUCRgIdhPGsm-Hj2M&dib_tag=se&keywords=9788859027478&qid=1797688703&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=34b7aa8e8865b0f0f08437c9250c20af&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Mindfulness per principianti",
+          "authors": [
+            "Jon Kabat-Zinn"
+          ],
+          "publisher": "Mimesis Edizioni",
+          "isbn13": "9788857543963",
+          "publicationYear": 2018,
+          "format": "cartaceo con contenuto digitale",
+          "editorialRole": "Introduzione divulgativa alla mindfulness e al rapporto con il momento presente",
+          "audience": "Lettori adulti che desiderano avvicinarsi alla meditazione",
+          "description": "Presenta in modo introduttivo l'attenzione al presente e le pratiche di consapevolezza proposte dall'autore.",
+          "limit": "È una guida alla pratica meditativa; la presenza mentale quotidiana non richiede meditazione e il libro non valida il questionario dell'app.",
+          "primarySources": [
+            {
+              "label": "Scheda editore del testo in versione digitale",
+              "url": "https://www.mimesisebookstore.it/it/opds/products/mindfulness-per-principianti?current_country_id=232&current_store_id=1643&filter=sale"
+            },
+            {
+              "label": "Catalogo bibliotecario dell'edizione cartacea 2018",
+              "url": "https://biblio.toscana.it/catalogo/record/a_mindfulness_per_principianti_kabat_zinn_jon_2018_mimesis_mimesis_frontiere_della_psiche-mugello_CFI0970132"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "885754396X",
+            "formatVerified": "Turtleback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Mindfulness-principianti-Contenuto-digitale-accesso/dp/885754396X?dib=eyJ2IjoiMSJ9.ebkmcq1qB4EZf_D5O1WwfA.p8hZwj1qcykifPOguOnsSL4ixvlg6bt8JilQl9ZTo64&dib_tag=se&keywords=9788857543963&qid=1797688728&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=8d5a4b502b8cc7dbea86f94ecc966d41&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "flessibilita-psicologica", "testId": "flessibilita-psicologica", "guideSlug": "flessibilita-psicologica", "title": "Flessibilità psicologica: vissuti difficili e azioni importanti", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "supporto-sociale-percepito", "testId": "supporto-sociale-percepito", "guideSlug": "supporto-sociale-percepito", "title": "Supporto sociale percepito: ascolto, confronto e aiuto pratico", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "apprezzamento-corpo", "testId": "apprezzamento-corpo", "guideSlug": "apprezzamento-corpo", "title": "Apprezzamento del corpo: rispetto, cura ed esperienza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

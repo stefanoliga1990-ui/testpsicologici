@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("presenza-mentale", List.of(
+                    new RecommendedReading(
+                            "Meditare con la vita. Tutto quello che c'è da sapere sulla mindfulness",
+                            "Antonella Montano e Valentina Iadeluca",
+                            "Introduce varie forme di meditazione e propone esempi per osservare l'esperienza nelle attività e nelle relazioni quotidiane.",
+                            "Le pratiche sono facoltative e il volume include riferimenti psicoterapeutici; non interpreta il questionario di Spazio Test né garantisce benefici individuali.",
+                            "https://www.amazon.it/-/en/Meditare-vita-quello-sapere-mindfulness/dp/8859027470?dib=eyJ2IjoiMSJ9.pEDSigFHhabWo_6l4e_ROw.n8B3mrzyRdfwa9JUwfquLIzA4QcUCRgIdhPGsm-Hj2M&dib_tag=se&keywords=9788859027478&qid=1797688703&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=34b7aa8e8865b0f0f08437c9250c20af&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Mindfulness per principianti",
+                            "Jon Kabat-Zinn",
+                            "Presenta in modo introduttivo l'attenzione al presente e le pratiche di consapevolezza proposte dall'autore.",
+                            "È una guida alla pratica meditativa; la presenza mentale quotidiana non richiede meditazione e il libro non valida il questionario dell'app.",
+                            "https://www.amazon.it/-/en/Mindfulness-principianti-Contenuto-digitale-accesso/dp/885754396X?dib=eyJ2IjoiMSJ9.ebkmcq1qB4EZf_D5O1WwfA.p8hZwj1qcykifPOguOnsSL4ixvlg6bt8JilQl9ZTo64&dib_tag=se&keywords=9788857543963&qid=1797688728&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=8d5a4b502b8cc7dbea86f94ecc966d41&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("curiosita-esplorazione", List.of(
                     new RecommendedReading(
                             "Curiosi. L'arte di fare le domande giuste nella scienza e nella vita",
