@@ -84,6 +84,7 @@ class PsychometricStructureTest {
             Map.entry("motivazione-personale", "motivi"),
             Map.entry("coinvolgimento-lavoro", "coinvolgimento nel lavoro"),
             Map.entry("recupero-dopo-lavoro", "esperienze di recupero dopo il lavoro"),
+            Map.entry("equita-percepita-lavoro", "equità percepita al lavoro"),
             Map.entry("conflitto-lavoro-famiglia", "interferenze tra lavoro e famiglia"),
             Map.entry("solitudine-emotiva-sociale", "esperienze di solitudine"),
             Map.entry("carico-caregiver-familiare", "esperienze di carico nella cura familiare"),
@@ -101,7 +102,7 @@ class PsychometricStructureTest {
 
     @Test
     void everyQuestionnaireHasACompleteBalancedAndInterleavedBlueprint() {
-        assertThat(catalogue.findAll()).hasSize(73).allSatisfy(test -> {
+        assertThat(catalogue.findAll()).hasSize(74).allSatisfy(test -> {
             assertThat(new HashSet<>(test.questions())).hasSize(test.questions().size());
 
             if ("ACE_EXPOSURE".equals(test.scoringModel())) {
@@ -155,6 +156,14 @@ class PsychometricStructureTest {
                 assertThat(test.answerScale()).isEqualTo("FREQUENCY");
                 assertThat(test.areas()).extracting(area -> area.code())
                         .containsExactly("analisi", "impressioni", "consigli", "rinvio", "rapidita");
+                test.areas().forEach(area -> assertThat(test.questions())
+                        .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(4));
+            } else if ("equita-percepita-lavoro".equals(test.id())) {
+                assertThat(test.version()).isEqualTo("1.0");
+                assertThat(test.questions()).hasSize(16);
+                assertThat(test.responseInstruction()).contains("ultime quattro settimane", "frequenza");
+                assertThat(test.answerScale()).isEqualTo("FREQUENCY");
+                assertThat(test.areas()).extracting(area -> area.code()).containsExactly("distribuzione", "procedure", "rispetto", "informazioni");
                 test.areas().forEach(area -> assertThat(test.questions())
                         .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(4));
             } else if ("conflitto-lavoro-famiglia".equals(test.id())) {
@@ -615,6 +624,11 @@ class PsychometricStructureTest {
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("variabili");
                 assertThat(profiles.get(2).general().title()).containsIgnoringCase("esame");
                 assertThat(profiles.get(3).general().title()).containsIgnoringCase("variabili");
+            } else if ("equita-percepita-lavoro".equals(test.id())) {
+                assertThat(profiles.get(0).general().title()).containsIgnoringCase("poco frequenti");
+                assertThat(profiles.get(1).general().title()).containsIgnoringCase("variabili");
+                assertThat(profiles.get(2).general().title()).containsIgnoringCase("alcune aree");
+                assertThat(profiles.get(3).general().title()).containsIgnoringCase("molte aree");
             } else if ("conflitto-lavoro-famiglia".equals(test.id())) {
                 assertThat(profiles.get(0).general().title()).containsIgnoringCase("poco riferite");
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("variano");

@@ -104,7 +104,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("stili-decisionali", history("2026-12-07", "2026-12-07")),
             entry("carico-caregiver-familiare", history("2026-12-17", "2026-12-17")),
             entry("solitudine-emotiva-sociale", history("2026-12-18", "2026-12-18")),
-            entry("conflitto-lavoro-famiglia", history("2026-12-19", "2026-12-19"))
+            entry("conflitto-lavoro-famiglia", history("2026-12-19", "2026-12-19")),
+            entry("equita-percepita-lavoro", history("2026-12-20", "2026-12-20"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {

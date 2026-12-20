@@ -13,6 +13,10 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1108/IJOA-01-2017-1113", "Studio psicometrico della traduzione italiana: sostiene quattro dimensioni; anche il modello di secondo ordine ha ottenuto adattamento adeguato. Non valida le domande originali."),
+            entry("https://doi.org/10.3390/ijerph19159739", "Studio trasversale su 218 operatori in un ospedale del Lazio; associazioni tra percezioni, stress e salute. Nessuna causalità o generalizzazione individuale."),
+            entry("https://doi.org/10.1027/1015-5759.24.2.131", "Due studi sulla versione tedesca e sulle relazioni con percezioni dei supervisori e atteggiamenti dei lavoratori; non trasferiscono norme o punteggi italiani."),
+            entry("https://doi.org/10.1111/emre.12564", "Revisione semi-sistematica del campo: descrive prospettive individuali, di gruppo e organizzative e il ruolo del contesto culturale; selezione non esaustiva."),
             entry("https://doi.org/10.1177/2158244019861495", "Studio psicometrico su 684 adulti prevalentemente italiani, con maggiore rappresentazione del Centro-Sud. Sostiene la distinzione tra direzioni e forme, senza validare gli item dell'app."),
             entry("https://pubmed.ncbi.nlm.nih.gov/12769054/", "Studio prospettico su lavoratori nei Paesi Bassi. Informa il ruolo di orari, richieste domestiche e sostegno, senza spiegare la causa del singolo caso."),
             entry("https://pubmed.ncbi.nlm.nih.gov/21280939/", "Meta-analisi di 427 dimensioni di effetto in due direzioni. Sostiene una lettura distinta delle interferenze e delle associazioni con esiti lavorativi e familiari."),

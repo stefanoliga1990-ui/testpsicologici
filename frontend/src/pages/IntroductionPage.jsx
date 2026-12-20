@@ -27,6 +27,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isAngerExperience = test.id === 'rapporto-rabbia';
   const isSocialComparison = test.id === 'confronto-sociale';
   const isDecisionStyles = test.id === 'stili-decisionali';
+  const isWorkJustice = test.id === 'equita-percepita-lavoro';
   const isWorkFamilyConflict = test.id === 'conflitto-lavoro-famiglia';
   const isLoneliness = test.id === 'solitudine-emotiva-sociale';
   const attachmentStyles = [
@@ -67,7 +68,9 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
         <div className="editorial-heading">
           <p className="eyebrow">Prima di rispondere</p>
           <h2>Che cosa esplora questo questionario</h2>
-          <p>{isWorkFamilyConflict
+          <p>{isWorkJustice
+            ? 'Le quattro aree esplorano riscontri percepiti di equità nelle decisioni lavorative, nelle interazioni e nelle informazioni.'
+            : isWorkFamilyConflict
             ? 'Le due aree esplorano interferenze dal lavoro alla famiglia e dalla famiglia al lavoro nelle ultime quattro settimane.'
             : isLoneliness
             ? 'Le due aree esplorano la mancanza riferita di vicinanza affettiva e appartenenza sociale nelle ultime quattro settimane.'
@@ -117,7 +120,9 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
               : isOccurrenceScale
               ? 'Per ogni affermazione indicherai quante volte è accaduta, da “Mai” a “Molte volte”, nel periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'
               : 'Per ogni affermazione indicherai una frequenza da “Mai” a “Quasi sempre”, riferita al periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'}</p></Card>
-          <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isWorkFamilyConflict
+          <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isWorkJustice
+            ? 'Il risultato riporta quattro aree separate senza un totale. Le fasce sono editoriali e descrivono i riscontri percepiti.'
+            : isWorkFamilyConflict
             ? 'Il risultato riporta separatamente le due direzioni, senza un totale. Le fasce sono editoriali.'
             : isLoneliness
             ? 'Il risultato mostra due frequenze riferite, senza un totale. Le barre e le fasce sono editoriali.'

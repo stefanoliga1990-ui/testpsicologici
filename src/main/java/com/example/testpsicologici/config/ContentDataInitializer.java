@@ -119,6 +119,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedFamilyCaregiverBurdenInformationTest();
         seedEmotionalSocialLonelinessInformationTest();
         seedWorkFamilyConflictInformationTest();
+        seedPerceivedWorkJusticeInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -6319,7 +6320,81 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito spesso che impegni o tensioni familiari hanno limitato attività lavorative. Considera le possibilità di condivisione delle responsabilità e di supporto pratico.");
     }
 
+    private void seedPerceivedWorkJusticeInformationTest() {
+        String id = "equita-percepita-lavoro";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+        saveTest(new TestDefinitionEntity(id,
+                "Equità percepita al lavoro: come vengono prese e comunicate le decisioni?",
+                "Auto-osservazione informativa",
+                "Esplora riscontri percepiti di equità nella distribuzione, nelle procedure, nelle interazioni e nelle informazioni.",
+                "5 min · 16 domande",
+                "Questionario originale, informativo e non validato per adulti che hanno lavorato in un'organizzazione nelle ultime quattro settimane. Se hai più impieghi, pensa sempre allo stesso contesto e rispondi se hai avuto occasioni di osservare gli aspetti esplorati. Il risultato riguarda i riscontri percepiti.",
+                version, false, "Equità percepita al lavoro", "Riscontri riferiti nell'area", true, 74)
+                .withSeo("Equità percepita al lavoro: test informativo | Spazio Test",
+                        "16 domande originali su giustizia organizzativa percepita. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane, con quale frequenza ti è capitato quanto segue?")
+                .withAnswerScale("FREQUENCY"));
+        saveArea(id, "distribuzione", "Equità nella distribuzione", 1);
+        saveArea(id, "procedure", "Equità delle procedure", 2);
+        saveArea(id, "rispetto", "Rispetto interpersonale", 3);
+        saveArea(id, "informazioni", "Chiarezza delle informazioni", 4);
+        saveQuestions(id, List.of(
+                q("distribuzione", "Ho percepito una ripartizione sostenibile dei carichi tra persone con compiti comparabili."),
+                q("procedure", "Ho avuto occasione di esprimere il mio punto di vista prima di una decisione che mi riguardava."),
+                q("rispetto", "Mi sono sentito/a trattato/a con dignità nelle interazioni con chi decide sul mio lavoro."),
+                q("informazioni", "Ho ricevuto spiegazioni comprensibili sulle decisioni che mi riguardavano."),
+                q("distribuzione", "Ho considerato proporzionato il riconoscimento ricevuto per il mio contributo."),
+                q("procedure", "Ho osservato criteri coerenti tra decisioni lavorative simili."),
+                q("rispetto", "Ho percepito attenzione al mio punto di vista durante un disaccordo."),
+                q("informazioni", "Ho ricevuto informazioni in tempo utile per organizzare il mio lavoro."),
+                q("distribuzione", "Ho percepito che le risorse disponibili erano ripartite secondo le esigenze operative."),
+                q("procedure", "Ho avuto modo di chiedere il riesame di una decisione lavorativa."),
+                q("rispetto", "Ho ricevuto osservazioni sul lavoro espresse con rispetto."),
+                q("informazioni", "Ho compreso i criteri comunicati per una scelta organizzativa."),
+                q("distribuzione", "Ho ritenuto adeguata la distribuzione delle opportunità di sviluppo professionale."),
+                q("procedure", "Ho percepito che le decisioni si basavano su informazioni pertinenti."),
+                q("rispetto", "Ho percepito considerazione per i miei confini personali durante le interazioni lavorative."),
+                q("informazioni", "Ho ricevuto chiarimenti pertinenti quando erano necessari.")));
+        String limits = "Il questionario originale non è validato. Le fasce sono editoriali e si riferiscono a riscontri percepiti, senza accertare violazioni, discriminazione, intenzioni o responsabilità. Se una situazione ti preoccupa puoi cercare un confronto con una persona fidata, un rappresentante dei lavoratori o un professionista qualificato, nel rispetto della tua sicurezza. Se c'è pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "I riscontri di equità percepita al lavoro sono poco frequenti",
+                "Nelle ultime quattro settimane le risposte indicano riscontri poco frequenti in tutte e quattro le aree considerate. Possono comunque esserci episodi o interlocutori con cui hai vissuto esperienze positive.",
+                "Esplora separatamente le aree e ricorda quali occasioni hai avuto di osservare le decisioni. Una bassa frequenza può riflettere scarsa visibilità delle scelte oppure riscontri poco soddisfacenti. " + limits);
+        saveGlobal(id, "MIXED", "I riscontri di equità percepita al lavoro sono variabili",
+                "Almeno un'area raccoglie risposte nella fascia intermedia e nessuna raggiunge la fascia editoriale più alta. La distribuzione può rispecchiare differenze tra situazioni, interlocutori o tipi di decisione.",
+                "Ripensa a episodi concreti in cui hai percepito criteri, rispetto o spiegazioni differenti. Le piccole differenze tra medie non permettono di stabilire una graduatoria delle aree. " + limits);
+        saveGlobal(id, "FOCUSED", "I riscontri di equità percepita al lavoro emergono in alcune aree",
+                "Una o due aree raccolgono risposte nella fascia editoriale più alta, mentre le altre mostrano riscontri più contenuti. Le risposte evidenziano aspetti specifici delle decisioni o della loro comunicazione.",
+                "Identifica le esperienze nelle aree che emergono e considera se sono legate a particolari situazioni. Puoi osservare quali condizioni contribuiscono a rendere accessibili criteri e chiarimenti. " + limits);
+        saveGlobal(id, "BROAD", "I riscontri di equità percepita al lavoro emergono in molte aree",
+                "Almeno tre aree raccolgono risposte nella fascia editoriale più alta nelle ultime quattro settimane. Il profilo descrive riscontri frequenti in più aspetti delle decisioni, pur lasciando spazio a situazioni specifiche.",
+                "Puoi considerare in quali condizioni queste esperienze si ripetono e quali risorse favoriscono la partecipazione. Se un episodio ti ha creato disagio è utile valutarlo nel suo contesto anche in presenza di molte risposte positive. " + limits);
+        saveAreaInsights(id, "distribuzione",
+                "Hai riferito pochi riscontri di adeguatezza nella ripartizione. Osserva i criteri e le occasioni effettive di confronto.",
+                "Hai percepito riscontri di equità nella ripartizione in alcune situazioni. Puoi distinguere i carichi, i riconoscimenti e le opportunità.",
+                "Hai riferito frequentemente riscontri positivi nella ripartizione. Considera quali condizioni e criteri hanno accompagnato queste esperienze.");
+        saveAreaInsights(id, "procedure",
+                "Hai riferito poche occasioni di osservare procedure eque. Può essere utile distinguere l'accesso ai criteri dalle modalità di decisione.",
+                "Hai percepito alcuni riscontri di equità procedurale. Nota dove è stato possibile partecipare o chiedere riesame.",
+                "Hai riferito frequenti riscontri di equità nelle procedure. Puoi osservare se sono ricorrenti in diverse decisioni.");
+        saveAreaInsights(id, "rispetto",
+                "Hai riferito pochi riscontri di rispetto nelle interazioni osservate. Anche un episodio specifico può meritare attenzione.",
+                "Hai riconosciuto rispetto in alcune interazioni. Osserva i contesti e le persone coinvolte.",
+                "Hai riconosciuto spesso rispetto nelle interazioni. Puoi riflettere su quali condizioni favoriscono questi scambi.");
+        saveAreaInsights(id, "informazioni",
+                "Hai riferito pochi riscontri di informazioni accessibili. Considera quali spiegazioni avevi occasione di ricevere.",
+                "Hai ricevuto in alcuni momenti informazioni utili. Osserva dove avresti desiderato maggior chiarezza.",
+                "Hai riferito spesso comunicazioni pertinenti e comprensibili. Nota quali modalità ti hanno consentito di orientarti nel lavoro.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("equita-percepita-lavoro", List.of(
+                ref("Psychometric properties of the Italian version of Colquitt’s Organizational Justice Scale (OJS) — Spagnoli e colleghi (2017)", "https://doi.org/10.1108/IJOA-01-2017-1113"),
+                ref("Organizational Justice and Health: A Survey in Hospital Workers — Magnavita e colleghi (2022)", "https://doi.org/10.3390/ijerph19159739"),
+                ref("Test of the Construct and Criteria Validity of a German Measure of Organizational Justice — Streicher e colleghi (2008)", "https://doi.org/10.1027/1015-5759.24.2.131"),
+                ref("Organizational justice research: A review, synthesis, and research agenda — Adamovic (2023)", "https://doi.org/10.1111/emre.12564")));
+
         syncReferences("conflitto-lavoro-famiglia", List.of(
                 ref("Work–Family Conflict Scale: Psychometric Properties of the Italian Version — Loscalzo e colleghi (2019)", "https://doi.org/10.1177/2158244019861495"),
                 ref("Antecedents and consequences of work-family conflict: a prospective cohort study — Jansen e colleghi (2003)", "https://pubmed.ncbi.nlm.nih.gov/12769054/"),

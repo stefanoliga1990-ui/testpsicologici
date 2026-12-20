@@ -6370,6 +6370,38 @@ public class GuideCatalogue {
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             ),
             new InformationGuide(
+                    "equita-percepita-lavoro", "equita-percepita-lavoro",
+                    "Equità percepita al lavoro",
+                    "Equità percepita al lavoro: giustizia organizzativa, decisioni e rispetto",
+                    "Equità percepita al lavoro | Spazio Test",
+                    "Quattro aspetti della giustizia organizzativa percepita e delle decisioni sul lavoro.",
+                    "La percezione di equità può riguardare gli esiti delle decisioni, il modo in cui sono prese e le interazioni che le accompagnano. La guida aiuta a riflettere su episodi e condizioni concrete.",
+                    List.of(
+                            new GuideSection("In breve", "Quattro aspetti della giustizia organizzativa", List.of(
+                                    "La ricerca distingue equità distributiva, procedurale, interpersonale e informativa. La prima riguarda la ripartizione di risorse, oneri e riconoscimenti. La seconda riguarda i criteri e le modalità usate nelle decisioni.",
+                                    "Le interazioni possono essere percepite come rispettose o poco rispettose. Le informazioni possono essere più o meno accessibili e utili: si tratta di aspetti distinti, anche quando si presentano nello stesso episodio."), List.of()),
+                            new GuideSection("Studi italiani ed europei", "Come si studia la percezione di equità", List.of(
+                                    "Spagnoli e colleghi hanno studiato la versione italiana della OJS nel 2017, trovando sostegno per quattro dimensioni; anche un modello di secondo ordine ha mostrato adattamento adeguato. Studi sulla versione tedesca hanno esplorato le relazioni con comportamenti dei supervisori e atteggiamenti dei dipendenti.",
+                                    "Magnavita e colleghi hanno osservato associazioni con stress e salute in 218 operatori di un ospedale del Lazio. Il disegno trasversale e il contesto settoriale limitano le conclusioni sul singolo caso."), List.of()),
+                            new GuideSection("Contesti", "Decisioni, norme e risorse", List.of(
+                                    "Una scelta può essere percepita come adeguata nel risultato ma poco chiara nei criteri. Può essere utile distinguere informazioni effettivamente ricevute, occasioni di partecipazione e interpretazioni personali.",
+                                    "La revisione di Adamovic richiama anche il ruolo del gruppo e del contesto culturale. Le percezioni individuali non accertano legalità, intenzioni, discriminazione o qualità complessiva dell'organizzazione."), List.of()),
+                            new GuideSection("Il risultato", "Quattro aree e nessun totale", List.of(
+                                    "Il questionario originale usa sedici domande riferite alle ultime quattro settimane per descrivere quattro insiemi di riscontri percepiti. Le barre e le fasce sono editoriali e il questionario non è validato.",
+                                    "Una frequenza contenuta può riflettere anche poche occasioni di osservare le decisioni. Le risposte non certificano la correttezza dell'organizzazione; una situazione specifica può essere rilevante indipendentemente dal profilo."), List.of()),
+                            new GuideSection("Supporto", "Riflettere sui riscontri concreti", List.of(
+                                    "Se è utile e possibile, annota per uso personale l'episodio, ciò che è stato comunicato e quali informazioni avresti desiderato. Valuta in un contesto sicuro la possibilità di confrontarti con una persona fidata o una rappresentanza dei lavoratori.",
+                                    "Se le difficoltà incidono sul benessere, confrontati con un professionista qualificato. Il questionario non sostituisce una valutazione sul lavoro; in caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale informativo e non validato. Esplora la prospettiva del lavoratore su quattro aspetti di equità percepita.",
+                    "La guida collega le quattro dimensioni a decisioni e riscontri osservabili, considerando i limiti di accesso alle informazioni e la differenza tra esperienza individuale e situazione organizzativa.",
+                    List.of(
+                            new GuideReference("Psychometric properties of the Italian version of Colquitt’s Organizational Justice Scale (OJS) — Spagnoli e colleghi (2017)", "https://doi.org/10.1108/IJOA-01-2017-1113", "Studio psicometrico della traduzione italiana: sostiene quattro dimensioni; anche il modello di secondo ordine ha ottenuto adattamento adeguato. Non valida le domande originali."),
+                            new GuideReference("Organizational Justice and Health: A Survey in Hospital Workers — Magnavita e colleghi (2022)", "https://doi.org/10.3390/ijerph19159739", "Studio trasversale su 218 operatori in un ospedale del Lazio; associazioni tra percezioni, stress e salute. Nessuna causalità o generalizzazione individuale."),
+                            new GuideReference("Test of the Construct and Criteria Validity of a German Measure of Organizational Justice — Streicher e colleghi (2008)", "https://doi.org/10.1027/1015-5759.24.2.131", "Due studi sulla versione tedesca e sulle relazioni con percezioni dei supervisori e atteggiamenti dei lavoratori; non trasferiscono norme o punteggi italiani."),
+                            new GuideReference("Organizational justice research: A review, synthesis, and research agenda — Adamovic (2023)", "https://doi.org/10.1111/emre.12564", "Revisione semi-sistematica del campo: descrive prospettive individuali, di gruppo e organizzative e il ruolo del contesto culturale; selezione non esaustiva."))
+            ),
+            new InformationGuide(
                     "conflitto-lavoro-famiglia", "conflitto-lavoro-famiglia",
                     "Conflitto tra lavoro e famiglia",
                     "Conflitto tra lavoro e famiglia: riconoscere le interferenze tra ruoli",

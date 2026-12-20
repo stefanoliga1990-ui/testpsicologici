@@ -116,7 +116,7 @@ public class TopicClusterCatalogue {
                     "lavoro-studio-e-stress",
                     "Lavoro, studio e stress",
                     "Esperienze legate alle richieste quotidiane, al lavoro e al recupero, senza diagnosi online.",
-                    List.of("burnout-percepito", "coinvolgimento-lavoro", "recupero-dopo-lavoro", "stress-percepito", "conflitto-lavoro-famiglia")),
+                    List.of("burnout-percepito", "coinvolgimento-lavoro", "recupero-dopo-lavoro", "stress-percepito", "conflitto-lavoro-famiglia", "equita-percepita-lavoro")),
             new TopicCluster(
                     "neurosviluppo-attenzione-e-linguaggio",
                     "Neurosviluppo, attenzione e linguaggio",
@@ -141,6 +141,9 @@ public class TopicClusterCatalogue {
     public List<String> findRelatedTestIds(String testId, int maximum) {
         if (maximum <= 0) {
             return List.of();
+        }
+        if ("equita-percepita-lavoro".equals(testId)) {
+            return List.of("coinvolgimento-lavoro", "stress-percepito", "burnout-percepito").stream().limit(maximum).toList();
         }
         if ("conflitto-lavoro-famiglia".equals(testId)) {
             return List.of("recupero-dopo-lavoro", "stress-percepito", "burnout-percepito").stream().limit(maximum).toList();
