@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("flessibilita-psicologica", List.of(
+                    new RecommendedReading(
+                            "La trappola della felicità. Come smettere di tormentarsi e iniziare a vivere",
+                            "Russ Harris",
+                            "Propone esempi di come rapportarsi a pensieri ed emozioni difficili e scegliere azioni coerenti con ciò che conta.",
+                            "Gli esercizi non costituiscono un percorso terapeutico individuale; il libro non garantisce esiti né interpreta il questionario di Spazio Test.",
+                            "https://www.amazon.it/-/en/trappola-felicit%C3%A0-smettere-tormentarsi-iniziare/dp/8859030323?dib=eyJ2IjoiMSJ9.n0AJWmpaPQTgcMgLaPOnoA.XtZ9gig9WzH_WXudsPWeBIr5tycUzg_Bff0UO5JwgXg&dib_tag=se&keywords=9788859030324&qid=1797775336&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=0c335a12cff3dd4012acde591017b411&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "ACT. Teoria e pratica dell'Acceptance and Commitment Therapy",
+                            "Steve C. Hayes, Kirk D. Strosahl, Kelly G. Wilson",
+                            "Approfondisce i sei processi dell'ACT, tra cui accettazione, defusione, attenzione al presente e azioni orientate ai valori.",
+                            "Manuale clinico destinato a lettori con preparazione specifica; non fornisce indicazioni terapeutiche individuali né valida il questionario originale dell'app.",
+                            "https://www.amazon.it/-/en/Teoria-pratica-dellAcceptance-Commitment-Therapy/dp/8860305942?dib=eyJ2IjoiMSJ9.QU5FCdzBoriX3U9VKanYCQ.W-iSZYhlevA5upo4y5l7g5TDUfwpeHmxadtmJFBaSyM&dib_tag=se&keywords=9788860305947&qid=1797775362&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=7a5f8812a936a61dc6388606c7402200&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("presenza-mentale", List.of(
                     new RecommendedReading(
                             "Meditare con la vita. Tutto quello che c'è da sapere sulla mindfulness",

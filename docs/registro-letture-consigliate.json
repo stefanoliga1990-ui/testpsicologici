@@ -4372,7 +4372,88 @@
         }
       ]
     },
-    { "topicId": "flessibilita-psicologica", "testId": "flessibilita-psicologica", "guideSlug": "flessibilita-psicologica", "title": "Flessibilità psicologica: vissuti difficili e azioni importanti", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "flessibilita-psicologica",
+      "testId": "flessibilita-psicologica",
+      "guideSlug": "flessibilita-psicologica",
+      "title": "Flessibilità psicologica: vissuti difficili e azioni importanti",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [
+        "Acceptance and Commitment Therapy (ACT)"
+      ],
+      "fallbackRationale": "I due volumi descrivono il modello ACT, con una guida per lettori generali e un manuale clinico. Il costrutto informativo del test riguarda vissuti difficili e azioni importanti nella quotidianità, senza richiedere un percorso terapeutico.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "La trappola della felicità",
+          "subtitle": "Come smettere di tormentarsi e iniziare a vivere",
+          "authors": [
+            "Russ Harris"
+          ],
+          "publisher": "Erickson",
+          "isbn13": "9788859030324",
+          "publicationYear": 2024,
+          "format": "brossura",
+          "editorialRole": "Guida divulgativa all'ACT con esempi ed esercizi per il pubblico generale, nuova edizione",
+          "audience": "Adulti interessati ai processi di accettazione e alle azioni orientate ai valori",
+          "description": "Propone esempi di come rapportarsi a pensieri ed emozioni difficili e scegliere azioni coerenti con ciò che conta.",
+          "limit": "Gli esercizi non costituiscono un percorso terapeutico individuale; il libro non garantisce esiti né interpreta il questionario di Spazio Test.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Erickson",
+              "url": "https://www.erickson.it/it/la-trappola-della-felicita"
+            },
+            {
+              "label": "Catalogo bibliotecario della nuova edizione a stampa",
+              "url": "https://opacnow.provincia.rovigo.it/it/now/collettivo/record/ROV0009230"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8859030323",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/trappola-felicit%C3%A0-smettere-tormentarsi-iniziare/dp/8859030323?dib=eyJ2IjoiMSJ9.n0AJWmpaPQTgcMgLaPOnoA.XtZ9gig9WzH_WXudsPWeBIr5tycUzg_Bff0UO5JwgXg&dib_tag=se&keywords=9788859030324&qid=1797775336&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=0c335a12cff3dd4012acde591017b411&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "ACT",
+          "subtitle": "Teoria e pratica dell'Acceptance and Commitment Therapy",
+          "authors": [
+            "Steve C. Hayes",
+            "Kirk D. Strosahl",
+            "Kelly G. Wilson"
+          ],
+          "publisher": "Raffaello Cortina Editore",
+          "isbn13": "9788860305947",
+          "publicationYear": 2013,
+          "format": "brossura",
+          "editorialRole": "Manuale clinico di riferimento dei fondatori dell'ACT, edizione italiana a cura di Cesare Maffei",
+          "audience": "Professionisti della salute mentale e studenti di psicologia",
+          "description": "Approfondisce i sei processi dell'ACT, tra cui accettazione, defusione, attenzione al presente e azioni orientate ai valori.",
+          "limit": "Manuale clinico destinato a lettori con preparazione specifica; non fornisce indicazioni terapeutiche individuali né valida il questionario originale dell'app.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Raffaello Cortina",
+              "url": "https://www.raffaellocortina.it/scheda-libro/steve-c-hayes-kirk-d-strosahl-wilson-kelly-g/act-9788860305947-1480.html"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8860305942",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Teoria-pratica-dellAcceptance-Commitment-Therapy/dp/8860305942?dib=eyJ2IjoiMSJ9.QU5FCdzBoriX3U9VKanYCQ.W-iSZYhlevA5upo4y5l7g5TDUfwpeHmxadtmJFBaSyM&dib_tag=se&keywords=9788860305947&qid=1797775362&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=7a5f8812a936a61dc6388606c7402200&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "supporto-sociale-percepito", "testId": "supporto-sociale-percepito", "guideSlug": "supporto-sociale-percepito", "title": "Supporto sociale percepito: ascolto, confronto e aiuto pratico", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "apprezzamento-corpo", "testId": "apprezzamento-corpo", "guideSlug": "apprezzamento-corpo", "title": "Apprezzamento del corpo: rispetto, cura ed esperienza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "motivazione-personale", "testId": "motivazione-personale", "guideSlug": "motivazione-personale", "title": "Motivazione personale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
