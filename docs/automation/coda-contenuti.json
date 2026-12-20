@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1187,18 +1187,18 @@
       "categoryHint": "Lavoro, studio e stress",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 4,
+        "itemCount": 16,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
         "notes": "Descrivere la prospettiva del lavoratore senza accertare violazioni o attribuire intenzioni. Fonte iniziale: studio italiano OJS, DOI 10.1108/IJOA-01-2017-1113."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-20T13:13:57+01:00",
+        "completedAt": "2026-12-20T13:13:57+01:00",
+        "commitHash": "6750ce85d02fd0fdec72fd5cdd0cbccb428b7c35",
         "blockReason": null
       }
     },
