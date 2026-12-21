@@ -4454,7 +4454,92 @@
         }
       ]
     },
-    { "topicId": "supporto-sociale-percepito", "testId": "supporto-sociale-percepito", "guideSlug": "supporto-sociale-percepito", "title": "Supporto sociale percepito: ascolto, confronto e aiuto pratico", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "supporto-sociale-percepito",
+      "testId": "supporto-sociale-percepito",
+      "guideSlug": "supporto-sociale-percepito",
+      "title": "Supporto sociale percepito: ascolto, confronto e aiuto pratico",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [
+        "Psicologia di comunità e reti sociali",
+        "Relazione di aiuto"
+      ],
+      "fallbackRationale": "Il manuale inquadra supporto sociale e reti; la guida pratica approfondisce ascolto e comunicazione dalla prospettiva di chi offre aiuto. Entrambi aiutano a comprendere aspetti del sostegno, del confronto e delle risorse relazionali esplorati nel test.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Manuale di psicologia di comunità",
+          "subtitle": "Teorie, metodi, esperienze per il benessere delle società contemporanee",
+          "authors": [
+            "Donata Francescato",
+            "Manuela Tomai"
+          ],
+          "publisher": "Carocci",
+          "isbn13": "9788829021376",
+          "publicationYear": 2023,
+          "format": "brossura",
+          "editorialRole": "Manuale universitario di psicologia di comunità",
+          "audience": "Studenti e professionisti interessati al sostegno sociale e alle reti",
+          "description": "Esamina il sostegno sociale e le reti di relazioni nel contesto della comunità, con implicazioni per il benessere e gli interventi.",
+          "limit": "Il manuale tratta anche altri temi e non permette di valutare il sostegno disponibile a una singola persona.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Carocci",
+              "url": "https://www.carocci.it/prodotto/manuale-di-psicologia-di-comunita"
+            },
+            {
+              "label": "Riferimento bibliografico edizione cartacea",
+              "url": "https://www.librinlinea.it/titolo/manuale-di-psicologia-di-comunit-teo/UBO4762090"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8829021377",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/psicologia-comunit%C3%A0-esperienze-benessere-contemporanee/dp/8829021377?crid=1F54VN2CR8M7V&dib=eyJ2IjoiMSJ9.MibkZbhuTCzOlVZUMcuwug.qN4KFJoHuFB6VoAWsBrOTWKuiSmHx0w6fBxrkYrZR3c&dib_tag=se&keywords=9788829021376&qid=1797861936&sprefix=9788829021376%2Caps%2C213&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=3aae841bb4b7d5162646bd4d12287f30&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "L'arte di aiutare (corso base)",
+          "subtitle": null,
+          "authors": [
+            "Robert R. Carkhuff"
+          ],
+          "publisher": "Erickson",
+          "isbn13": "9788879461085",
+          "publicationYear": 2013,
+          "format": "brossura",
+          "editorialRole": "Guida introduttiva alle abilità nella relazione di aiuto",
+          "audience": "Adulti, volontari, educatori e operatori sociosanitari",
+          "description": "Presenta abilità di ascolto e comunicazione utili per offrire sostegno e comprendere le esigenze di chi chiede aiuto.",
+          "limit": "Il testo riguarda soprattutto chi offre aiuto e non misura il sostegno percepito; le tecniche richiedono attenzione ai propri limiti.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Erickson",
+              "url": "https://www.erickson.it/it/l-arte-di-aiutare-corso-base"
+            },
+            {
+              "label": "Riferimento bibliografico edizione cartacea",
+              "url": "https://www.ibs.it/arte-di-aiutare-corso-base-libro-robert-carkhuff/e/9788879461085"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8879461087",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Larte-aiutare-corso-Robert-Carkhuff/dp/8879461087?crid=38FSV5FJ5X1BR&dib=eyJ2IjoiMSJ9.pvu8BW-_MrD5wrBCm2MCVA.JY4s1of32REPXN7wfri5EMmfATc8B2ie9hCDRFMjemQ&dib_tag=se&keywords=9788879461085&qid=1797861914&sprefix=9788829021376%2Caps%2C224&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=ef6358b2359fed4d330b8673fadb0253&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "apprezzamento-corpo", "testId": "apprezzamento-corpo", "guideSlug": "apprezzamento-corpo", "title": "Apprezzamento del corpo: rispetto, cura ed esperienza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "motivazione-personale", "testId": "motivazione-personale", "guideSlug": "motivazione-personale", "title": "Motivazione personale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "coinvolgimento-lavoro", "testId": "coinvolgimento-lavoro", "guideSlug": "coinvolgimento-lavoro", "title": "Coinvolgimento nel lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

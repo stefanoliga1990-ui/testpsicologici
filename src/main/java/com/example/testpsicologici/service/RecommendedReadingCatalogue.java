@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("supporto-sociale-percepito", List.of(
+                    new RecommendedReading(
+                            "Manuale di psicologia di comunità. Teorie, metodi, esperienze per il benessere delle società contemporanee",
+                            "Donata Francescato, Manuela Tomai",
+                            "Esamina il sostegno sociale e le reti di relazioni nel contesto della comunità, con implicazioni per il benessere e gli interventi.",
+                            "Il manuale tratta anche altri temi e non permette di valutare il sostegno disponibile a una singola persona.",
+                            "https://www.amazon.it/-/en/psicologia-comunit%C3%A0-esperienze-benessere-contemporanee/dp/8829021377?crid=1F54VN2CR8M7V&dib=eyJ2IjoiMSJ9.MibkZbhuTCzOlVZUMcuwug.qN4KFJoHuFB6VoAWsBrOTWKuiSmHx0w6fBxrkYrZR3c&dib_tag=se&keywords=9788829021376&qid=1797861936&sprefix=9788829021376%2Caps%2C213&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=3aae841bb4b7d5162646bd4d12287f30&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "L'arte di aiutare (corso base)",
+                            "Robert R. Carkhuff",
+                            "Presenta abilità di ascolto e comunicazione utili per offrire sostegno e comprendere le esigenze di chi chiede aiuto.",
+                            "Il testo riguarda soprattutto chi offre aiuto e non misura il sostegno percepito; le tecniche richiedono attenzione ai propri limiti.",
+                            "https://www.amazon.it/-/en/Larte-aiutare-corso-Robert-Carkhuff/dp/8879461087?crid=38FSV5FJ5X1BR&dib=eyJ2IjoiMSJ9.pvu8BW-_MrD5wrBCm2MCVA.JY4s1of32REPXN7wfri5EMmfATc8B2ie9hCDRFMjemQ&dib_tag=se&keywords=9788879461085&qid=1797861914&sprefix=9788829021376%2Caps%2C224&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=ef6358b2359fed4d330b8673fadb0253&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("flessibilita-psicologica", List.of(
                     new RecommendedReading(
                             "La trappola della felicità. Come smettere di tormentarsi e iniziare a vivere",
