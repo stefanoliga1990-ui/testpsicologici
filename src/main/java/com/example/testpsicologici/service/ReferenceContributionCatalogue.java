@@ -13,6 +13,10 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://www.clinicalneuropsychiatry.org/download/validation-of-the-italian-version-of-the-multidimensional-state-boredom-scale-msbs/", "Validazione italiana della MSBS su 690 studenti universitari, tra 18 e 50 anni. Sostiene lo studio distinto dei vissuti della noia di stato, senza validare questi item."),
+            entry("https://doi.org/10.1186/s12955-015-0252-2", "Studio psicometrico in 303 utenti delle cure primarie spagnole. Esamina la struttura a cinque fattori della MSBS; il campione e la misura differiscono da quelli dell'app."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/21903683/", "Sviluppo della MSBS con analisi su campioni indipendenti e confronti sperimentali. Distingue disinteresse, attenzione, percezione temporale e attivazione."),
+            entry("https://pubmed.ncbi.nlm.nih.gov/29963873/", "Modello teorico con riscontri empirici su attenzione e significato nell'esperienza di noia; considera richieste troppo basse o alte. Non permette inferenze causali sul singolo."),
             entry("https://doi.org/10.1108/IJOA-01-2017-1113", "Studio psicometrico della traduzione italiana: sostiene quattro dimensioni; anche il modello di secondo ordine ha ottenuto adattamento adeguato. Non valida le domande originali."),
             entry("https://doi.org/10.3390/ijerph19159739", "Studio trasversale su 218 operatori in un ospedale del Lazio; associazioni tra percezioni, stress e salute. Nessuna causalità o generalizzazione individuale."),
             entry("https://doi.org/10.1027/1015-5759.24.2.131", "Due studi sulla versione tedesca e sulle relazioni con percezioni dei supervisori e atteggiamenti dei lavoratori; non trasferiscono norme o punteggi italiani."),

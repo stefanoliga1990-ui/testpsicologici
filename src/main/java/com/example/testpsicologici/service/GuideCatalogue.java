@@ -6370,6 +6370,38 @@ public class GuideCatalogue {
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             ),
             new InformationGuide(
+                    "noia-attivita-quotidiane", "noia-attivita-quotidiane",
+                    "Noia nelle attività quotidiane",
+                    "Noia nelle attività quotidiane: interesse, attenzione e percezione del tempo",
+                    "Noia nelle attività quotidiane | Spazio Test",
+                    "Come riconoscere la noia situazionale e distinguere interesse, attenzione e vissuto del tempo.",
+                    "Durante un'attività può capitare di desiderare maggiore coinvolgimento e di sentire il tempo passare lentamente. La guida esplora queste esperienze e il ruolo delle situazioni in cui si presentano.",
+                    List.of(
+                            new GuideSection("In breve", "La noia come esperienza situazionale", List.of(
+                                    "La noia può emergere quando è difficile trovare coinvolgimento soddisfacente in ciò che si sta facendo. Si distingue dalla disposizione abituale ad annoiarsi, che riguarda una tendenza valutata in situazioni diverse.",
+                                    "La noia può accompagnarsi a disinteresse, difficoltà a mantenere l'attenzione e vissuti di tempo che sembra dilatarsi. Questi aspetti possono presentarsi in combinazioni differenti."), List.of()),
+                            new GuideSection("Le evidenze", "Come è stata studiata", List.of(
+                                    "Nel 2017 Craparo e colleghi hanno studiato la MSBS in 690 studenti universitari italiani di età compresa tra 18 e 50 anni. Lo studio sostiene la struttura della scala tradotta. Il campione studentesco limita la generalizzazione.",
+                                    "Alda e colleghi hanno studiato la MSBS in 303 utenti delle cure primarie in Spagna. La misura originale descrive cinque componenti, comprese due relative all'attivazione; il questionario di Spazio Test usa tre sole aree editoriali riferite a episodi recenti."), List.of()),
+                            new GuideSection("Contesti", "Attenzione, interesse e condizioni concrete", List.of(
+                                    "Il modello di Westgate e Wilson considera la relazione fra richieste di attenzione, risorse disponibili e significato dell'attività. Un compito può sembrare poco coinvolgente perché è troppo ripetitivo oppure troppo impegnativo; la situazione concreta conta.",
+                                    "La noia può presentarsi anche in attività che hanno valore per te. La frequenza riferita non esprime una capacità attentiva generale, né coincide con la presenza mentale, la motivazione o la perdita diffusa del piacere."), List.of()),
+                            new GuideSection("Il risultato", "Tre frequenze nelle ultime due settimane", List.of(
+                                    "Le dodici domande originali chiedono con quale frequenza hai riconosciuto aspetti della noia: disinteresse, difficoltà nel mantenere il filo e percezione del tempo. Non misurano lo stato nell'istante di compilazione.",
+                                    "Le barre e le fasce sono editoriali, il questionario non è validato e le aree restano separate. La frequenza dipende anche dalle occasioni in cui hai svolto attività o atteso; nessun risultato descrive quanto sei interessante o capace."), List.of()),
+                            new GuideSection("Supporto", "Osservare occasioni e bisogni", List.of(
+                                    "Può essere utile notare quali attività, momenti e condizioni accompagnano gli episodi e considerare se sono possibili pause, variazioni del compito o modi diversi di partecipare, nel rispetto dei vincoli della propria situazione.",
+                                    "Se l'interesse per attività prima piacevoli si riduce diffusamente, oppure le difficoltà persistono o limitano la vita quotidiana, puoi confrontarti con il medico o uno psicologo indipendentemente dal profilo. In caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale informativo e non validato. Descrive episodi riferiti nelle ultime due settimane.",
+                    "La guida collega le tre aree a situazioni quotidiane concrete e distingue l'esperienza riferita di noia da una tendenza stabile, considerando il margine di scelta e le occasioni di coinvolgimento.",
+                    List.of(
+                            new GuideReference("Validation of the Italian version of the Multidimensional State Boredom Scale (MSBS) — Craparo e colleghi (2017)", "https://www.clinicalneuropsychiatry.org/download/validation-of-the-italian-version-of-the-multidimensional-state-boredom-scale-msbs/", "Validazione italiana della MSBS su 690 studenti universitari, tra 18 e 50 anni. Sostiene lo studio distinto dei vissuti della noia di stato, senza validare questi item."),
+                            new GuideReference("Validation of the Spanish version of the Multidimensional State Boredom Scale (MSBS) — Alda e colleghi (2015)", "https://doi.org/10.1186/s12955-015-0252-2", "Studio psicometrico in 303 utenti delle cure primarie spagnole. Esamina la struttura a cinque fattori della MSBS; il campione e la misura differiscono da quelli dell'app."),
+                            new GuideReference("Development and validation of the multidimensional state boredom scale — Fahlman e colleghi (2013)", "https://pubmed.ncbi.nlm.nih.gov/21903683/", "Sviluppo della MSBS con analisi su campioni indipendenti e confronti sperimentali. Distingue disinteresse, attenzione, percezione temporale e attivazione."),
+                            new GuideReference("Boring thoughts and bored minds: The MAC model of boredom and cognitive engagement — Westgate e Wilson (2018)", "https://pubmed.ncbi.nlm.nih.gov/29963873/", "Modello teorico con riscontri empirici su attenzione e significato nell'esperienza di noia; considera richieste troppo basse o alte. Non permette inferenze causali sul singolo."))
+            ),
+            new InformationGuide(
                     "equita-percepita-lavoro", "equita-percepita-lavoro",
                     "Equità percepita al lavoro",
                     "Equità percepita al lavoro: giustizia organizzativa, decisioni e rispetto",

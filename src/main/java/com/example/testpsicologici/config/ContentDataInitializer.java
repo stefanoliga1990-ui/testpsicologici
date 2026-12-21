@@ -120,6 +120,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedEmotionalSocialLonelinessInformationTest();
         seedWorkFamilyConflictInformationTest();
         seedPerceivedWorkJusticeInformationTest();
+        seedDailyBoredomInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -6388,7 +6389,72 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito spesso comunicazioni pertinenti e comprensibili. Nota quali modalità ti hanno consentito di orientarti nel lavoro.");
     }
 
+    private void seedDailyBoredomInformationTest() {
+        String id = "noia-attivita-quotidiane";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+        saveTest(new TestDefinitionEntity(id,
+                "Noia nelle attività quotidiane: quando faccio fatica a coinvolgermi?",
+                "Auto-osservazione informativa",
+                "Esplora la frequenza riferita di disinteresse, difficoltà di attenzione ed esperienza del tempo durante la noia.",
+                "5 min · 12 domande",
+                "Questionario originale, informativo e non validato per adulti sulle ultime due settimane. Pensa alle attività quotidiane e alle eventuali occasioni in cui ti sei annoiato/a; se non hai vissuto una delle esperienze, scegli Mai. Il risultato riguarda i vissuti recenti e le occasioni in cui si sono presentati.",
+                version, false, "Frequenza riferita della noia", "Frequenza riferita nell'area", true, 75)
+                .withSeo("Noia nelle attività quotidiane: test informativo | Spazio Test",
+                        "12 domande originali su disinteresse, attenzione e tempo nella noia quotidiana. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime due settimane, con quale frequenza ti è capitato quanto segue?")
+                .withAnswerScale("FREQUENCY"));
+        saveArea(id, "disinteresse", "Disinteresse e coinvolgimento", 1);
+        saveArea(id, "attenzione", "Tenuta dell'attenzione nella noia", 2);
+        saveArea(id, "tempo", "Il tempo durante la noia", 3);
+        saveQuestions(id, List.of(
+                q("disinteresse", "Ho provato noia mentre svolgevo un'attività che avrei voluto trovare interessante."),
+                q("attenzione", "Durante un'attività noiosa la mia attenzione si è spostata su altro."),
+                q("tempo", "Durante un'attività noiosa i minuti mi sono sembrati particolarmente lunghi."),
+                q("disinteresse", "Durante un'attività noiosa ho desiderato occuparmi di qualcosa di diverso."),
+                q("attenzione", "Ho faticato a seguire i passaggi di una mansione che mi annoiava."),
+                q("tempo", "Quando mi sono annoiato/a ho controllato quanto tempo mancava alla fine dell'attività."),
+                q("disinteresse", "Ho vissuto con disinteresse una parte delle mie occupazioni quotidiane."),
+                q("attenzione", "Mentre mi annoiavo ho perso il filo di ciò che stavo facendo."),
+                q("tempo", "Ho vissuto un'attesa noiosa come più lunga di quanto mi aspettassi."),
+                q("disinteresse", "Ho avuto la sensazione che un'attività noiosa mi offrisse poco da scoprire."),
+                q("attenzione", "Ho fatto fatica a riportare l'attenzione su un'attività che trovavo noiosa."),
+                q("tempo", "Durante un'attività che mi annoiava ho desiderato che il tempo passasse più in fretta.")));
+        String limits = "Il questionario originale non è validato. Le fasce sono editoriali e si riferiscono agli episodi ricordati, senza valutare motivazione generale, attenzione, umore o valore personale. Se la perdita di interesse si estende alle attività che prima ti davano piacere, oppure le difficoltà sono persistenti o limitano la vita quotidiana, puoi parlarne con il medico o uno psicologo indipendentemente dal profilo. In caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le esperienze di noia sono poco riferite",
+                "Nelle ultime due settimane hai riferito raramente le esperienze di disinteresse, attenzione e tempo osservate dal questionario. Puoi comunque aver vissuto singoli momenti di noia o desiderato cambiare qualche attività.",
+                "Osserva in quali situazioni hai avuto modo di occuparti di attività che ti interessavano. La frequenza contenuta può anche riflettere la possibilità di scegliere o variare le occupazioni. " + limits);
+        saveGlobal(id, "MIXED", "Le esperienze di noia variano tra le aree",
+                "Almeno un'area raccoglie risposte nella fascia intermedia e nessuna raggiunge la fascia editoriale più alta. La difficoltà di coinvolgimento può essersi presentata in modi diversi a seconda dell'attività o del momento.",
+                "Puoi ripensare alle situazioni in cui hai desiderato dedicarti ad altro e ai contesti in cui sei riuscito a coinvolgerti. Piccole differenze tra barre non autorizzano a individuare la causa della noia. " + limits);
+        saveGlobal(id, "FOCUSED", "Le esperienze di noia emergono soprattutto in un'area",
+                "Una delle tre aree raccoglie risposte frequenti e le altre rimangono in fasce più contenute. Il risultato indica un aspetto della noia che hai riconosciuto più spesso nelle situazioni esplorate.",
+                "Osserva se l'area emergente riguarda soprattutto le occasioni di interesse, il filo dell'attività o l'esperienza del tempo. Puoi considerare quali condizioni erano presenti e quale cambiamento sarebbe alla tua portata. " + limits);
+        saveGlobal(id, "BROAD", "Le esperienze di noia emergono in più aree",
+                "Nelle ultime due settimane almeno due aree raccolgono risposte nella fascia editoriale più alta. Hai riferito frequentemente diversi aspetti della noia durante le attività quotidiane, con possibili variazioni tra situazioni.",
+                "Considera se gli episodi si ripetono in un contesto specifico o in attività differenti e quanto incidono sulla quotidianità. Orari, opportunità accessibili, richieste troppo ripetitive o troppo impegnative e stanchezza possono accompagnare questi vissuti. " + limits);
+        saveAreaInsights(id, "disinteresse",
+                "Hai riferito poche situazioni di disinteresse legate alla noia. Possono comunque esserci attività che vorresti rendere più coinvolgenti.",
+                "In alcuni momenti hai riferito disinteresse durante le occupazioni quotidiane. Osserva i compiti e le possibilità di scelta in quelle situazioni.",
+                "Hai riferito frequentemente disinteresse in attività noiose. Può essere utile riconoscere quali attività desideri e quali esigenze sono difficili da soddisfare nel contesto.");
+        saveAreaInsights(id, "attenzione",
+                "Hai riferito poche difficoltà a mantenere il filo durante attività noiose. Questo risultato riguarda le risposte riferite a quel contesto.",
+                "In alcuni episodi di noia hai sperimentato difficoltà a mantenere l'attenzione. Puoi osservare il ruolo delle richieste dell'attività e delle pause.",
+                "Hai riferito spesso difficoltà a mantenere o riportare l'attenzione durante attività noiose. Il risultato non valuta la capacità attentiva generale.");
+        saveAreaInsights(id, "tempo",
+                "Hai riferito poche esperienze di tempo dilatato o attesa della fine durante le attività noiose.",
+                "Hai riferito in alcuni episodi un tempo che sembrava scorrere lentamente. Puoi osservare se ciò varia con le attività e le occasioni di attesa.",
+                "Hai riferito spesso esperienze di tempo che sembra lungo o desiderio che l'attività finisca. Considera le condizioni dei momenti in cui ti sei annoiato/a.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("noia-attivita-quotidiane", List.of(
+                ref("Validation of the Italian version of the Multidimensional State Boredom Scale (MSBS) — Craparo e colleghi (2017)", "https://www.clinicalneuropsychiatry.org/download/validation-of-the-italian-version-of-the-multidimensional-state-boredom-scale-msbs/"),
+                ref("Validation of the Spanish version of the Multidimensional State Boredom Scale (MSBS) — Alda e colleghi (2015)", "https://doi.org/10.1186/s12955-015-0252-2"),
+                ref("Development and validation of the multidimensional state boredom scale — Fahlman e colleghi (2013)", "https://pubmed.ncbi.nlm.nih.gov/21903683/"),
+                ref("Boring thoughts and bored minds: The MAC model of boredom and cognitive engagement — Westgate e Wilson (2018)", "https://pubmed.ncbi.nlm.nih.gov/29963873/")));
+
         syncReferences("equita-percepita-lavoro", List.of(
                 ref("Psychometric properties of the Italian version of Colquitt’s Organizational Justice Scale (OJS) — Spagnoli e colleghi (2017)", "https://doi.org/10.1108/IJOA-01-2017-1113"),
                 ref("Organizational Justice and Health: A Survey in Hospital Workers — Magnavita e colleghi (2022)", "https://doi.org/10.3390/ijerph19159739"),

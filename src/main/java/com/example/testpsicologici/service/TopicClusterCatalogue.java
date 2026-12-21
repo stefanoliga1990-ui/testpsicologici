@@ -110,7 +110,8 @@ public class TopicClusterCatalogue {
                             "sonno-riposo",
                             "rapporto-rabbia",
                             "carico-caregiver-familiare",
-                            "solitudine-emotiva-sociale"
+                            "solitudine-emotiva-sociale",
+                            "noia-attivita-quotidiane"
                     )),
             new TopicCluster(
                     "lavoro-studio-e-stress",
@@ -141,6 +142,9 @@ public class TopicClusterCatalogue {
     public List<String> findRelatedTestIds(String testId, int maximum) {
         if (maximum <= 0) {
             return List.of();
+        }
+        if ("noia-attivita-quotidiane".equals(testId)) {
+            return List.of("esperienze-flow", "curiosita-esplorazione", "soddisfazione-vita").stream().limit(maximum).toList();
         }
         if ("equita-percepita-lavoro".equals(testId)) {
             return List.of("coinvolgimento-lavoro", "stress-percepito", "burnout-percepito").stream().limit(maximum).toList();
