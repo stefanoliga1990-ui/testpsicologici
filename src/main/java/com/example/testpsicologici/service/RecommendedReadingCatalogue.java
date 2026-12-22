@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("apprezzamento-corpo", List.of(
+                    new RecommendedReading(
+                            "Stare bene con se stessi e con il proprio corpo. Ritrovarsi con l'Acceptance and Commitment Therapy",
+                            "Emily K. Sandoz, Troy DuFrene",
+                            "Propone riflessioni ed esercizi per riconoscere giudizi sul corpo, prestare attenzione alle sensazioni e orientare le proprie scelte.",
+                            "Gli esercizi non costituiscono un trattamento individuale; in presenza di sofferenza significativa può essere utile un confronto professionale.",
+                            "https://www.amazon.it/-/en/Ritrovarsi-lAcceptance-Commitment-Therapy-download/dp/8891788430?crid=2L2OOEAVAJ6RR&dib=eyJ2IjoiMSJ9.VHAyjabnvjud7LNvswAr8A.vr3DaY4jwK-T38Af7UmgIYzNIrKQ2wGG8xik55QAwFc&dib_tag=se&keywords=9788891788436&qid=1797947928&sprefix=9788891788436%2Caps%2C246&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=90ab898a64eb2d772a42eea405fa251b&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Quaderno di esercizi per migliorare la propria immagine corporea",
+                            "Elena Lazzeri, Beatrice Aisa",
+                            "Affronta gli standard estetici, le critiche rivolte al corpo, le emozioni e la cura di sé attraverso attività guidate.",
+                            "Il quaderno non misura l’apprezzamento corporeo né garantisce miglioramenti; gli esercizi vanno adattati alle proprie esigenze.",
+                            "https://www.amazon.it/-/en/Quaderno-esercizi-migliorare-immagine-corporea/dp/8859046815?crid=239WRDR7J4SRJ&dib=eyJ2IjoiMSJ9.7wmqpKZM4bJq6XVD3lNXsg.rFUQkSzQhC52GHsZqCBAj0qk_5hq0dO_iBrdqOl1MoQ&dib_tag=se&keywords=9788859046813&qid=1797947906&sprefix=9788859046813%2Caps%2C373&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=44c5991ba43ac0b06f241cb86888bd9e&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("supporto-sociale-percepito", List.of(
                     new RecommendedReading(
                             "Manuale di psicologia di comunità. Teorie, metodi, esperienze per il benessere delle società contemporanee",

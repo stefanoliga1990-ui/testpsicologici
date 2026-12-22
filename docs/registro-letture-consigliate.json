@@ -4540,7 +4540,93 @@
         }
       ]
     },
-    { "topicId": "apprezzamento-corpo", "testId": "apprezzamento-corpo", "guideSlug": "apprezzamento-corpo", "title": "Apprezzamento del corpo: rispetto, cura ed esperienza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "apprezzamento-corpo",
+      "testId": "apprezzamento-corpo",
+      "guideSlug": "apprezzamento-corpo",
+      "title": "Apprezzamento del corpo: rispetto, cura ed esperienza",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [
+        "Immagine corporea e accettazione del corpo"
+      ],
+      "fallbackRationale": "Entrambi i testi affrontano il rapporto con il corpo, i giudizi estetici e forme di cura e accettazione. L’apprezzamento corporeo è una componente specifica di questi temi più ampi.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Stare bene con se stessi e con il proprio corpo",
+          "subtitle": "Ritrovarsi con l'Acceptance and Commitment Therapy",
+          "authors": [
+            "Emily K. Sandoz",
+            "Troy DuFrene"
+          ],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788891788436",
+          "publicationYear": 2019,
+          "format": "brossura",
+          "editorialRole": "Guida di auto-aiuto basata sull’ACT; edizione italiana a cura di Elena Campanini, prima edizione 2019, ristampa 2023 secondo editore",
+          "audience": "Adulti interessati al rapporto con il proprio corpo",
+          "description": "Propone riflessioni ed esercizi per riconoscere giudizi sul corpo, prestare attenzione alle sensazioni e orientare le proprie scelte.",
+          "limit": "Gli esercizi non costituiscono un trattamento individuale; in presenza di sofferenza significativa può essere utile un confronto professionale.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale FrancoAngeli",
+              "url": "https://www.francoangeli.it/Libro/Stare-bene-con-se-stessi-e-con-il-proprio-corpo?Id=25851"
+            },
+            {
+              "label": "Riferimento bibliografico edizione cartacea",
+              "url": "https://opac.bibliotecabraidense.org/opac_braidense/opaclib?db=solr_braidense&do_cmd=search_show_cmd&fname=none&format=unimarc&from=7&nentries=1&resultForward=opac%2Fbraidense%2Ffull_simili.jsp&rpnlabel=+Soggetti+%3D+Autostima+&rpnquery=%40attrset+bib-1++%40attr+1%3D21+%40attr+4%3D1+%22Autostima%22&searchForm=opac%2Fbraidense%2Ferror.jsp&select_db=solr_braidense&simili_id=MIL0979242&totalResult=252"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8891788430",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Ritrovarsi-lAcceptance-Commitment-Therapy-download/dp/8891788430?crid=2L2OOEAVAJ6RR&dib=eyJ2IjoiMSJ9.VHAyjabnvjud7LNvswAr8A.vr3DaY4jwK-T38Af7UmgIYzNIrKQ2wGG8xik55QAwFc&dib_tag=se&keywords=9788891788436&qid=1797947928&sprefix=9788891788436%2Caps%2C246&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=90ab898a64eb2d772a42eea405fa251b&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED",
+            "editionNote": "Amazon riporta 14 aprile 2026; anno bibliografico 2019 e ristampa 2023 secondo editore. ISBN cartaceo coincidente."
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Quaderno di esercizi per migliorare la propria immagine corporea",
+          "subtitle": null,
+          "authors": [
+            "Elena Lazzeri",
+            "Beatrice Aisa"
+          ],
+          "publisher": "Erickson",
+          "isbn13": "9788859046813",
+          "publicationYear": 2026,
+          "format": "brossura",
+          "editorialRole": "Quaderno operativo di auto-aiuto ispirato alla terapia cognitivo-comportamentale",
+          "audience": "Adolescenti e adulti, anche con il supporto di professionisti",
+          "description": "Affronta gli standard estetici, le critiche rivolte al corpo, le emozioni e la cura di sé attraverso attività guidate.",
+          "limit": "Il quaderno non misura l’apprezzamento corporeo né garantisce miglioramenti; gli esercizi vanno adattati alle proprie esigenze.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Erickson",
+              "url": "https://www.erickson.it/it/quaderno-di-esercizi-per-migliorare-la-propria-immagine-corporea"
+            },
+            {
+              "label": "Riferimento bibliografico edizione cartacea",
+              "url": "https://www.ibs.it/quaderno-di-esercizi-per-migliorare-libro-elena-lazzeri-beatrice-aisa/e/9788859046813"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8859046815",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Quaderno-esercizi-migliorare-immagine-corporea/dp/8859046815?crid=239WRDR7J4SRJ&dib=eyJ2IjoiMSJ9.7wmqpKZM4bJq6XVD3lNXsg.rFUQkSzQhC52GHsZqCBAj0qk_5hq0dO_iBrdqOl1MoQ&dib_tag=se&keywords=9788859046813&qid=1797947906&sprefix=9788859046813%2Caps%2C373&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=44c5991ba43ac0b06f241cb86888bd9e&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "motivazione-personale", "testId": "motivazione-personale", "guideSlug": "motivazione-personale", "title": "Motivazione personale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "coinvolgimento-lavoro", "testId": "coinvolgimento-lavoro", "guideSlug": "coinvolgimento-lavoro", "title": "Coinvolgimento nel lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "recupero-dopo-lavoro", "testId": "recupero-dopo-lavoro", "guideSlug": "recupero-dopo-lavoro", "title": "Recupero dopo il lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
