@@ -13,6 +13,12 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://pubmed.ncbi.nlm.nih.gov/12244292/", "Studio psicometrico in 113 pazienti italiani con dolore cronico non oncologico. Distingue intensità e interferenze; le aree e i punteggi originali non sono trasferiti."),
+            entry("https://www.salute.gov.it/new/it/tema/cure-palliative-e-terapia-del-dolore/la-rete-di-terapia-del-dolore/", "Informazioni istituzionali italiane sull'accesso alla rete tramite il medico di medicina generale e sulla continuità assistenziale."),
+            entry("https://doi.org/10.1371/journal.pone.0134094", "Studio su 1085 pazienti olandesi con dolore cronico. Calibra un'altra misura dell'interferenza con supporto per unidimensionalità; nessuna norma o soglia trasferita."),
+            entry("https://pmc.ncbi.nlm.nih.gov/articles/PMC2916053/", "Sviluppo di una misura dell'interferenza che comprende attività fisiche, mentali e sociali; non attribuisce validità agli item originali dell'app."),
+            entry("https://www.nice.org.uk/guidance/ng193/chapter/Recommendations", "Linea guida per valutazione centrata sulla persona, impatto sulle attività e rivalutazione delle variazioni dei sintomi. Le indicazioni terapeutiche richiedono valutazione clinica."),
+            entry("https://www.iasp-pain.org/advocacy/definitions-of-chronic-pain-syndromes/", "Definizioni di dolore persistente o ricorrente oltre tre mesi e distinzione delle condizioni croniche; non autorizzano classificazione tramite autorisposte."),
             entry("https://www.clinicalneuropsychiatry.org/download/validation-of-the-italian-version-of-the-multidimensional-state-boredom-scale-msbs/", "Validazione italiana della MSBS su 690 studenti universitari, tra 18 e 50 anni. Sostiene lo studio distinto dei vissuti della noia di stato, senza validare questi item."),
             entry("https://doi.org/10.1186/s12955-015-0252-2", "Studio psicometrico in 303 utenti delle cure primarie spagnole. Esamina la struttura a cinque fattori della MSBS; il campione e la misura differiscono da quelli dell'app."),
             entry("https://pubmed.ncbi.nlm.nih.gov/21903683/", "Sviluppo della MSBS con analisi su campioni indipendenti e confronti sperimentali. Distingue disinteresse, attenzione, percezione temporale e attivazione."),

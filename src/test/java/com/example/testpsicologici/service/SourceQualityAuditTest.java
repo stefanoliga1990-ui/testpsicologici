@@ -82,6 +82,7 @@ class SourceQualityAuditTest {
             Map.entry("motivazione-personale", "ijerph19041937"),
             Map.entry("coinvolgimento-lavoro", "1015-5759/a000020"),
             Map.entry("recupero-dopo-lavoro", "CDI-01-2015-0011"),
+            Map.entry("dolore-persistente-interferenza", "12244292"),
             Map.entry("noia-attivita-quotidiane", "clinicalneuropsychiatry.org/download/validation-of-the-italian-version-of-the-multidimensional-state-boredom-scale-msbs/"),
             Map.entry("equita-percepita-lavoro", "IJOA-01-2017-1113"),
             Map.entry("conflitto-lavoro-famiglia", "2158244019861495"),
@@ -102,7 +103,7 @@ class SourceQualityAuditTest {
 
     @Test
     void everyQuestionnaireHasTraceableSourcesAndDocumentedContextualEvidence() {
-        assertThat(testCatalogue.findAll()).hasSize(75).allSatisfy(test -> {
+        assertThat(testCatalogue.findAll()).hasSize(76).allSatisfy(test -> {
             assertThat(test.references()).hasSizeGreaterThanOrEqualTo(3);
             assertThat(test.references()).extracting(TestReference::url)
                     .allMatch(url -> url.startsWith("https://"))
@@ -116,7 +117,7 @@ class SourceQualityAuditTest {
 
     @Test
     void everyGuideHasTraceableSpecificSourcesAndNoThirdPartyScientificCopies() {
-        assertThat(guideCatalogue.findAll()).hasSize(95).allSatisfy(guide -> {
+        assertThat(guideCatalogue.findAll()).hasSize(96).allSatisfy(guide -> {
             assertThat(guide.references()).hasSizeGreaterThanOrEqualTo(3);
             assertThat(guide.references()).extracting(GuideReference::url)
                     .allMatch(url -> url.startsWith("https://"))

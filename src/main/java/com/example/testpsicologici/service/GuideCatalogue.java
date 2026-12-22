@@ -6370,6 +6370,40 @@ public class GuideCatalogue {
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             ),
             new InformationGuide(
+                    "dolore-persistente-interferenza", "dolore-persistente-interferenza",
+                    "Dolore persistente",
+                    "Dolore persistente: interferenza nella vita quotidiana, partecipazione e supporto",
+                    "Dolore persistente: interferenza quotidiana | Spazio Test",
+                    "Come esplorare le limitazioni riferite nelle attività quotidiane e nella partecipazione sociale con dolore persistente.",
+                    "Vivere con un dolore che persiste o ricorre può comportare cambiamenti nelle attività e nelle relazioni. La guida considera le esperienze riferite, le esigenze di supporto e la valutazione sanitaria.",
+                    List.of(
+                            new GuideSection("In breve", "Interferenza e intensità del dolore", List.of(
+                                    "Le definizioni IASP descrivono come cronico il dolore che persiste o ricorre per oltre tre mesi. Esistono diverse condizioni di dolore cronico, che richiedono un inquadramento sanitario.",
+                                    "L'interferenza riguarda le limitazioni vissute nelle attività e nella partecipazione. Persone con un'intensità di dolore simile possono riferire esperienze differenti. Le limitazioni e il dolore meritano ascolto indipendentemente da un punteggio."), List.of()),
+                            new GuideSection("Le evidenze", "Come si studia l'impatto del dolore", List.of(
+                                    "Lo studio di Bonezzi e colleghi del 2002 ha esaminato la versione italiana del BPI in 113 pazienti con dolore cronico non oncologico, distinguendo intensità e interferenze. Una ricerca dei Paesi Bassi del 2015 ha esaminato l'interferenza con la misura PROMIS-PI in 1085 pazienti.",
+                                    "Il lavoro di Amtmann e colleghi considera anche attività fisiche, mentali e sociali. Gli strumenti citati hanno strutture e finalità proprie. Le due aree del questionario originale sono lenti editoriali e non sottoscale validate."), List.of()),
+                            new GuideSection("Contesti", "Attività, relazioni e condizioni materiali", List.of(
+                                    "Dolore, accessibilità degli ambienti, risorse, sostegno e occasioni di partecipazione possono accompagnare esperienze diverse. Un adattamento come una pausa o la richiesta di aiuto può essere utile e non rappresenta una colpa.",
+                                    "La valutazione centrata sulla persona raccomandata da NICE considera gli effetti del dolore sulla vita e i bisogni individuali. Il dolore è un'esperienza reale e la presenza di fattori psicologici non permette di attribuirgli automaticamente una causa."), List.of()),
+                            new GuideSection("Il risultato", "Due frequenze riferite negli ultimi sette giorni", List.of(
+                                    "Il questionario originale si rivolge ad adulti con dolore persistente o ricorrente da oltre tre mesi. Le dieci domande descrivono esperienze di interferenza pratica e sociale nell'ultima settimana.",
+                                    "Le fasce e le barre sono editoriali, senza un totale. Il questionario non è validato e non misura intensità clinica, diagnosi o invalidità. Poche occasioni di partecipazione possono ridurre il significato della frequenza."), List.of()),
+                            new GuideSection("Supporto", "Cercare una valutazione adeguata", List.of(
+                                    "Parlane con il medico di medicina generale, che può valutare il dolore e indirizzarti, quando appropriato, alla rete di terapia del dolore descritta dal Ministero della Salute. Può essere utile portare esempi di limitazioni e risorse che hai osservato.",
+                                    "Se il dolore è nuovo, cambia o peggiora, richiedi una valutazione sanitaria; il risultato non indirizza modifiche dei trattamenti. In caso di emergenza sanitaria in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale informativo e non validato. Esplora la frequenza di interferenze riferite negli ultimi sette giorni.",
+                    "La guida collega le due aree alle attività e ai contesti di vita, riconoscendo il ruolo degli adattamenti e offrendo indicazioni per il confronto con i servizi sanitari italiani.",
+                    List.of(
+                            new GuideReference("Validazione della versione italiana del Brief Pain Inventory nei pazienti con dolore cronico — Bonezzi e colleghi (2002)", "https://pubmed.ncbi.nlm.nih.gov/12244292/", "Studio psicometrico in 113 pazienti italiani con dolore cronico non oncologico. Distingue intensità e interferenze; le aree e i punteggi originali non sono trasferiti."),
+                            new GuideReference("La rete di terapia del dolore — Ministero della Salute", "https://www.salute.gov.it/new/it/tema/cure-palliative-e-terapia-del-dolore/la-rete-di-terapia-del-dolore/", "Informazioni istituzionali italiane sull'accesso alla rete tramite il medico di medicina generale e sulla continuità assistenziale."),
+                            new GuideReference("Calibration and Validation of the Dutch-Flemish PROMIS Pain Interference Item Bank in Patients with Chronic Pain — Crins e colleghi (2015)", "https://doi.org/10.1371/journal.pone.0134094", "Studio su 1085 pazienti olandesi con dolore cronico. Calibra un'altra misura dell'interferenza con supporto per unidimensionalità; nessuna norma o soglia trasferita."),
+                            new GuideReference("Development of a PROMIS item bank to measure pain interference — Amtmann e colleghi (2010)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2916053/", "Sviluppo di una misura dell'interferenza che comprende attività fisiche, mentali e sociali; non attribuisce validità agli item originali dell'app."),
+                            new GuideReference("Chronic pain (primary and secondary) in over 16s — NICE NG193 (2021)", "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations", "Linea guida per valutazione centrata sulla persona, impatto sulle attività e rivalutazione delle variazioni dei sintomi. Le indicazioni terapeutiche richiedono valutazione clinica."),
+                            new GuideReference("Definitions of Chronic Pain Syndromes — IASP", "https://www.iasp-pain.org/advocacy/definitions-of-chronic-pain-syndromes/", "Definizioni di dolore persistente o ricorrente oltre tre mesi e distinzione delle condizioni croniche; non autorizzano classificazione tramite autorisposte."))
+            ),
+            new InformationGuide(
                     "noia-attivita-quotidiane", "noia-attivita-quotidiane",
                     "Noia nelle attività quotidiane",
                     "Noia nelle attività quotidiane: interesse, attenzione e percezione del tempo",

@@ -121,6 +121,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedWorkFamilyConflictInformationTest();
         seedPerceivedWorkJusticeInformationTest();
         seedDailyBoredomInformationTest();
+        seedPersistentPainInterferenceInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -6448,7 +6449,67 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito spesso esperienze di tempo che sembra lungo o desiderio che l'attività finisca. Considera le condizioni dei momenti in cui ti sei annoiato/a.");
     }
 
+    private void seedPersistentPainInterferenceInformationTest() {
+        String id = "dolore-persistente-interferenza";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+        saveTest(new TestDefinitionEntity(id,
+                "Dolore persistente: quanto interferisce con la mia vita quotidiana?",
+                "Auto-osservazione informativa",
+                "Esplora la frequenza delle limitazioni riferite nelle attività quotidiane e nella partecipazione sociale.",
+                "4 min · 10 domande",
+                "Questionario originale, informativo e non validato per adulti con dolore fisico persistente o ricorrente da oltre tre mesi. Pensa agli ultimi sette giorni e alle attività per cui hai sperimentato un'interferenza; se l'episodio non è avvenuto, scegli Mai. Il risultato riguarda le limitazioni riferite e puoi parlarne con il medico indipendentemente dalle risposte.",
+                version, false, "Interferenze del dolore riferite", "Frequenza riferita nell'area", true, 76)
+                .withSeo("Dolore persistente: test informativo sull'interferenza | Spazio Test",
+                        "10 domande originali sull'interferenza nelle attività quotidiane e nella partecipazione. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando agli ultimi sette giorni, con quale frequenza ti è capitato quanto segue?")
+                .withAnswerScale("FREQUENCY"));
+        saveArea(id, "attivita", "Attività e impegni quotidiani", 1);
+        saveArea(id, "partecipazione", "Relazioni e partecipazione", 2);
+        saveQuestions(id, List.of(
+                q("attivita", "Ho dovuto interrompere un'attività quotidiana per il dolore."),
+                q("partecipazione", "Ho rinunciato a un incontro a cui desideravo partecipare per il dolore."),
+                q("attivita", "Ho impiegato più tempo del previsto in una faccenda quotidiana per il dolore."),
+                q("partecipazione", "Ho interrotto un momento di svago condiviso a causa del dolore."),
+                q("attivita", "Ho rimandato un'attività di cura personale per il dolore."),
+                q("partecipazione", "Ho modificato un programma con altre persone per il dolore."),
+                q("attivita", "Ho dovuto ridurre la durata di un impegno quotidiano per il dolore."),
+                q("partecipazione", "Ho avuto difficoltà a seguire una conversazione per il dolore."),
+                q("attivita", "Ho avuto bisogno di aiuto per completare un compito quotidiano a causa del dolore."),
+                q("partecipazione", "Ho dovuto limitare il mio contributo a un'attività di gruppo per il dolore.")));
+        String limits = "Il questionario originale non è validato e le fasce sono editoriali. Le risposte descrivono interferenze riferite, senza misurare intensità, causa o gravità clinica. Se hai dolore persistente o sintomi nuovi o cambiati, parlane con il medico indipendentemente dal risultato: può aiutarti a valutare eventuali percorsi nella rete di terapia del dolore. In caso di emergenza sanitaria in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le interferenze del dolore nella vita quotidiana sono poco riferite",
+                "Negli ultimi sette giorni hai riferito raramente le limitazioni pratiche e sociali esplorate dalle due aree. Possono comunque esserci episodi dolorosi o attività particolari per cui desideri supporto.",
+                "Considera quali condizioni, adattamenti e aiuti ti hanno consentito di svolgere attività importanti. La frequenza contenuta può anche riflettere poche occasioni di partecipazione, e non diminuisce la legittimità del dolore. " + limits);
+        saveGlobal(id, "MIXED", "Le interferenze del dolore nella vita quotidiana variano tra le aree",
+                "Almeno una delle due aree raccoglie risposte nella fascia intermedia e nessuna raggiunge quella più alta. Le limitazioni riferite possono essere diverse a seconda dell'impegno o delle condizioni in cui hai svolto le attività.",
+                "Puoi ripensare alle attività per cui hai avuto bisogno di più tempo, di una pausa o di sostegno. Piccole differenze tra barre non stabiliscono quale difficoltà sia più importante per te. " + limits);
+        saveGlobal(id, "FOCUSED", "Le interferenze del dolore nella vita quotidiana emergono soprattutto in un'area",
+                "Una delle due aree raggiunge la fascia editoriale più alta e l'altra rimane in una fascia più contenuta. Le risposte indicano un ambito della vita in cui hai riferito limitazioni più frequentemente.",
+                "Osserva se emergono attività pratiche oppure relazioni e partecipazione. Può essere utile individuare un bisogno concreto da discutere con chi ti assiste, tenendo conto delle possibilità e delle condizioni di accessibilità. " + limits);
+        saveGlobal(id, "BROAD", "Le interferenze del dolore nella vita quotidiana emergono in entrambe le aree",
+                "Negli ultimi sette giorni hai riferito frequentemente limitazioni nelle attività quotidiane e nella partecipazione sociale. Le due aree raggiungono la fascia editoriale più alta, descrivendo esperienze distinte.",
+                "Considera quanto a lungo le limitazioni persistono e quali occasioni importanti ne risentono. Può essere utile condividere con il medico esempi concreti dei tuoi bisogni, incluse le risorse e gli adattamenti che utilizzi già. " + limits);
+        saveAreaInsights(id, "attivita",
+                "Hai riferito poche limitazioni nelle attività esplorate. Possono esserci bisogni specifici anche quando riesci a completare molti impegni.",
+                "Hai riferito limitazioni in alcune attività quotidiane. Può essere utile riconoscere le situazioni in cui hai avuto bisogno di pause, tempo o aiuto.",
+                "Hai riferito frequentemente limitazioni nelle attività pratiche. Puoi descrivere al medico quali compiti richiedono supporto o adattamenti, senza forzarti a svolgerli.");
+        saveAreaInsights(id, "partecipazione",
+                "Hai riferito poche limitazioni nella partecipazione sociale. Le occasioni disponibili e le preferenze personali possono influire sulle risposte.",
+                "Hai riferito in alcuni momenti limitazioni negli incontri o nelle attività condivise. Osserva quali occasioni desidereresti rendere più accessibili.",
+                "Hai riferito spesso limitazioni nei contatti e nelle attività condivise. Può essere utile discutere bisogni di supporto e accessibilità nel rispetto delle tue preferenze.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("dolore-persistente-interferenza", List.of(
+                ref("Validazione della versione italiana del Brief Pain Inventory nei pazienti con dolore cronico — Bonezzi e colleghi (2002)", "https://pubmed.ncbi.nlm.nih.gov/12244292/"),
+                ref("La rete di terapia del dolore — Ministero della Salute", "https://www.salute.gov.it/new/it/tema/cure-palliative-e-terapia-del-dolore/la-rete-di-terapia-del-dolore/"),
+                ref("Calibration and Validation of the Dutch-Flemish PROMIS Pain Interference Item Bank in Patients with Chronic Pain — Crins e colleghi (2015)", "https://doi.org/10.1371/journal.pone.0134094"),
+                ref("Development of a PROMIS item bank to measure pain interference — Amtmann e colleghi (2010)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2916053/"),
+                ref("Chronic pain (primary and secondary) in over 16s — NICE NG193 (2021)", "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations"),
+                ref("Definitions of Chronic Pain Syndromes — IASP", "https://www.iasp-pain.org/advocacy/definitions-of-chronic-pain-syndromes/")));
+
         syncReferences("noia-attivita-quotidiane", List.of(
                 ref("Validation of the Italian version of the Multidimensional State Boredom Scale (MSBS) — Craparo e colleghi (2017)", "https://www.clinicalneuropsychiatry.org/download/validation-of-the-italian-version-of-the-multidimensional-state-boredom-scale-msbs/"),
                 ref("Validation of the Spanish version of the Multidimensional State Boredom Scale (MSBS) — Alda e colleghi (2015)", "https://doi.org/10.1186/s12955-015-0252-2"),

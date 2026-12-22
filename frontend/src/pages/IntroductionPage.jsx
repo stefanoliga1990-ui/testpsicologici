@@ -27,6 +27,7 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
   const isAngerExperience = test.id === 'rapporto-rabbia';
   const isSocialComparison = test.id === 'confronto-sociale';
   const isDecisionStyles = test.id === 'stili-decisionali';
+  const isPainInterference = test.id === 'dolore-persistente-interferenza';
   const isDailyBoredom = test.id === 'noia-attivita-quotidiane';
   const isWorkJustice = test.id === 'equita-percepita-lavoro';
   const isWorkFamilyConflict = test.id === 'conflitto-lavoro-famiglia';
@@ -69,7 +70,9 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
         <div className="editorial-heading">
           <p className="eyebrow">Prima di rispondere</p>
           <h2>Che cosa esplora questo questionario</h2>
-          <p>{isDailyBoredom
+          <p>{isPainInterference
+            ? 'Le due aree esplorano limitazioni riferite nelle attività quotidiane e nella partecipazione sociale negli ultimi sette giorni.'
+            : isDailyBoredom
             ? 'Le tre aree esplorano disinteresse, tenuta dell’attenzione e vissuto del tempo durante la noia nelle ultime due settimane.'
             : isWorkJustice
             ? 'Le quattro aree esplorano riscontri percepiti di equità nelle decisioni lavorative, nelle interazioni e nelle informazioni.'
@@ -123,7 +126,9 @@ export default function IntroductionPage({ guide, relatedTests, test, topicClust
               : isOccurrenceScale
               ? 'Per ogni affermazione indicherai quante volte è accaduta, da “Mai” a “Molte volte”, nel periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'
               : 'Per ogni affermazione indicherai una frequenza da “Mai” a “Quasi sempre”, riferita al periodo indicato. Puoi tornare alla domanda precedente e completare il percorso in pochi minuti, senza creare un account.'}</p></Card>
-          <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isDailyBoredom
+          <Card className="editorial-card"><p className="eyebrow">Il risultato</p><h2>Una lettura orientativa</h2><p>{isPainInterference
+            ? 'Il risultato riporta due frequenze separate senza un totale. Le fasce sono editoriali e il dolore merita attenzione indipendentemente dal risultato.'
+            : isDailyBoredom
             ? 'Il risultato riporta tre frequenze separate senza un totale. Le fasce sono editoriali e descrivono gli episodi riferiti.'
             : isWorkJustice
             ? 'Il risultato riporta quattro aree separate senza un totale. Le fasce sono editoriali e descrivono i riscontri percepiti.'

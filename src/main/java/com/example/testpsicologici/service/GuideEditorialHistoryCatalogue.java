@@ -106,7 +106,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("solitudine-emotiva-sociale", history("2026-12-18", "2026-12-18")),
             entry("conflitto-lavoro-famiglia", history("2026-12-19", "2026-12-19")),
             entry("equita-percepita-lavoro", history("2026-12-20", "2026-12-20")),
-            entry("noia-attivita-quotidiane", history("2026-12-21", "2026-12-21"))
+            entry("noia-attivita-quotidiane", history("2026-12-21", "2026-12-21")),
+            entry("dolore-persistente-interferenza", history("2026-12-22", "2026-12-22"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {
