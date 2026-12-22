@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1237,18 +1237,18 @@
       "categoryHint": "Emozioni, risorse e benessere",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 2,
+        "itemCount": 10,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
         "notes": "Esplorare la sola interferenza riferita, senza dedurre causa o gravità clinica. Considerare accessibilità e supporti. Fonte iniziale: Brief Pain Inventory italiano nel dolore cronico, PMID 12244292."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-22T13:04:01+01:00",
+        "completedAt": "2026-12-22T13:04:01+01:00",
+        "commitHash": "9afe073fd4aebc5ac782828a610483fed99712b6",
         "blockReason": null
       }
     },
