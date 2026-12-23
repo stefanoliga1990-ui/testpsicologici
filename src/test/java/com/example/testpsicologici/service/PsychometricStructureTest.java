@@ -84,6 +84,7 @@ class PsychometricStructureTest {
             Map.entry("motivazione-personale", "motivi"),
             Map.entry("coinvolgimento-lavoro", "coinvolgimento nel lavoro"),
             Map.entry("recupero-dopo-lavoro", "esperienze di recupero dopo il lavoro"),
+            Map.entry("preoccupazione-clima", "preoccupazioni per il clima"),
             Map.entry("dolore-persistente-interferenza", "interferenze del dolore nella vita quotidiana"),
             Map.entry("noia-attivita-quotidiane", "esperienze di noia"),
             Map.entry("equita-percepita-lavoro", "equità percepita al lavoro"),
@@ -104,7 +105,7 @@ class PsychometricStructureTest {
 
     @Test
     void everyQuestionnaireHasACompleteBalancedAndInterleavedBlueprint() {
-        assertThat(catalogue.findAll()).hasSize(76).allSatisfy(test -> {
+        assertThat(catalogue.findAll()).hasSize(77).allSatisfy(test -> {
             assertThat(new HashSet<>(test.questions())).hasSize(test.questions().size());
 
             if ("ACE_EXPOSURE".equals(test.scoringModel())) {
@@ -160,6 +161,14 @@ class PsychometricStructureTest {
                         .containsExactly("analisi", "impressioni", "consigli", "rinvio", "rapidita");
                 test.areas().forEach(area -> assertThat(test.questions())
                         .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(4));
+            } else if ("preoccupazione-clima".equals(test.id())) {
+                assertThat(test.version()).isEqualTo("1.0");
+                assertThat(test.questions()).hasSize(10);
+                assertThat(test.responseInstruction()).contains("ultime quattro settimane", "frequenza");
+                assertThat(test.answerScale()).isEqualTo("FREQUENCY");
+                assertThat(test.areas()).extracting(area -> area.code()).containsExactly("preoccupazione", "interferenza");
+                test.areas().forEach(area -> assertThat(test.questions())
+                        .filteredOn(question -> question.areaCode().equals(area.code())).hasSize(5));
             } else if ("dolore-persistente-interferenza".equals(test.id())) {
                 assertThat(test.version()).isEqualTo("1.0");
                 assertThat(test.questions()).hasSize(10);
@@ -642,6 +651,11 @@ class PsychometricStructureTest {
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("variabili");
                 assertThat(profiles.get(2).general().title()).containsIgnoringCase("esame");
                 assertThat(profiles.get(3).general().title()).containsIgnoringCase("variabili");
+            } else if ("preoccupazione-clima".equals(test.id())) {
+                assertThat(profiles.get(0).general().title()).containsIgnoringCase("poco riferite");
+                assertThat(profiles.get(1).general().title()).containsIgnoringCase("variano");
+                assertThat(profiles.get(2).general().title()).containsIgnoringCase("un'area");
+                assertThat(profiles.get(3).general().title()).containsIgnoringCase("entrambe");
             } else if ("dolore-persistente-interferenza".equals(test.id())) {
                 assertThat(profiles.get(0).general().title()).containsIgnoringCase("poco riferite");
                 assertThat(profiles.get(1).general().title()).containsIgnoringCase("variano");

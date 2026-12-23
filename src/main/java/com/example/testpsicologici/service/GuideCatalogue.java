@@ -6370,6 +6370,38 @@ public class GuideCatalogue {
                             new GuideReference("Psychological detachment from work: A meta-analysis — Wendsche e Lohmann-Haislah", "https://pubmed.ncbi.nlm.nih.gov/28133454/", "Meta-analisi del 2017 sul distacco, che da solo non equivale al recupero complessivo."))
             ),
             new InformationGuide(
+                    "preoccupazione-clima", "preoccupazione-clima",
+                    "Preoccupazione per il clima ed ecoansia",
+                    "Preoccupazione per il clima ed ecoansia: vissuti, interferenza e supporto",
+                    "Preoccupazione per il clima ed ecoansia | Spazio Test",
+                    "Distinguere preoccupazioni per i cambiamenti climatici e interferenze riferite nella vita quotidiana.",
+                    "I cambiamenti climatici possono suscitare apprensione rispetto al presente e al futuro. Questa guida considera la frequenza riferita delle preoccupazioni e il modo in cui si intrecciano con le attività quotidiane.",
+                    List.of(
+                            new GuideSection("In breve", "Preoccupazione e interferenza", List.of(
+                                    "La preoccupazione climatica riguarda un problema reale. Può accompagnare l'interesse per le soluzioni e la protezione delle comunità. La ricerca usa anche il termine ecoansia per esperienze emotive legate alle minacce ambientali.",
+                                    "Le preoccupazioni possono presentarsi con o senza difficoltà nelle attività quotidiane. La frequenza riferita non definisce da sola una condizione clinica e non dice quanto una persona tenga all'ambiente."), List.of()),
+                            new GuideSection("Le evidenze", "Studi italiani ed europei", List.of(
+                                    "Nel 2022 Innocenti e colleghi hanno studiato la CCWS italiana in 130 adulti, con risultati compatibili con una struttura a un fattore. Nel 2026 Abate, Punzo e Velotti hanno esaminato la CCAS in 1444 adulti italiani reclutati online, trovando sostegno per la distinzione tra aspetti cognitivo-emotivi e funzionali.",
+                                    "Wullenkord e colleghi non hanno replicato i due fattori originari della CAS in 1011 persone di lingua tedesca. Le differenze di struttura e campionamento invitano a distinguere i risultati della ricerca dalle due aree editoriali del questionario originale."), List.of()),
+                            new GuideSection("Contesti", "Esposizioni e possibilità di partecipazione", List.of(
+                                    "L'IPCC documenta effetti del cambiamento climatico sulla salute e sul benessere attraverso esperienze dirette e indirette. Le condizioni materiali, l'esposizione agli eventi e le possibilità di adattamento variano tra persone e comunità.",
+                                    "Le preoccupazioni possono cambiare con le notizie, le esperienze locali e i bisogni delle persone vicine. L'azione climatica e il sostegno collettivo possono avere significati diversi per ciascuno; non si deducono dalle risposte."), List.of()),
+                            new GuideSection("Il risultato", "Due aree di auto-osservazione", List.of(
+                                    "Le dieci domande originali si riferiscono alle ultime quattro settimane. Una barra descrive la frequenza delle preoccupazioni climatiche e l'altra quella delle interferenze in situazioni quotidiane.",
+                                    "Il questionario non è validato e le fasce sono editoriali. La restituzione separata aiuta a riflettere sulle risposte senza produrre un totale di ecoansia o una valutazione clinica."), List.of()),
+                            new GuideSection("Supporto", "Dare spazio ai vissuti e cercare risorse", List.of(
+                                    "Può essere utile riconoscere le proprie reazioni, scegliere occasioni sostenibili per informarsi o partecipare e condividere le esperienze con persone fidate. Le responsabilità e le possibilità di azione sono anche collettive.",
+                                    "Se le preoccupazioni diventano persistenti, dolorose o interferiscono con la vita quotidiana, puoi parlarne con il medico o uno psicologo indipendentemente dal risultato. In caso di pericolo immediato in Italia chiama il 112."), List.of())
+                    ),
+                    "Questionario originale informativo e non validato. Descrive separatamente preoccupazioni per il clima e interferenze riferite.",
+                    "La guida introduce la distinzione tra preoccupazioni climatiche e limitazioni quotidiane, considerando la realtà del problema e le diverse condizioni in cui le persone vivono e partecipano.",
+                    List.of(
+                            new GuideReference("Psychometric properties of the Italian version of the climate change worry scale — Innocenti e colleghi (2022)", "https://doi.org/10.1016/j.joclim.2022.100140", "Studio psicometrico della CCWS in 130 adulti italiani: sostiene lo studio della preoccupazione climatica separatamente dall'interferenza. Nessuna proprietà trasferita."),
+                            new GuideReference("A contribution to the validation of the Climate Change Anxiety Scale: evidence from the Italian context — Abate, Punzo e Velotti (2026)", "https://doi.org/10.1007/s10389-026-02841-w", "Studio trasversale e fattoriale della CCAS su 1444 adulti italiani reclutati online per convenienza. Distingue aspetti cognitivo-emotivi e funzionali; non valida gli item originali."),
+                            new GuideReference("Anxiety and climate change: a validation of the Climate Anxiety Scale in a German-speaking quota sample and an investigation of psychological correlates — Wullenkord e colleghi (2021)", "https://doi.org/10.1007/s10584-021-03234-6", "Studio in 1011 persone di lingua tedesca con campionamento per quote: non ha replicato le due dimensioni originarie della CAS. Sostiene cautela nella scelta delle aree."),
+                            new GuideReference("Health, Wellbeing and the Changing Structure of Communities — IPCC, AR6 WGII (2022)", "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-7/", "Valutazione internazionale delle evidenze su salute e clima, comprese esposizioni dirette, indirette e fattori contestuali. Non fornisce norme per i punteggi individuali."))
+            ),
+            new InformationGuide(
                     "dolore-persistente-interferenza", "dolore-persistente-interferenza",
                     "Dolore persistente",
                     "Dolore persistente: interferenza nella vita quotidiana, partecipazione e supporto",

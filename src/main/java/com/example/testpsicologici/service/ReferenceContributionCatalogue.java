@@ -13,6 +13,10 @@ public class ReferenceContributionCatalogue {
             "Fonte consultata per definire i temi esplorati e mantenere un linguaggio informativo e prudente.";
 
     private static final Map<String, String> CONTRIBUTIONS = Map.ofEntries(
+            entry("https://doi.org/10.1016/j.joclim.2022.100140", "Studio psicometrico della CCWS in 130 adulti italiani: sostiene lo studio della preoccupazione climatica separatamente dall'interferenza. Nessuna proprietà trasferita."),
+            entry("https://doi.org/10.1007/s10389-026-02841-w", "Studio trasversale e fattoriale della CCAS su 1444 adulti italiani reclutati online per convenienza. Distingue aspetti cognitivo-emotivi e funzionali; non valida gli item originali."),
+            entry("https://doi.org/10.1007/s10584-021-03234-6", "Studio in 1011 persone di lingua tedesca con campionamento per quote: non ha replicato le due dimensioni originarie della CAS. Sostiene cautela nella scelta delle aree."),
+            entry("https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-7/", "Valutazione internazionale delle evidenze su salute e clima, comprese esposizioni dirette, indirette e fattori contestuali. Non fornisce norme per i punteggi individuali."),
             entry("https://pubmed.ncbi.nlm.nih.gov/12244292/", "Studio psicometrico in 113 pazienti italiani con dolore cronico non oncologico. Distingue intensità e interferenze; le aree e i punteggi originali non sono trasferiti."),
             entry("https://www.salute.gov.it/new/it/tema/cure-palliative-e-terapia-del-dolore/la-rete-di-terapia-del-dolore/", "Informazioni istituzionali italiane sull'accesso alla rete tramite il medico di medicina generale e sulla continuità assistenziale."),
             entry("https://doi.org/10.1371/journal.pone.0134094", "Studio su 1085 pazienti olandesi con dolore cronico. Calibra un'altra misura dell'interferenza con supporto per unidimensionalità; nessuna norma o soglia trasferita."),

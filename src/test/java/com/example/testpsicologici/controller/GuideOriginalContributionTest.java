@@ -28,7 +28,7 @@ class GuideOriginalContributionTest {
             "umore-depresso", "ptsd-adulti", "esperienze-avverse-infanzia", "disturbo-borderline-personalita",
             "disturbo-evitante-personalita", "disturbo-paranoide-personalita", "adhd-adulti", "autismo-adulti",
             "intelligenza-linguistica", "burnout-lavorativo", "introversione-estroversione", "autocompassione",
-            "ruminazione-mentale", "dismorfofobia", "bisogno-controllo", "camaleonte-sociale", "autoefficacia-percepita", "speranza-obiettivi", "ottimismo", "gratitudine", "assaporare-momenti-positivi", "significato-vita", "curiosita-esplorazione", "esperienze-flow", "presenza-mentale", "flessibilita-psicologica", "supporto-sociale-percepito", "apprezzamento-corpo", "motivazione-personale", "coinvolgimento-lavoro", "recupero-dopo-lavoro", "stress-percepito", "sonno-riposo", "rapporto-rabbia", "confronto-sociale", "stili-decisionali", "carico-caregiver-familiare", "solitudine-emotiva-sociale", "conflitto-lavoro-famiglia", "equita-percepita-lavoro", "noia-attivita-quotidiane", "dolore-persistente-interferenza");
+            "ruminazione-mentale", "dismorfofobia", "bisogno-controllo", "camaleonte-sociale", "autoefficacia-percepita", "speranza-obiettivi", "ottimismo", "gratitudine", "assaporare-momenti-positivi", "significato-vita", "curiosita-esplorazione", "esperienze-flow", "presenza-mentale", "flessibilita-psicologica", "supporto-sociale-percepito", "apprezzamento-corpo", "motivazione-personale", "coinvolgimento-lavoro", "recupero-dopo-lavoro", "stress-percepito", "sonno-riposo", "rapporto-rabbia", "confronto-sociale", "stili-decisionali", "carico-caregiver-familiare", "solitudine-emotiva-sociale", "conflitto-lavoro-famiglia", "equita-percepita-lavoro", "noia-attivita-quotidiane", "dolore-persistente-interferenza", "preoccupazione-clima");
 
     private static final List<String> RELATIONSHIP_SLUGS = List.of(
             "stili-attaccamento", "disponibilita-emotiva", "parentificazione",
@@ -170,7 +170,7 @@ class GuideOriginalContributionTest {
                 .map(InformationGuide::slug)
                 .collect(Collectors.toSet());
 
-        assertThat(snapshotSlugs).hasSize(96).doesNotHaveDuplicates();
+        assertThat(snapshotSlugs).hasSize(97).doesNotHaveDuplicates();
         assertThat(catalogueSlugs).containsExactlyInAnyOrderElementsOf(snapshotSlugs);
 
         List<String> contributions = guides.findAll().stream()

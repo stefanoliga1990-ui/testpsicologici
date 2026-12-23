@@ -122,6 +122,7 @@ public class ContentDataInitializer implements ApplicationRunner {
         seedPerceivedWorkJusticeInformationTest();
         seedDailyBoredomInformationTest();
         seedPersistentPainInterferenceInformationTest();
+        seedClimateWorryInformationTest();
         synchronizeEvidenceReferences();
     }
 
@@ -6501,7 +6502,65 @@ public class ContentDataInitializer implements ApplicationRunner {
                 "Hai riferito spesso limitazioni nei contatti e nelle attività condivise. Può essere utile discutere bisogni di supporto e accessibilità nel rispetto delle tue preferenze.");
     }
 
+    private void seedClimateWorryInformationTest() {
+        String id = "preoccupazione-clima";
+        String version = "1.0";
+        if (!requiresSeed(id, version)) return;
+        removeTest(id);
+        saveTest(new TestDefinitionEntity(id,
+                "Preoccupazione per il clima: quanto spazio occupa nella mia giornata?",
+                "Auto-osservazione informativa",
+                "Esplora separatamente preoccupazioni sul cambiamento climatico e interferenze riferite nella quotidianità.",
+                "4 min · 10 domande",
+                "Questionario originale, informativo e non validato per adulti sulle ultime quattro settimane. Pensa alle preoccupazioni legate ai cambiamenti climatici e alle eventuali interferenze nelle tue attività; se non hai vissuto una delle esperienze, scegli Mai. Il risultato non giudica la correttezza della preoccupazione o l'impegno ambientale.",
+                version, false, "Preoccupazioni climatiche e interferenze riferite", "Frequenza riferita nell'area", true, 77)
+                .withSeo("Preoccupazione per il clima ed ecoansia: test informativo | Spazio Test",
+                        "10 domande originali su preoccupazione climatica e interferenze quotidiane. Risultati descrittivi non validati.")
+                .withResponseInstruction("Pensando alle ultime quattro settimane, con quale frequenza ti è capitato quanto segue?")
+                .withAnswerScale("FREQUENCY"));
+        saveArea(id, "preoccupazione", "Preoccupazioni sul clima", 1);
+        saveArea(id, "interferenza", "Interferenza nella quotidianità", 2);
+        saveQuestions(id, List.of(
+                q("preoccupazione", "Ho provato preoccupazione per i cambiamenti climatici nella mia zona."),
+                q("interferenza", "Ho faticato a riprendere un'attività dopo essermi soffermato/a su preoccupazioni climatiche."),
+                q("preoccupazione", "Ho pensato con apprensione alle conseguenze del clima sulle persone vulnerabili."),
+                q("interferenza", "Ho avuto difficoltà ad addormentarmi mentre ero preoccupato/a per il clima."),
+                q("preoccupazione", "Mi sono preoccupato/a per il futuro degli ecosistemi a causa dei cambiamenti climatici."),
+                q("interferenza", "Ho rimandato un impegno perché la preoccupazione per il clima mi occupava la mente."),
+                q("preoccupazione", "Ho temuto che gli effetti del cambiamento climatico rendessero più difficili alcune condizioni di vita."),
+                q("interferenza", "Ho faticato a godermi un momento di svago mentre pensavo ai cambiamenti climatici con preoccupazione."),
+                q("preoccupazione", "Ho provato apprensione pensando alla possibilità di adattarsi ai cambiamenti climatici."),
+                q("interferenza", "Ho perso il filo di una conversazione perché ero assorto/a in preoccupazioni sul clima.")));
+        String limits = "Il questionario originale non è validato e le fasce sono editoriali. Le risposte descrivono preoccupazioni e interferenze riferite, senza misurare la correttezza delle emozioni, il rischio climatico personale o una condizione clinica. Se le preoccupazioni diventano difficili da gestire o interferiscono con la quotidianità, puoi parlarne con il medico o uno psicologo, indipendentemente dal profilo. In caso di pericolo immediato in Italia chiama il 112.";
+        saveGlobal(id, "LOW", "Le preoccupazioni per il clima e le interferenze sono poco riferite",
+                "Nelle ultime quattro settimane hai riferito raramente le esperienze di preoccupazione climatica e interferenza considerate. Questo lascia spazio a singoli momenti di apprensione o interesse per i problemi ambientali.",
+                "Osserva se il vissuto cambia quando ricevi informazioni o incontri conseguenze concrete nel tuo contesto. Una frequenza contenuta non permette di dedurre la tua sensibilità verso il clima o il bisogno di supporto. " + limits);
+        saveGlobal(id, "MIXED", "Le preoccupazioni per il clima e le interferenze variano tra le aree",
+                "Almeno un'area raccoglie risposte nella fascia intermedia e nessuna raggiunge quella più alta. La frequenza delle preoccupazioni e quella delle interferenze possono variare in relazione a esperienze e condizioni differenti.",
+                "Puoi ripensare ai contesti in cui le preoccupazioni emergono e ai momenti in cui riesci a continuare le attività. Piccole differenze tra barre non stabiliscono quale esperienza abbia maggiore importanza per te. " + limits);
+        saveGlobal(id, "FOCUSED", "Le preoccupazioni per il clima o le interferenze emergono soprattutto in un'area",
+                "Una delle due aree raggiunge la fascia editoriale più alta e l'altra rimane in una fascia più contenuta. Le risposte indicano che uno dei due aspetti è riferito più frequentemente nel periodo.",
+                "Puoi sentirti spesso preoccupato/a per il clima mantenendo le attività quotidiane, oppure riferire momenti di interferenza anche con preoccupazioni meno diffuse. Osserva separatamente che cosa emerge dalle due aree e quali occasioni di sostegno sono disponibili. " + limits);
+        saveGlobal(id, "BROAD", "Le preoccupazioni per il clima e le interferenze emergono in entrambe le aree",
+                "Nelle ultime quattro settimane hai riferito spesso sia preoccupazioni climatiche sia interferenze nelle attività quotidiane. Entrambe le aree raggiungono la fascia editoriale più alta e descrivono vissuti distinti.",
+                "Considera quanto si ripetono gli episodi e se incidono su sonno, impegni o momenti importanti. Puoi riflettere su quali informazioni, relazioni e condizioni ti aiutano a gestire queste esperienze, senza pretendere di risolvere da solo/a un problema collettivo. " + limits);
+        saveAreaInsights(id, "preoccupazione",
+                "Hai riferito poche preoccupazioni climatiche tra quelle esplorate. Il risultato non indica il tuo interesse o impegno per il clima.",
+                "Hai riferito preoccupazioni climatiche in alcune occasioni. Puoi osservare quali aspetti del cambiamento climatico ti coinvolgono e quali informazioni ti sono utili.",
+                "Hai riferito frequentemente preoccupazioni climatiche. Si può essere preoccupati per un problema reale anche mantenendo attività e relazioni: considera separatamente l'altra area.");
+        saveAreaInsights(id, "interferenza",
+                "Hai riferito poche interferenze delle preoccupazioni nelle attività considerate. Un episodio specifico può comunque meritare attenzione.",
+                "Hai riferito interferenze in alcuni momenti. Può essere utile osservare quali attività ne risentono e quali risorse ti aiutano.",
+                "Hai riferito frequentemente interferenze mentre eri preoccupato/a per il clima. Considera se persistono e in quali contesti compaiono, così da poter discutere eventuali bisogni di supporto.");
+    }
+
     private void synchronizeEvidenceReferences() {
+        syncReferences("preoccupazione-clima", List.of(
+                ref("Psychometric properties of the Italian version of the climate change worry scale — Innocenti e colleghi (2022)", "https://doi.org/10.1016/j.joclim.2022.100140"),
+                ref("A contribution to the validation of the Climate Change Anxiety Scale: evidence from the Italian context — Abate, Punzo e Velotti (2026)", "https://doi.org/10.1007/s10389-026-02841-w"),
+                ref("Anxiety and climate change: a validation of the Climate Anxiety Scale in a German-speaking quota sample and an investigation of psychological correlates — Wullenkord e colleghi (2021)", "https://doi.org/10.1007/s10584-021-03234-6"),
+                ref("Health, Wellbeing and the Changing Structure of Communities — IPCC, AR6 WGII (2022)", "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-7/")));
+
         syncReferences("dolore-persistente-interferenza", List.of(
                 ref("Validazione della versione italiana del Brief Pain Inventory nei pazienti con dolore cronico — Bonezzi e colleghi (2002)", "https://pubmed.ncbi.nlm.nih.gov/12244292/"),
                 ref("La rete di terapia del dolore — Ministero della Salute", "https://www.salute.gov.it/new/it/tema/cure-palliative-e-terapia-del-dolore/la-rete-di-terapia-del-dolore/"),

@@ -112,7 +112,8 @@ public class TopicClusterCatalogue {
                             "carico-caregiver-familiare",
                             "solitudine-emotiva-sociale",
                             "noia-attivita-quotidiane",
-                            "dolore-persistente-interferenza"
+                            "dolore-persistente-interferenza",
+                            "preoccupazione-clima"
                     )),
             new TopicCluster(
                     "lavoro-studio-e-stress",
@@ -143,6 +144,9 @@ public class TopicClusterCatalogue {
     public List<String> findRelatedTestIds(String testId, int maximum) {
         if (maximum <= 0) {
             return List.of();
+        }
+        if ("preoccupazione-clima".equals(testId)) {
+            return List.of("flessibilita-psicologica", "presenza-mentale", "autocompassione").stream().limit(maximum).toList();
         }
         if ("dolore-persistente-interferenza".equals(testId)) {
             return List.of("sonno-riposo", "soddisfazione-vita", "autocompassione").stream().limit(maximum).toList();
