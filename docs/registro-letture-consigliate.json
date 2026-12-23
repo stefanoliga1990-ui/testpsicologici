@@ -4627,7 +4627,19 @@
         }
       ]
     },
-    { "topicId": "motivazione-personale", "testId": "motivazione-personale", "guideSlug": "motivazione-personale", "title": "Motivazione personale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "motivazione-personale",
+      "testId": "motivazione-personale",
+      "guideSlug": "motivazione-personale",
+      "title": "Motivazione personale",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PENDING_PUBLICATION",
+      "books": [],
+      "pendingReason": "Ricerca editoriale verificata: Angelica Moè, La motivazione. Teorie e processi (il Mulino, 2020, brossura, ISBN 9788815290267, https://www.mulino.it/isbn/9788815290267), manuale universitario su bisogni, obiettivi e autodeterminazione; Angelica Moè, Motivarsi. Tre buone ragioni e qualche strategia (il Mulino, 2021, brossura, ISBN 9788815292032, https://www.mulino.it/isbn/9788815292032), divulgazione per lettori adulti con esercizi e strategie, titolo italiano confermato dal catalogo bibliotecario parlamentare. Entrambi sono letture informative e non valutano la motivazione individuale. Browser interno iab non disponibile e inventario browser vuoto: impossibile verificare edizioni su Amazon.it e generare link SiteStripe. Riprovare quando il browser interno con sessione Amazon sarà disponibile.",
+      "lastAttemptAt": "2026-12-23T14:01:33Z"
+    },
     { "topicId": "coinvolgimento-lavoro", "testId": "coinvolgimento-lavoro", "guideSlug": "coinvolgimento-lavoro", "title": "Coinvolgimento nel lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "recupero-dopo-lavoro", "testId": "recupero-dopo-lavoro", "guideSlug": "recupero-dopo-lavoro", "title": "Recupero dopo il lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "stress-percepito", "testId": "stress-percepito", "guideSlug": "stress-percepito", "title": "Stress percepito", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
