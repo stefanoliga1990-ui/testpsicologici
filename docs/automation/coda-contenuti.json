@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "22:15",
   "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
@@ -1262,18 +1262,18 @@
       "categoryHint": "Emozioni, risorse e benessere",
       "questionnaire": {
         "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
+        "areaCount": 2,
+        "itemCount": 10,
+        "answerScale": "FREQUENCY",
+        "resultModel": "AREA_PROFILE",
         "notes": "Distinguere preoccupazione per un problema reale e interferenza riferita. Verificare la struttura prima di definire le aree. Fonti iniziali: CCAS italiana, DOI 10.1007/s10389-026-02841-w, e studio di lingua tedesca, DOI 10.1007/s10584-021-03234-6."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-23T13:08:55+01:00",
+        "completedAt": "2026-12-23T13:08:55+01:00",
+        "commitHash": "79a5b5ab2f4469b707ecf7fd3e311c3e792b47e6",
         "blockReason": null
       }
     },
