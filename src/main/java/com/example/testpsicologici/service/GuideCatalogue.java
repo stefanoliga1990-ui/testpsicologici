@@ -5797,6 +5797,37 @@ public class GuideCatalogue {
                             new GuideReference("Protecting your mental health — Commissione europea", "https://commission.europa.eu/digital-life/protecting-your-mental-health_en", "Orientamento istituzionale su notifiche, scelta dei contenuti, pause e sonno; suggerimenti generali, non interventi clinici verificati per il doomscrolling."))
             ),
             new InformationGuide(
+                    "lutto-dopo-una-perdita", "lutto-dopo-una-perdita",
+                    "Lutto dopo una perdita",
+                    "Lutto dopo una perdita: come può cambiare nel tempo e quando cercare sostegno",
+                    "Lutto dopo una perdita: reazioni e sostegno | Spazio Test",
+                    "Come convivere con la mancanza di una persona cara, affrontare le giornate difficili e capire quando chiedere aiuto.",
+                    "Questa guida non contiene questionario, punteggi o profili. Dopo la morte di una persona cara puoi riuscire a sbrigare le pratiche più complicate e poi fermarti davanti a un gesto semplice, come preparare il caffè per due. La mancanza può farsi sentire proprio nelle abitudini che condividevate.",
+                    List.of(
+                            new GuideSection("Reazioni", "Quando il dolore torna a ondate", List.of(
+                                    "Nei primi giorni puoi sentirti incredulo, triste, arrabbiato o come se le emozioni fossero lontane. Non c’è una sequenza di fasi che tutti devono attraversare. Anche la stessa persona può passare dal pianto a un momento di serenità in poche ore.",
+                                    "Una canzone o la prima ricorrenza senza quella persona possono riaccendere la nostalgia dopo un periodo più tranquillo. Quel momento da solo dice poco su come stai affrontando la perdita. Puoi provare a ricordare anche come sono andate le giornate intorno a quella data."), List.of()),
+                            new GuideSection("Quotidianità", "Riconoscere che cosa manca in un momento preciso", List.of(
+                                    "Se la sera è il momento più difficile, prova a distinguere la mancanza della telefonata abituale dalla fatica di organizzare da solo la cena. Possono esserci entrambe. Per la prima potresti desiderare qualcuno con cui ricordare la persona, per la seconda un aiuto pratico.",
+                                    "Puoi chiedere a un amico «Ti va di cenare con me giovedì?» oppure «Oggi vorrei raccontarti una cosa di lei». Se preferisci restare in silenzio, puoi chiedere compagnia anche senza raccontare la perdita. Chi offre aiuto può proporre un gesto preciso e lasciare spazio a un rifiuto."), List.of()),
+                            new GuideSection("Contesto", "Modi diversi di mantenere un legame", List.of(
+                                    "In alcune famiglie si raccontano spesso episodi della vita di chi è morto. In altre il ricordo passa attraverso un rito, una visita o una ricetta. Anche tra persone cresciute insieme possono esserci bisogni diversi di condivisione e riservatezza.",
+                                    "Se una ricorrenza ti pesa, puoi decidere in anticipo a quale parte partecipare e con chi uscire prima, se ne avrai bisogno. Il modo in cui esprimi il dolore in pubblico non misura la profondità del legame."), List.of()),
+                            new GuideSection("Lutto prolungato", "Che cosa valuta un professionista", List.of(
+                                    "Quando la nostalgia intensa o i pensieri sulla persona morta occupano a lungo gran parte della giornata e rendono molto difficile riprendere la vita quotidiana, un professionista può valutare un disturbo da lutto prolungato. Considera il tempo trascorso, la persistenza del dolore e le consuetudini sociali, culturali e religiose della persona. Il calendario da solo non basta per una diagnosi.",
+                                    "In uno studio italiano del 2025 su 1603 adulti in lutto, chi riferiva sintomi più intensi di lutto prolungato tendeva a riferire anche più sintomi depressivi. I partecipanti hanno compilato questionari online in un unico momento. Lo studio non stabilisce che cosa abbia causato il disagio né consente di prevedere il percorso di una persona."), List.of()),
+                            new GuideSection("Sostegno", "Come iniziare a parlarne", List.of(
+                                    "Puoi chiedere aiuto fin dai primi giorni. Se fai fatica a prenderti cura di te, ti senti isolato o il dolore ti sembra insostenibile, puoi rivolgerti al medico di famiglia o a uno psicologo. Puoi partire da un esempio concreto, come le notti passate sveglio o i pasti che fai fatica a preparare.",
+                                    "Se pensi di farti del male, cerca subito il sostegno di una persona fidata e di un professionista. Se sei in pericolo immediato in Italia, chiama il 112 o vai al pronto soccorso."), List.of())
+                    ),
+                    null,
+                    "La guida usa la cena e la telefonata serale per distinguere due bisogni che possono emergere nello stesso momento del lutto, la vicinanza di qualcuno e un aiuto pratico.",
+                    List.of(
+                            new GuideReference("Prevalence and correlates of prolonged grief disorder symptom severity in a large sample of Italian adults — Musetti e colleghi (2025)", "https://pubmed.ncbi.nlm.nih.gov/40744471/", "Studio trasversale su 1603 adulti italiani in lutto. Documenta associazioni con il disagio riferito, senza colloqui diagnostici o previsioni individuali."),
+                            new GuideReference("Get help with grief after bereavement or loss — NHS", "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/", "Orientamento sanitario britannico sulla varietà delle reazioni e sui piccoli passi quotidiani. I percorsi di accesso locali sono diversi."),
+                            new GuideReference("Diagnosis and classification of disorders specifically associated with stress: proposals for ICD-11 — World Psychiatry (2013)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3799241/", "Proposta di classificazione che chiarisce il ruolo del contesto culturale e del funzionamento. Documento storico, non una procedura di autodiagnosi."))
+            ),
+            new InformationGuide(
                     "triade-oscura", "triade-oscura",
                     "Triade oscura: narcisismo, machiavellismo e psicopatia",
                     "Triade oscura: cosa sono i tre tratti e quali sono i limiti della ricerca",
