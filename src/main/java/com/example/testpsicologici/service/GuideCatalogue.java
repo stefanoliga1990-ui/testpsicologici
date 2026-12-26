@@ -5797,6 +5797,38 @@ public class GuideCatalogue {
                             new GuideReference("Protecting your mental health — Commissione europea", "https://commission.europa.eu/digital-life/protecting-your-mental-health_en", "Orientamento istituzionale su notifiche, scelta dei contenuti, pause e sonno; suggerimenti generali, non interventi clinici verificati per il doomscrolling."))
             ),
             new InformationGuide(
+                    "attacchi-panico-agorafobia", "attacchi-panico-agorafobia",
+                    "Attacchi di panico e agorafobia",
+                    "Attacchi di panico e agorafobia: cosa succede durante e dopo un episodio",
+                    "Attacchi di panico e agorafobia: sintomi e aiuto | Spazio Test",
+                    "Come distinguere un attacco di panico dalla paura che ritorni, capire perché si evitano alcuni luoghi e riconoscere quando serve assistenza urgente.",
+                    "Sul bus il cuore accelera all’improvviso e senti un bisogno urgente di scendere. Il giorno dopo, già alla fermata, ti chiedi come farai se dovesse ricapitare. L’episodio e la paura di riviverlo sono due esperienze diverse. Questa guida non contiene questionario, punteggi o profili.",
+                    List.of(
+                            new GuideSection("Sicurezza", "Quando chiamare subito il 112", List.of(
+                                    "Se hai dolore al petto, una grave difficoltà a respirare o una persona accanto a te perde conoscenza, chiama subito il 112 in Italia. Descrivi dove ti trovi e cosa sta succedendo. Segui le indicazioni dell’operatore.",
+                                    "Palpitazioni e fiato corto possono comparire anche in altre condizioni. Se è la prima volta che avverti questi sintomi o se sono diversi dal solito, chiedi una valutazione medica tempestiva, anche se nel frattempo ti senti meglio. Aver già avuto attacchi di panico non esclude un problema fisico."), List.of()),
+                            new GuideSection("Durante", "La paura cresce in pochi minuti", List.of(
+                                    "Un attacco di panico è un’ondata improvvisa di paura o disagio intenso che raggiunge il picco in pochi minuti. Puoi sentire il cuore battere forte, tremare, sudare o avere la sensazione che quello che ti circonda sia irreale. A volte il pensiero dominante è di morire o perdere il controllo.",
+                                    "Il picco e il ritorno alla calma possono avere tempi diversi. Se sei accanto a qualcuno che sta male, puoi dire «Sono qui con te» e chiedere di che cosa ha bisogno. Evita di assicurargli che si tratta soltanto di ansia quando la causa è incerta."), List.of()),
+                            new GuideSection("Dopo", "La paura che succeda ancora", List.of(
+                                    "Un singolo attacco può restare un episodio isolato. Per alcune persone, invece, anche quando il battito è tornato regolare inizia un periodo di attesa inquieta. Durante il tragitto possono controllare spesso il polso o cercare un posto vicino alla porta.",
+                                    "Per valutare il disturbo di panico, il professionista considera se gli attacchi si ripetono in modo inatteso e se per almeno un mese persistono preoccupazioni per altri episodi o cambiamenti significativi nelle abitudini legati agli attacchi. Puoi chiedere aiuto anche prima di quel termine."), List.of()),
+                            new GuideSection("Agorafobia", "Che cosa rende difficile prendere il bus", List.of(
+                                    "Nell’agorafobia si temono più situazioni in cui sembra difficile allontanarsi o ricevere aiuto se ci si sente male. Può succedere in fila alla cassa, in una piazza aperta, in un cinema o uscendo di casa da soli. L’agorafobia può presentarsi anche senza un disturbo di panico.",
+                                    "Immagina due tragitti della stessa durata. Su uno ci sono fermate frequenti, sull’altro un lungo tratto senza soste. Se a pesare è il pensiero di dover aspettare per scendere, anche un bus quasi vuoto può fare paura. Se invece temi soprattutto che gli altri ti vedano tremare e ti giudichino, il motivo del disagio può essere diverso. Le due paure possono coesistere."), List.of()),
+                            new GuideSection("Sostegno", "Portare al colloquio un esempio concreto", List.of(
+                                    "Se per evitare un altro episodio rinunci a lezioni, visite o incontri, parlane con il medico di famiglia. Puoi raccontare che cosa hai sentito, quanto è durato e quali percorsi hai cambiato da allora. È utile segnalare anche eventuali farmaci assunti e l’uso di sostanze stimolanti.",
+                                    "Dopo la valutazione puoi discutere con un professionista le possibilità di cura. Tra queste c’è la terapia cognitivo-comportamentale, che può includere un lavoro graduale e concordato sulle situazioni evitate. Un obiettivo concreto potrebbe essere tornare a raggiungere un amico con i mezzi pubblici."), List.of())
+                    ),
+                    null,
+                    "Il confronto tra due linee di autobus con fermate diverse mostra come la possibilità percepita di scendere possa cambiare la paura anche a parità di durata del viaggio e di affollamento.",
+                    List.of(
+                            new GuideReference("Domande frequenti — Regione Emilia-Romagna, Emergenza urgenza", "https://salute.regione.emilia-romagna.it/emergenzaurgenza/domande-frequenti", "Indicazioni italiane sulla presa in carico urgente del dolore toracico e della grave difficoltà respiratoria. Organizzazione regionale, non una diagnosi a distanza."),
+                            new GuideReference("Generalised anxiety disorder and panic disorder in adults: management — NICE CG113 (2011, aggiornamento 2020)", "https://www.nice.org.uk/guidance/cg113/resources/generalised-anxiety-disorder-and-panic-disorder-in-adults-management-pdf-35109387756997", "Linea guida britannica per adulti, paragrafi 1.3.6 e 1.3.7 sulla valutazione in emergenza e sezione 1.3 sulle cure. I servizi locali possono differire."),
+                            new GuideReference("Agoraphobia — NHS", "https://www.nhs.uk/mental-health/conditions/agoraphobia/", "Scheda sanitaria britannica sulle situazioni temute e sulla difficoltà percepita di uscire o trovare aiuto. Gli esempi non sono criteri sufficienti."),
+                            new GuideReference("Panic Disorder: What You Need to Know — National Institute of Mental Health", "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms", "Sintesi istituzionale statunitense sui sintomi, sugli episodi inattesi e sulla paura successiva. Non permette di attribuire i sintomi fisici al panico."))
+            ),
+            new InformationGuide(
                     "lutto-dopo-una-perdita", "lutto-dopo-una-perdita",
                     "Lutto dopo una perdita",
                     "Lutto dopo una perdita: come può cambiare nel tempo e quando cercare sostegno",
