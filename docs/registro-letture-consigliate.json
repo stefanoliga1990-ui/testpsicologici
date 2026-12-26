@@ -4640,7 +4640,83 @@
       "pendingReason": "Ricerca editoriale verificata: Angelica Moè, La motivazione. Teorie e processi (il Mulino, 2020, brossura, ISBN 9788815290267, https://www.mulino.it/isbn/9788815290267), manuale universitario su bisogni, obiettivi e autodeterminazione; Angelica Moè, Motivarsi. Tre buone ragioni e qualche strategia (il Mulino, 2021, brossura, ISBN 9788815292032, https://www.mulino.it/isbn/9788815292032), divulgazione per lettori adulti con esercizi e strategie, titolo italiano confermato dal catalogo bibliotecario parlamentare. Entrambi sono letture informative e non valutano la motivazione individuale. Browser interno iab non disponibile e inventario browser vuoto: impossibile verificare edizioni su Amazon.it e generare link SiteStripe. Riprovare quando il browser interno con sessione Amazon sarà disponibile.",
       "lastAttemptAt": "2026-12-23T14:01:33Z"
     },
-    { "topicId": "coinvolgimento-lavoro", "testId": "coinvolgimento-lavoro", "guideSlug": "coinvolgimento-lavoro", "title": "Coinvolgimento nel lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "coinvolgimento-lavoro",
+      "testId": "coinvolgimento-lavoro",
+      "guideSlug": "coinvolgimento-lavoro",
+      "title": "Coinvolgimento nel lavoro",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Engagement: la passione nel lavoro",
+          "subtitle": null,
+          "authors": [
+            "Wilmar B. Schaufeli",
+            "Pieternel Dijkstra",
+            "Laura Borgogni"
+          ],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788820400712",
+          "publicationYear": 2012,
+          "format": "cartaceo",
+          "editorialRole": "Guida introduttiva al coinvolgimento nel lavoro",
+          "audience": "Lavoratori e responsabili di gruppi di lavoro",
+          "description": "Esamina il ruolo delle richieste e delle risorse professionali nell’entusiasmo per il lavoro e distingue ciò che può fare il singolo da ciò che spetta all’organizzazione.",
+          "limit": "Le proposte vanno valutate nel proprio contesto. Chi lavora non sempre può intervenire sui carichi o sulle risorse disponibili.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale FrancoAngeli",
+              "url": "https://www.francoangeli.it/Libro/Engagement%3A-la-passione-nel-lavoro?Id=20378"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8820400715",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Engagement-Dijkstra-Pieternel-Borgogni-Schaufeli/dp/8820400715?dib=eyJ2IjoiMSJ9.40EZEMNPyCivlvkhDy7g1A.SkMBQyKsS681zp7gYyKVeNQAkF5dcgECho7K3B_yNgU&dib_tag=se&keywords=9788820400712&qid=1798293361&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=742064f049582f97fa1e0ef31a03a971&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Psicologia del lavoro: dalla teoria alla pratica",
+          "subtitle": "Vol. I. L'individuo al lavoro",
+          "authors": [
+            "Guido Alessandri",
+            "Laura Borgogni"
+          ],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788891778420",
+          "publicationYear": 2018,
+          "format": "cartaceo",
+          "editorialRole": "Manuale universitario a cura di Guido Alessandri e Laura Borgogni",
+          "audience": "Studenti e professionisti della psicologia del lavoro",
+          "description": "Un capitolo confronta il piacere di dedicarsi al lavoro con la spinta a lavorare in modo compulsivo e discute le differenze tra queste esperienze.",
+          "limit": "Il capitolo è parte di un manuale più ampio. Le ore lavorate da sole non bastano a spiegare il rapporto di una persona con il lavoro.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale FrancoAngeli",
+              "url": "https://www.francoangeli.it/libro/?Id=25199"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8891778427",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Psicologia-del-lavoro-pratica-individuo/dp/8891778427?crid=23VX3ATO7KXGX&dib=eyJ2IjoiMSJ9.UyIXljwNMUjy3QQpvffaFA.1DgUwmmWwcIokALy9SB83fkLy-SmLdnJcwkS30aXzEI&dib_tag=se&keywords=9788891778420&qid=1798293428&sprefix=9788891778420%2Caps%2C203&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=4ef2614fb473e2965342c921f1905899&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "recupero-dopo-lavoro", "testId": "recupero-dopo-lavoro", "guideSlug": "recupero-dopo-lavoro", "title": "Recupero dopo il lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "stress-percepito", "testId": "stress-percepito", "guideSlug": "stress-percepito", "title": "Stress percepito", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "sonno-riposo", "testId": "sonno-riposo", "guideSlug": "sonno-riposo", "title": "Sonno e riposo: tempo, continuità e sonnolenza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

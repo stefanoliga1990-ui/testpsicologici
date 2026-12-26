@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("coinvolgimento-lavoro", List.of(
+                    new RecommendedReading(
+                            "Engagement: la passione nel lavoro",
+                            "Wilmar B. Schaufeli, Pieternel Dijkstra, Laura Borgogni",
+                            "Esamina il ruolo delle richieste e delle risorse professionali nell’entusiasmo per il lavoro e distingue ciò che può fare il singolo da ciò che spetta all’organizzazione.",
+                            "Le proposte vanno valutate nel proprio contesto. Chi lavora non sempre può intervenire sui carichi o sulle risorse disponibili.",
+                            "https://www.amazon.it/-/en/Engagement-Dijkstra-Pieternel-Borgogni-Schaufeli/dp/8820400715?dib=eyJ2IjoiMSJ9.40EZEMNPyCivlvkhDy7g1A.SkMBQyKsS681zp7gYyKVeNQAkF5dcgECho7K3B_yNgU&dib_tag=se&keywords=9788820400712&qid=1798293361&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=742064f049582f97fa1e0ef31a03a971&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Psicologia del lavoro: dalla teoria alla pratica. Vol. I. L'individuo al lavoro",
+                            "Guido Alessandri, Laura Borgogni (a cura di)",
+                            "Un capitolo confronta il piacere di dedicarsi al lavoro con la spinta a lavorare in modo compulsivo e discute le differenze tra queste esperienze.",
+                            "Il capitolo è parte di un manuale più ampio. Le ore lavorate da sole non bastano a spiegare il rapporto di una persona con il lavoro.",
+                            "https://www.amazon.it/-/en/Psicologia-del-lavoro-pratica-individuo/dp/8891778427?crid=23VX3ATO7KXGX&dib=eyJ2IjoiMSJ9.UyIXljwNMUjy3QQpvffaFA.1DgUwmmWwcIokALy9SB83fkLy-SmLdnJcwkS30aXzEI&dib_tag=se&keywords=9788891778420&qid=1798293428&sprefix=9788891778420%2Caps%2C203&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=4ef2614fb473e2965342c921f1905899&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("apprezzamento-corpo", List.of(
                     new RecommendedReading(
                             "Stare bene con se stessi e con il proprio corpo. Ritrovarsi con l'Acceptance and Commitment Therapy",
