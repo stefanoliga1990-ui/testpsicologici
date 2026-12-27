@@ -5797,6 +5797,37 @@ public class GuideCatalogue {
                             new GuideReference("Protecting your mental health — Commissione europea", "https://commission.europa.eu/digital-life/protecting-your-mental-health_en", "Orientamento istituzionale su notifiche, scelta dei contenuti, pause e sonno; suggerimenti generali, non interventi clinici verificati per il doomscrolling."))
             ),
             new InformationGuide(
+                    "misofonia", "misofonia",
+                    "Misofonia",
+                    "Misofonia: quando suoni specifici provocano reazioni intense",
+                    "Misofonia: suoni, reazioni e vita quotidiana | Spazio Test",
+                    "Perché un suono anche lieve può suscitare rabbia o disgusto, come cambia la reazione con il contesto e quando chiedere sostegno.",
+                    "A cena riesci a seguire la conversazione anche con la radio accesa. Poi qualcuno inizia a masticare vicino a te e, per quanto il rumore sia lieve, fai fatica a sentire altro. Questa guida non contiene questionario, punteggi o profili.",
+                    List.of(
+                            new GuideSection("Il suono", "Quando il volume spiega poco", List.of(
+                                    "La misofonia è una ridotta tolleranza a suoni specifici. A suscitare una reazione intensa può essere il modo in cui un suono si ripete o il significato che assume per chi lo ascolta. Anche un rumore piano, come il clic di una penna, può diventare difficile da sopportare.",
+                                    "Se a dare fastidio sono molti rumori diversi appena superano una certa intensità, vale la pena descrivere questo aspetto al medico. La sensibilità al volume e la reazione selettiva a un suono possono coesistere. Un esempio isolato non basta a distinguerle."), List.of()),
+                            new GuideSection("La reazione", "Dal primo rumore al bisogno di allontanarsi", List.of(
+                                    "Puoi provare irritazione, rabbia, ansia o disgusto e accorgerti che i muscoli si tendono. A volte l’attenzione resta agganciata al suono e cominci ad aspettare la prossima ripetizione. Può venirti voglia di interrompere il rumore o di uscire dalla stanza.",
+                                    "In uno studio italiano i ricercatori hanno osservato come reagiva il corpo durante l’ascolto di alcuni suoni, confrontando 11 adulti con misofonia e 44 persone di controllo. Il campione era piccolo. Il battito accelerato, preso da solo, non permette di riconoscere la misofonia."), List.of()),
+                            new GuideSection("Il contesto", "La stessa penna in due situazioni", List.of(
+                                    "Può capitare che il clic della penna che tieni in mano ti lasci indifferente e che lo stesso gesto fatto da un collega ti renda difficile seguire la riunione. Possono contare chi produce il suono, il rapporto con quella persona e quanto senti di poter intervenire.",
+                                    "Il collega potrebbe non accorgersi del gesto. Il fatto che la reazione cambi a seconda della persona non dimostra che ci sia un conflitto fra voi o che qualcuno ti stia provocando di proposito."), List.of()),
+                            new GuideSection("Vita quotidiana", "Quanto cambia la giornata prima ancora del rumore", List.of(
+                                    "Un conto è perdere il filo per qualche istante durante il pranzo. Un altro è cominciare a saltare la pausa con i colleghi per paura dei rumori e ritrovarsi esclusi dalle conversazioni a cui si teneva. Anche il tempo speso a organizzare la giornata per evitare un suono può pesare.",
+                                    "Una ricerca britannica ha esaminato separatamente le emozioni suscitate dai suoni, i comportamenti di evitamento e le difficoltà nella vita quotidiana. Per raccontare la tua esperienza può essere più utile descrivere ciò a cui stai rinunciando che fare un lungo elenco di rumori."), List.of()),
+                            new GuideSection("Sostegno", "Come parlarne senza attribuire colpe", List.of(
+                                    "In un momento tranquillo puoi spiegare cosa succede e proporre un accordo concreto. Per esempio, «Quando sento il clic perdo il filo. Ti andrebbe di usare la penna con il cappuccio durante la riunione?». È una richiesta da discutere insieme, non una regola che tutti devono seguire.",
+                                    "Se il disagio condiziona spesso lo studio, il lavoro o le relazioni, puoi parlarne con il medico di famiglia o con uno psicologo. Se i suoni provocano dolore o avverti cambiamenti dell’udito, riferiscilo al medico per valutare anche gli aspetti uditivi."), List.of())
+                    ),
+                    null,
+                    "La guida segue il clic di una penna dalla propria mano a quella di un collega e mostra come descrivere la difficoltà a seguire una riunione senza attribuire intenzioni a chi produce il suono.",
+                    List.of(
+                            new GuideReference("Misophonia: Analysis of the neuroanatomic patterns at the basis of psychiatric symptoms and changes of the orthosympathetic/ parasympathetic balance — Frontiers in Neuroscience (2022)", "https://doi.org/10.3389/fnins.2022.827998", "Studio italiano su 11 adulti con misofonia e 44 controlli. Esamina le risposte corporee a suoni specifici. Il piccolo campione non permette di riconoscere il disturbo da una reazione fisica."),
+                            new GuideReference("Misophonia in the UK: Prevalence and norms from the S-Five in a UK representative sample — Vitoratou e colleghi (2023)", "https://pubmed.ncbi.nlm.nih.gov/36947525/", "Studio britannico con questionari e colloqui su un sottogruppo. Distingue emozioni, evitamento e impatto sulle attività. Le stime britanniche non sono trasferite in Italia."),
+                            new GuideReference("Consensus Definition of Misophonia: A Delphi Study — Swedo e colleghi (2022)", "https://pubmed.ncbi.nlm.nih.gov/35368272/", "Consenso internazionale sul ruolo della configurazione del suono, del significato e del contesto. La definizione condivisa non costituisce un criterio diagnostico individuale."))
+            ),
+            new InformationGuide(
                     "attacchi-panico-agorafobia", "attacchi-panico-agorafobia",
                     "Attacchi di panico e agorafobia",
                     "Attacchi di panico e agorafobia: cosa succede durante e dopo un episodio",
