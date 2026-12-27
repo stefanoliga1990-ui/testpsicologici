@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("recupero-dopo-lavoro", List.of(
+                    new RecommendedReading(
+                            "Il potere del riposo. Ottenere di più, lavorando di meno",
+                            "Marcella Danon",
+                            "Invita a osservare come si alternano impegni e pause e a riconoscere quali attività aiutano a riposare anche dopo una giornata di lavoro.",
+                            "Il libro tratta il riposo in generale. La possibilità di ritagliarsi del tempo dipende anche dai turni e dagli impegni di cura.",
+                            "https://www.amazon.it/-/en/potere-riposo-Ottenere-lavorando-meno/dp/8807090937?crid=3CSNF4Y3NM9H&dib=eyJ2IjoiMSJ9.MiWwmxzhW_eI7MvCAy0IUw.Z3v5tLPkElG6H3-iNQNlB5bmHvk0q-CH-K92dzoP1Z4&dib_tag=se&keywords=9788807090936&qid=1798380388&sprefix=9788807090936%2Caps%2C228&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=c9499ab5c128a10e28b80dcb3c3b0136&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Lavorare troppo. Riconoscere e contrastare il workaholismo",
+                            "Paola Spagnoli, Cristian Balducci",
+                            "Esplora come carichi, tecnologie e aspettative di reperibilità possano rendere difficile staccare dal lavoro nel tempo libero.",
+                            "Il volume si concentra sul lavoro compulsivo. Pensare al lavoro dopo il turno, da solo, non indica una dipendenza.",
+                            "https://www.amazon.it/-/en/Lavorare-troppo-Riconoscere-contrastare-workaholismo/dp/8815388664?dib=eyJ2IjoiMSJ9.cbwqOT-wD9uI3-9Ie_9vfw.PHuId_VLGG9ZsHCEy-JhBIC3RtUqKO31Bdt2YZockTE&dib_tag=se&keywords=9788815388667&qid=1798380332&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=c8f17ecdf0b30bbd6cddc8c1e4fdbf9e&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("coinvolgimento-lavoro", List.of(
                     new RecommendedReading(
                             "Engagement: la passione nel lavoro",

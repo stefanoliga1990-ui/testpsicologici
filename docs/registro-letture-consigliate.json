@@ -4717,7 +4717,84 @@
         }
       ]
     },
-    { "topicId": "recupero-dopo-lavoro", "testId": "recupero-dopo-lavoro", "guideSlug": "recupero-dopo-lavoro", "title": "Recupero dopo il lavoro", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "recupero-dopo-lavoro",
+      "testId": "recupero-dopo-lavoro",
+      "guideSlug": "recupero-dopo-lavoro",
+      "title": "Recupero dopo il lavoro",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [
+        "Riposo nella vita quotidiana",
+        "Difficoltà a staccare dal lavoro"
+      ],
+      "fallbackRationale": "Il recupero dopo il turno comprende sia la possibilità di riposare sia quella di lasciare da parte i pensieri di lavoro. Danon tratta le pause e il tempo libero, mentre Spagnoli e Balducci esaminano cosa rende difficile smettere di lavorare. Le due prospettive non esauriscono le esperienze di recupero.",
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Il potere del riposo",
+          "subtitle": "Ottenere di più, lavorando di meno",
+          "authors": [
+            "Marcella Danon"
+          ],
+          "publisher": "Feltrinelli",
+          "isbn13": "9788807090936",
+          "publicationYear": 2017,
+          "format": "brossura",
+          "editorialRole": "Saggio divulgativo sul riposo e sulle pause",
+          "audience": "Adulti interessati al riposo nella vita quotidiana",
+          "description": "Invita a osservare come si alternano impegni e pause e a riconoscere quali attività aiutano a riposare anche dopo una giornata di lavoro.",
+          "limit": "Il libro tratta il riposo in generale. La possibilità di ritagliarsi del tempo dipende anche dai turni e dagli impegni di cura.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Feltrinelli",
+              "url": "https://www.feltrinellieditore.it/opera/il-potere-del-riposo/"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8807090937",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/potere-riposo-Ottenere-lavorando-meno/dp/8807090937?crid=3CSNF4Y3NM9H&dib=eyJ2IjoiMSJ9.MiWwmxzhW_eI7MvCAy0IUw.Z3v5tLPkElG6H3-iNQNlB5bmHvk0q-CH-K92dzoP1Z4&dib_tag=se&keywords=9788807090936&qid=1798380388&sprefix=9788807090936%2Caps%2C228&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=c9499ab5c128a10e28b80dcb3c3b0136&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Lavorare troppo",
+          "subtitle": "Riconoscere e contrastare il workaholismo",
+          "authors": [
+            "Paola Spagnoli",
+            "Cristian Balducci"
+          ],
+          "publisher": "il Mulino",
+          "isbn13": "9788815388667",
+          "publicationYear": 2024,
+          "format": "brossura",
+          "editorialRole": "Introduzione alla psicologia del lavoro e al lavoro compulsivo",
+          "audience": "Lavoratori e responsabili di organizzazioni",
+          "description": "Esplora come carichi, tecnologie e aspettative di reperibilità possano rendere difficile staccare dal lavoro nel tempo libero.",
+          "limit": "Il volume si concentra sul lavoro compulsivo. Pensare al lavoro dopo il turno, da solo, non indica una dipendenza.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale il Mulino",
+              "url": "https://www.mulino.it/isbn/9788815388667"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8815388664",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Lavorare-troppo-Riconoscere-contrastare-workaholismo/dp/8815388664?dib=eyJ2IjoiMSJ9.cbwqOT-wD9uI3-9Ie_9vfw.PHuId_VLGG9ZsHCEy-JhBIC3RtUqKO31Bdt2YZockTE&dib_tag=se&keywords=9788815388667&qid=1798380332&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=c8f17ecdf0b30bbd6cddc8c1e4fdbf9e&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "stress-percepito", "testId": "stress-percepito", "guideSlug": "stress-percepito", "title": "Stress percepito", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "sonno-riposo", "testId": "sonno-riposo", "guideSlug": "sonno-riposo", "title": "Sonno e riposo: tempo, continuità e sonnolenza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "rapporto-rabbia", "testId": "rapporto-rabbia", "guideSlug": "rapporto-rabbia", "title": "Rabbia: come nasce, si esprime e persiste", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
