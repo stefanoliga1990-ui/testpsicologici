@@ -1374,11 +1374,11 @@
         "reason": "Scelta editoriale: solo approfondimento."
       },
       "workflow": {
-        "status": "PENDING",
-        "attempts": 0,
-        "lastAttemptAt": null,
-        "completedAt": null,
-        "commitHash": null,
+        "status": "COMPLETED",
+        "attempts": 1,
+        "lastAttemptAt": "2026-12-28T18:01:55+01:00",
+        "completedAt": "2026-12-28T18:01:55+01:00",
+        "commitHash": "35026292e27be2ae22a4bf5b9a7a6cbdcfe9f711",
         "blockReason": null
       }
     }
