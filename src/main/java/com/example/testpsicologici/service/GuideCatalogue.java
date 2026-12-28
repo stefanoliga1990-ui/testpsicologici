@@ -5797,6 +5797,39 @@ public class GuideCatalogue {
                             new GuideReference("Protecting your mental health — Commissione europea", "https://commission.europa.eu/digital-life/protecting-your-mental-health_en", "Orientamento istituzionale su notifiche, scelta dei contenuti, pause e sonno; suggerimenti generali, non interventi clinici verificati per il doomscrolling."))
             ),
             new InformationGuide(
+                    "gioco-azzardo-danni-supporto", "gioco-azzardo-danni-supporto",
+                    "Gioco d’azzardo",
+                    "Gioco d’azzardo: riconoscere i danni e trovare supporto",
+                    "Gioco d’azzardo: perdite e aiuto in Italia | Spazio Test",
+                    "Come riconoscere la rincorsa delle perdite, proteggere le spese quotidiane e trovare aiuto in Italia per chi gioca e per i familiari.",
+                    "Dopo aver perso i soldi della bolletta, una nuova puntata può sembrare il modo più rapido per rimetterli sul conto. È proprio in quel momento che fermarsi e parlare con qualcuno può fare la differenza. Questa guida non contiene questionario, punteggi o profili.",
+                    List.of(
+                            new GuideSection("Contatti", "Dove trovare aiuto in Italia", List.of(
+                                    "Puoi chiamare il Telefono Verde dell’Istituto Superiore di Sanità al numero 800 558822. Il servizio è gratuito e anonimo, attivo dal lunedì al venerdì, esclusi i festivi, dalle 10 alle 16. Puoi chiamare anche se a giocare è una persona a te vicina.",
+                                    "Puoi iniziare così: «Ho usato per il gioco dei soldi che mi servono questa settimana e ho paura di rifarlo». Chi risponde può aiutarti a individuare un servizio vicino a casa. Puoi anche rivolgerti al servizio per le dipendenze della tua ASL, chiamato spesso SerD, o al medico di famiglia.",
+                                    "Se dopo una perdita pensi di toglierti la vita, cerca subito aiuto e chiedi a una persona fidata di restare con te. In caso di pericolo immediato in Italia chiama il 112 o vai al pronto soccorso senza aspettare che apra il Telefono Verde."), List.of()),
+                            new GuideSection("Perdite", "Quando lo scopo diventa tornare in pari", List.of(
+                                    "Prima della partita avevi deciso di spendere una certa cifra. Dopo averla persa, quella cifra diventa la somma che senti di dover rivincere. Questo cambiamento di obiettivo si chiama rincorsa delle perdite. Può avvenire in pochi minuti oppure portarti a riaprire il conto di gioco il giorno dopo.",
+                                    "La perdita precedente non rende più probabile una vincita al giro successivo di una roulette regolare. Se usi il denaro rimasto per tentare di recuperare quello che manca, esponi a un’altra perdita anche la parte che potevi ancora usare per pagare la bolletta."), List.of()),
+                            new GuideSection("Conseguenze", "Il costo di una scadenza rimandata", List.of(
+                                    "La stessa cifra può avere effetti molto diversi a seconda di quali spese deve coprire. Un pagamento saltato può comportare una penale, un prestito può impegnare lo stipendio successivo e una spesa per la salute può essere rinviata. È possibile chiedere sostegno già al primo danno concreto.",
+                                    "Anche il tempo conta. Passare la sera a controllare le quote può togliere spazio al sonno o alla cura dei figli. Se il denaro è condiviso, scoprire che manca solo al momento di pagare può compromettere la fiducia anche quando il debito viene poi saldato."), List.of()),
+                            new GuideSection("Protezione", "Separare la bolletta dalla prossima puntata", List.of(
+                                    "Prima di fare un altro versamento, chiudi l’app e annota quanto hai ancora a disposizione, quali pagamenti scadono e quanto manca per coprirli. Se puoi, paga direttamente le spese essenziali. Se la cifra non basta, contatta il fornitore per conoscere le possibilità di rateizzazione.",
+                                    "Puoi disattivare i messaggi promozionali, attivare strumenti di autoesclusione e chiedere alla banca se offre un blocco dei pagamenti verso operatori di gioco. Un blocco sulla carta può lasciare aperti altri canali, come il contante. Parlane con il servizio che ti segue per capire quali situazioni restano difficili."), List.of()),
+                            new GuideSection("Familiari", "Offrire aiuto e mettere un limite ai prestiti", List.of(
+                                    "Scegli un momento tranquillo e parti da un fatto verificabile. Per esempio, «Ho visto che la bolletta è scaduta. Posso chiamare il fornitore insieme a te, ma non posso prestarti altro denaro». Puoi offrire compagnia durante la telefonata al servizio e proteggere le spese di casa.",
+                                    "Se vivi nell’incertezza per i debiti o fai fatica a dormire, puoi chiedere sostegno per te anche se chi gioca rifiuta aiuto. Se temi minacce o violenza, dai priorità alla tua sicurezza ed evita di affrontare da solo la discussione sul denaro. In caso di pericolo immediato chiama il 112."), List.of())
+                    ),
+                    null,
+                    "La guida segue una bolletta rimasta scoperta dalla tentazione di recuperare la perdita fino alla telefonata al fornitore. Mostra come un familiare possa offrire un aiuto concreto e fissare un limite ai prestiti nella stessa conversazione.",
+                    List.of(
+                            new GuideReference("Telefono Verde Nazionale per le problematiche legate al Gioco d’Azzardo — Istituto Superiore di Sanità (2023)", "https://amministrazionetrasparente.iss.it/wp-content/uploads/2020/06/23052023Telefono-Verde-Gioco-dAzzardo.pdf", "Scheda italiana sul numero gratuito, sugli orari e sul servizio di orientamento. Le disponibilità dei centri territoriali possono cambiare."),
+                            new GuideReference("Il banco vince sempre — Regione Emilia-Romagna", "https://salute.regione.emilia-romagna.it/dipendenze-patologiche/Ilbancovincesempre_RegioneER_web.pdf/%40%40download/file/Ilbancovincesempre_RegioneER_web.pdf", "Materiale italiano di prevenzione sulle perdite e sulle difficoltà dei familiari. Le indicazioni regionali sui servizi non valgono automaticamente in tutta Italia."),
+                            new GuideReference("Gambling-related harms: identification, assessment and management — NICE NG248 (2025)", "https://www.nice.org.uk/guidance/ng248/resources/gamblingrelated-harms-identification-assessment-and-management-pdf-66143963317957", "Linea guida britannica sulle barriere di accesso al gioco, sul supporto ai familiari e sulla sicurezza dopo una perdita. I percorsi di cura sono locali."),
+                            new GuideReference("Gambling — Organizzazione mondiale della sanità (2024)", "https://www.who.int/news-room/fact-sheets/detail/gambling", "Sintesi internazionale sui danni economici e relazionali anche sotto la soglia diagnostica. I dati globali non descrivono il singolo caso."))
+            ),
+            new InformationGuide(
                     "misofonia", "misofonia",
                     "Misofonia",
                     "Misofonia: quando suoni specifici provocano reazioni intense",

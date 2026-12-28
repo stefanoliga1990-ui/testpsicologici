@@ -111,7 +111,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("preoccupazione-clima", history("2026-12-23", "2026-12-23")),
             entry("lutto-dopo-una-perdita", history("2026-12-25", "2026-12-25")),
             entry("attacchi-panico-agorafobia", history("2026-12-26", "2026-12-26")),
-            entry("misofonia", history("2026-12-27", "2026-12-27"))
+            entry("misofonia", history("2026-12-27", "2026-12-27")),
+            entry("gioco-azzardo-danni-supporto", history("2026-12-28", "2026-12-28"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {
