@@ -5797,6 +5797,38 @@ public class GuideCatalogue {
                             new GuideReference("Protecting your mental health — Commissione europea", "https://commission.europa.eu/digital-life/protecting-your-mental-health_en", "Orientamento istituzionale su notifiche, scelta dei contenuti, pause e sonno; suggerimenti generali, non interventi clinici verificati per il doomscrolling."))
             ),
             new InformationGuide(
+                    "perimenopausa-benessere-psicologico", "perimenopausa-benessere-psicologico",
+                    "Perimenopausa e benessere psicologico",
+                    "Perimenopausa e benessere psicologico: umore, sonno e vita quotidiana",
+                    "Perimenopausa: umore, sonno e vita quotidiana | Spazio Test",
+                    "Come possono cambiare il ciclo, il sonno e l’umore in perimenopausa e quali esempi portare al medico per parlare di ciò che pesa di più.",
+                    "Ti svegli accaldata nel cuore della notte. Al mattino devi rileggere più volte una mail che di solito avresti scritto in pochi minuti. Altre volte dormi bene eppure ti senti giù. Raccontare anche queste differenze aiuta a capire da dove partire. Questa guida non contiene questionario, punteggi o profili.",
+                    List.of(
+                            new GuideSection("Transizione", "I cambiamenti possono iniziare mentre hai ancora le mestruazioni", List.of(
+                                    "La perimenopausa è il periodo di transizione intorno all’ultima mestruazione. Puoi notare che tra un ciclo e il successivo passano meno giorni del solito, poi più settimane. In questa fase possono comparire vampate di calore o sudorazioni notturne. I cambiamenti possono presentarsi in momenti diversi.",
+                                    "Dai 45 anni, se sei in buona salute e insieme a cambiamenti del ciclo sono comparse da poco vampate o sudorazioni, il medico può spesso riconoscere la perimenopausa attraverso il colloquio, senza esami ormonali di routine. Se hai meno di 45 anni o usi contraccettivi ormonali, segnalalo al medico perché può cambiare il modo di valutare questi segnali."), List.of()),
+                            new GuideSection("Sonno", "Che cosa succede dopo il risveglio", List.of(
+                                    "Una sudorazione può costringerti a cambiare la maglietta e poi lasciarti sveglia a lungo. In altre notti puoi aprire gli occhi senza avvertire caldo. Per chi ti ascolta è utile sapere sia cosa ricordi del risveglio sia quanto ti è stato difficile riprendere sonno.",
+                                    "Il giorno dopo la stanchezza può rendere più faticoso concentrarsi o seguire una conversazione. Se dormi male anche nelle notti senza vampate, racconta anche quelle. Il medico potrà considerare altre possibili ragioni del sonno interrotto."), List.of()),
+                            new GuideSection("Umore", "Quando la tristezza si fa sentire anche dopo una buona notte", List.of(
+                                    "In alcune giornate puoi sentirti più irritabile dopo aver dormito poco. In altre puoi perdere interesse per attività che di solito aspetti con piacere, anche quando ti senti riposata. Vale la pena descrivere quanto durano questi cambiamenti e se incidono sui rapporti o sugli impegni quotidiani.",
+                                    "Una revisione del 2024 ha riunito 17 studi che hanno seguito nel tempo oltre 16 mila donne. Nel confronto con la fase precedente, durante la perimenopausa sono risultati più frequenti i sintomi depressivi o le diagnosi di depressione. Gli studi hanno usato criteri diversi per definire le fasi. Questa associazione di gruppo non spiega perché una singola persona si senta giù."), List.of()),
+                            new GuideSection("Colloquio", "Un esempio da portare alla visita", List.of(
+                                    "Puoi iniziare da una settimana concreta. «Da qualche mese il ciclo è meno regolare. Questa settimana mi sono svegliata tre notti, due volte sudata. Dopo quelle notti ho fatto fatica a concentrarmi al lavoro. Domenica avevo dormito bene, ma ho rinunciato alla passeggiata con le amiche perché non ne avevo voglia».",
+                                    "Per prepararti puoi annotare le date delle mestruazioni che ricordi, i risvegli e un’attività che è diventata più difficile. Aggiungi eventuali cambiamenti nei turni di lavoro, nelle responsabilità familiari o nei farmaci che assumi. Puoi andare alla visita anche se hai solo un episodio da raccontare."), List.of()),
+                            new GuideSection("Sostegno", "Quando chiedere aiuto per il sonno o per l’umore", List.of(
+                                    "Se la stanchezza limita le tue giornate o se la tristezza e la perdita di interesse persistono, parlane con il medico di famiglia. Puoi rivolgerti anche al consultorio o al ginecologo per i cambiamenti del ciclo e le vampate. Puoi chiedere sostegno mentre hai ancora le mestruazioni.",
+                                    "Se l’umore è la difficoltà principale, dillo all’inizio della visita. Il medico può valutare con te se serve un approfondimento per depressione e discutere le opzioni di cura tenendo conto anche del sonno e delle tue preferenze. Uno psicologo può aiutarti a esplorare come questi cambiamenti incidono sulla tua vita."), List.of())
+                    ),
+                    null,
+                    "La guida mette a confronto una mattina di lavoro dopo un risveglio con sudorazione e una domenica di scarso interesse dopo una notte tranquilla. L’esempio mostra come raccontare al medico anche gli episodi che seguono andamenti diversi.",
+                    List.of(
+                            new GuideReference("Età post fertile — Ministero della Salute", "https://www.salute.gov.it/new/it/tema/salute-della-donna/eta-post-fertile/", "Pagina istituzionale italiana sui cambiamenti del ciclo che possono precedere la menopausa. Non permette di attribuire una singola irregolarità alla transizione."),
+                            new GuideReference("Menopause: identification and management — NICE NG23 (2015, aggiornamento 2026)", "https://www.nice.org.uk/guidance/ng23/resources/menopause-identification-and-management-pdf-1837330217413", "Linea guida britannica sul riconoscimento clinico dopo i 45 anni, sui risvegli e sulla distinzione tra sintomi depressivi e depressione. Il percorso individuale richiede una valutazione."),
+                            new GuideReference("The risk of depression in the menopausal stages: A systematic review and meta-analysis — Badawy e colleghi (2024)", "https://pubmed.ncbi.nlm.nih.gov/38642901/", "Revisione di 17 coorti prospettiche sulle diverse fasi della transizione. Le differenze nelle definizioni e nelle misure limitano il confronto e la previsione individuale."),
+                            new GuideReference("Symptoms of menopause and perimenopause — NHS", "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/", "Sintesi sanitaria britannica su sudorazioni notturne, sonno, stanchezza e concentrazione. Descrive esperienze possibili senza stabilirne la causa individuale."))
+            ),
+            new InformationGuide(
                     "gioco-azzardo-danni-supporto", "gioco-azzardo-danni-supporto",
                     "Gioco d’azzardo",
                     "Gioco d’azzardo: riconoscere i danni e trovare supporto",
