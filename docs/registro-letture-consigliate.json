@@ -4795,7 +4795,82 @@
         }
       ]
     },
-    { "topicId": "stress-percepito", "testId": "stress-percepito", "guideSlug": "stress-percepito", "title": "Stress percepito", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "stress-percepito",
+      "testId": "stress-percepito",
+      "guideSlug": "stress-percepito",
+      "title": "Stress percepito",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Stop allo stress",
+          "subtitle": "Guida pratica per gestire meglio tempo ed energia",
+          "authors": [
+            "Marcella Danon"
+          ],
+          "publisher": "Feltrinelli",
+          "isbn13": "9788807889264",
+          "publicationYear": 2017,
+          "format": "tascabile",
+          "editorialRole": "Guida divulgativa alla gestione dello stress quotidiano",
+          "audience": "Adulti interessati a riconoscere le pressioni quotidiane",
+          "description": "Propone di osservare come si distribuiscono gli impegni nella giornata e quanta energia resta per affrontare gli imprevisti.",
+          "limit": "I suggerimenti sulla gestione del tempo dipendono dai margini di scelta personali. Alcune pressioni richiedono cambiamenti nel contesto.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Feltrinelli",
+              "url": "https://www.feltrinellieditore.it/opera/stop-allo-stress-1/"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8807889269",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Stop-allo-stress-Marcella-Danon/dp/8807889269?dib=eyJ2IjoiMSJ9.h626RM_Dg4sblk77kv_VLQ.EtzYrsB-Gz84Sq1eoBmns2lYIHcMMWlpUSvQlh6RnTo&dib_tag=se&keywords=9788807889264&qid=1798466509&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=e0d26c68da62791b792c03320fb81185&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Colpire lo stress: il coping",
+          "subtitle": "Teorie, ricerche, strumenti",
+          "authors": [
+            "Andrea Laudadio",
+            "Javier Fiz Pérez"
+          ],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788856835144",
+          "publicationYear": 2011,
+          "format": "cartaceo",
+          "editorialRole": "Monografia di psicologia sulle strategie di fronteggiamento",
+          "audience": "Studenti e professionisti interessati alla psicologia dello stress",
+          "description": "Esamina come cambia il modo di affrontare lo stress quando si può intervenire sul problema o quando resta soprattutto da gestire la risposta emotiva.",
+          "limit": "Il volume approfondisce le strategie di risposta. Gli strumenti che presenta misurano aspetti diversi dallo stress percepito e non servono a interpretare il risultato del test.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale FrancoAngeli",
+              "url": "https://francoangeli.it/Libro/Colpire-lo-stress%3A-il-coping?Id=18948"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8856835142",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Colpire-stress-coping-ricerche-strumenti/dp/8856835142?crid=3AXD097WZ2917&dib=eyJ2IjoiMSJ9.ikcjU2lY4eB6gxteJtQCYQ.PChyQhsGT44SLdhOvhb-mHttBNTJU8kMnXk_qhtuWyU&dib_tag=se&keywords=9788856835144&qid=1798466577&sprefix=9788856835144%2Caps%2C276&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=6a1ba02cff00dd754b054ec328622ba6&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED",
+            "editionNote": "Prima edizione 2011 e ristampa 2012 secondo FrancoAngeli. Amazon indica 14 luglio 2016 per lo stesso ISBN cartaceo."
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "sonno-riposo", "testId": "sonno-riposo", "guideSlug": "sonno-riposo", "title": "Sonno e riposo: tempo, continuità e sonnolenza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "rapporto-rabbia", "testId": "rapporto-rabbia", "guideSlug": "rapporto-rabbia", "title": "Rabbia: come nasce, si esprime e persiste", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "confronto-sociale", "testId": "confronto-sociale", "guideSlug": "confronto-sociale", "title": "Confronto sociale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

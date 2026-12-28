@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("stress-percepito", List.of(
+                    new RecommendedReading(
+                            "Stop allo stress. Guida pratica per gestire meglio tempo ed energia",
+                            "Marcella Danon",
+                            "Propone di osservare come si distribuiscono gli impegni nella giornata e quanta energia resta per affrontare gli imprevisti.",
+                            "I suggerimenti sulla gestione del tempo dipendono dai margini di scelta personali. Alcune pressioni richiedono cambiamenti nel contesto.",
+                            "https://www.amazon.it/-/en/Stop-allo-stress-Marcella-Danon/dp/8807889269?dib=eyJ2IjoiMSJ9.h626RM_Dg4sblk77kv_VLQ.EtzYrsB-Gz84Sq1eoBmns2lYIHcMMWlpUSvQlh6RnTo&dib_tag=se&keywords=9788807889264&qid=1798466509&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=e0d26c68da62791b792c03320fb81185&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Colpire lo stress: il coping. Teorie, ricerche, strumenti",
+                            "Andrea Laudadio, Javier Fiz Pérez",
+                            "Esamina come cambia il modo di affrontare lo stress quando si può intervenire sul problema o quando resta soprattutto da gestire la risposta emotiva.",
+                            "Il volume approfondisce le strategie di risposta. Gli strumenti che presenta misurano aspetti diversi dallo stress percepito e non servono a interpretare il risultato del test.",
+                            "https://www.amazon.it/-/en/Colpire-stress-coping-ricerche-strumenti/dp/8856835142?crid=3AXD097WZ2917&dib=eyJ2IjoiMSJ9.ikcjU2lY4eB6gxteJtQCYQ.PChyQhsGT44SLdhOvhb-mHttBNTJU8kMnXk_qhtuWyU&dib_tag=se&keywords=9788856835144&qid=1798466577&sprefix=9788856835144%2Caps%2C276&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=6a1ba02cff00dd754b054ec328622ba6&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("recupero-dopo-lavoro", List.of(
                     new RecommendedReading(
                             "Il potere del riposo. Ottenere di più, lavorando di meno",
