@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "timezone": "Europe/Rome",
-  "scheduledLocalTime": "22:15",
-  "scheduledLocalDays": ["FRIDAY", "SATURDAY"],
+  "scheduledLocalTime": "13:00",
+  "scheduledLocalDays": ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"],
   "maximumItemsPerDay": 1,
   "selectionPolicy": "FIRST_PENDING_BY_ORDER",
   "questionnaireDefaults": {
@@ -178,24 +178,24 @@
     {
       "order": 13,
       "slug": "positivita-tossica",
-      "workingTitle": "Tendo a imporre una positività che lascia poco spazio alle emozioni?",
+      "workingTitle": "Positività tossica: quando incoraggiare fa sentire inascoltati",
       "sourceTopic": "Toxic positivity",
-      "sourceDescription": "Imporre una lettura positiva anche quando sarebbe appropriato riconoscere emozioni spiacevoli.",
-      "contentMode": "TEST_AND_GUIDE",
+      "sourceDescription": "Prospettiva di chi offre conforto. Confrontare esempi di incoraggiamento e ascolto, mostrare come riparare dopo una frase che minimizza il dolore. Distinguere dalla guida su invalidazione emotiva subita e da ottimismo e gratitudine. Evitare attribuzioni di intenzioni e tratti stabili.",
+      "contentMode": "GUIDE_ONLY",
       "categoryHint": "Emozioni, risorse e benessere",
-      "questionnaire": { "enabled": true, "areaCount": null, "itemCount": null, "answerScale": null, "resultModel": null, "notes": "Non patologizzare ottimismo o speranza; distinguere regolazione, evitamento, comunicazione e invalidazione." },
-      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-10-01T13:16:53+02:00", "completedAt": null, "commitHash": null, "blockReason": "La revisione di scoping del 2026 su toxic positivity (doi:10.1080/02699931.2026.2707485) rileva definizioni non standardizzate, ricerca empirica limitata e pochi strumenti validati. Le quattro dimensioni proposte mescolano soppressione emotiva personale, invalidazione interpersonale, ottimismo irrealistico e felicità esibita; le prime misure pubblicate in campioni indonesiani o turchi adottano strutture diverse e non studiano specificamente la tendenza ad imporre positività ad altri in adulti italiani. Non sono emerse validazioni italiane pertinenti. Il test già presente sull'invalidazione emotiva descrive le esperienze del destinatario, ma non fornisce una base per dedurre o misurare l'intenzione o il comportamento di chi risponde. Un questionario originale con aree e punteggio autonomi confonderebbe costrutti distinti o attribuirebbe stabilità e intenzionalità non dimostrate; la voce resta non implementata in attesa di migliore delimitazione ed evidenze trasferibili." }
+      "questionnaire": { "enabled": false, "reason": "Scelta editoriale: solo approfondimento." },
+      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-10-01T13:16:53+02:00", "completedAt": null, "commitHash": null, "blockReason": null }
     },
     {
       "order": 14,
       "slug": "tratti-associati-psicopatia-adulto",
-      "workingTitle": "Tratti associati alla psicopatia nell'adulto",
+      "workingTitle": "Psicopatia e disturbo antisociale di personalità: perché i termini non sono sinonimi",
       "sourceTopic": "Psicopatia",
-      "sourceDescription": null,
-      "contentMode": "TEST_AND_GUIDE",
+      "sourceDescription": "Confrontare il costrutto di ricerca con la diagnosi clinica, i metodi di valutazione e i limiti delle inferenze sulla pericolosità. Rimandare alla Triade oscura per i tratti subclinici. Evitare profili per riconoscere o etichettare altre persone.",
+      "contentMode": "GUIDE_ONLY",
       "categoryHint": "Personalità e tratti",
-      "questionnaire": { "enabled": true, "areaCount": null, "itemCount": null, "answerScale": null, "resultModel": null, "notes": "Argomento altamente sensibile: definire prospettiva e costrutto, non diagnosticare e bloccare se non è possibile una restituzione informativa responsabile. Esaminare la sovrapposizione e le differenze con il disturbo antisociale di personalità richiesto dall'utente, senza trattare i due costrutti come equivalenti." },
-      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-10-01T13:25:05+02:00", "completedAt": null, "commitHash": null, "blockReason": "Il modello triarchico (disinibizione, antagonismo/meanness e boldness) ha evidenze anche italiane: Sica et al. (2015, doi:10.1016/j.paid.2015.03.015) hanno studiato la TriPM in un campione comunitario di 286 persone. Tuttavia quelle evidenze non validano un nuovo breve questionario originale. La componente boldness ha correlazioni in parte adattive ed un ruolo contestato nel costrutto; non è interpretabile come semplice aumento di problematicità né sommabile senza giustificazione ad antagonismo e disinibizione. Studi su autori di reato distinguono inoltre il modello della psicopatia dai criteri di disturbo antisociale di personalità (Venables et al., 2014, doi:10.1017/S003329171300161X), e non sono trasferibili a un'autovalutazione aperta del pubblico. Con un titolo che richiama una condizione altamente stigmatizzante, un punteggio o profilo breve auto-riferito rischierebbe di suggerire identificazione personale, pericolosità o diagnosi non sostenute. La voce resta non implementata finché non sia definita una finalità e una restituzione distinta, rivedibile da esperti e utenti, che non trasformi singoli tratti o la TriPM in un test diagnostico dell'app." }
+      "questionnaire": { "enabled": false, "reason": "Scelta editoriale: solo approfondimento." },
+      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-10-01T13:25:05+02:00", "completedAt": null, "commitHash": null, "blockReason": null }
     },
     {
       "order": 15,
@@ -1015,56 +1015,44 @@
     {
       "order": 63,
       "slug": "tratti-schizoidi-personalita-adulti",
-      "workingTitle": "Tratti associati al disturbo schizoide di personalità",
+      "workingTitle": "Disturbo schizoide di personalità: come distinguerlo dall’introversione e dal timore del rifiuto",
       "sourceTopic": "Disturbo schizoide di personalità",
-      "sourceDescription": "Esplorare il rapporto con la vicinanza e l'espressione emotiva senza equiparare solitudine scelta o introversione a un disturbo.",
-      "contentMode": "TEST_AND_GUIDE",
+      "sourceDescription": "Confrontare solitudine scelta, desiderio di vicinanza ostacolato dal timore del rifiuto e scarso interesse per i rapporti stretti. Collegare le guide su introversione e personalità evitante. Spiegare i limiti della distinzione e il ruolo del contesto e del funzionamento quotidiano.",
+      "contentMode": "GUIDE_ONLY",
       "categoryHint": "Personalità e tratti",
       "questionnaire": {
-        "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Verificare distinguibilità da introversione, isolamento dovuto al contesto, depressione, neurodivergenza e attaccamento evitante; non forzare un test se non è possibile una restituzione responsabile."
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
       },
-      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:06:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "La validità del disturbo schizoide come categoria autonoma è scarsamente sostenuta (Siever 2012, PMID 23281676; van Hummelen et al. 2014, PMID 25248009). Nello studio italiano SCID-5-PD di Somma et al. 2017 nessun caso categoriale schizoide è stato rilevato: la concordanza di un'intervista clinica non valida un nuovo self-report. Con i contenuti già presenti su introversione, attaccamento evitante, alessitimia, depressione e disponibilità emotiva, una scala originale di vicinanza e distacco non consentirebbe una restituzione specifica del tema senza sovrapposizioni e rischio di patologizzare la solitudine scelta. Serve una delimitazione scientifica e un disegno valutato da esperti prima di proporre il test." }
+      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-12-09T13:06:00+01:00", "completedAt": null, "commitHash": null, "blockReason": null }
     },
     {
       "order": 64,
       "slug": "tratti-schizotipici-personalita-adulti",
-      "workingTitle": "Tratti associati al disturbo schizotipico di personalità",
+      "workingTitle": "Disturbo schizotipico di personalità: esperienze insolite e contesto culturale",
       "sourceTopic": "Disturbo schizotipico di personalità",
-      "sourceDescription": "Esplorare esperienze e modalità relazionali associate al tema, separando credenze, cultura e interpretazioni cliniche.",
-      "contentMode": "TEST_AND_GUIDE",
+      "sourceDescription": "Approfondire esperienze percettive insolite e significati personali attribuiti a eventi comuni, tenendo conto di cultura e pratiche condivise. Distinguere dalla sola sospettosità e dall’ansia sociale. Chiarire la collocazione nei diversi sistemi diagnostici e quando chiedere una valutazione.",
+      "contentMode": "GUIDE_ONLY",
       "categoryHint": "Personalità e tratti",
       "questionnaire": {
-        "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Argomento sensibile: verificare trasferibilità, differenze culturali e rischio di etichettare esperienze insolite; nessuna diagnosi o inferenza di psicosi da un questionario originale. Bloccare se la restituzione non è sostenibile."
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
       },
-      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:10:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "La schizotipia ha evidenza multidimensionale anche in studi italiani e interculturali (Battaglia et al. 1997, DOI 10.1093/schbul/23.1.83; Fonseca-Pedrero et al. 2018, DOI 10.1017/S0033291717001829), ma tali dati riguardano interviste o SPQ e non validano item originali. L'ICD-11 OMS colloca il disturbo schizotipico nello spettro dei disturbi psicotici e richiede di distinguere esperienze percettive e credenze da condizioni cliniche, contesto culturale e pratiche condivise. Un profilo automatico originale con item brevi non può accertare queste distinzioni né restituire responsabilmente esperienze insolite; le componenti relazionali e di sospetto si sovrappongono inoltre a test già pubblicati. Servono progettazione clinica, revisione di esperti e utenti e prove di comprensione prima di proporre il test." }
+      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-12-09T13:10:00+01:00", "completedAt": null, "commitHash": null, "blockReason": null }
     },
     {
       "order": 65,
       "slug": "tratti-istrionici-personalita-adulti",
-      "workingTitle": "Tratti associati al disturbo istrionico di personalità",
+      "workingTitle": "Disturbo istrionico di personalità: espressività, attenzione e stereotipi",
       "sourceTopic": "Disturbo istrionico di personalità",
-      "sourceDescription": "Valutare un contenuto informativo su espressione emotiva e relazione con l'attenzione altrui, senza stereotipi.",
-      "contentMode": "TEST_AND_GUIDE",
+      "sourceDescription": "Spiegare il ruolo della persistenza in contesti diversi e delle difficoltà nel funzionamento. Distinguere espressività, desiderio di attenzione e difficoltà cliniche con esempi attenti agli stereotipi di genere e culturali. Evitare sovrapposizioni con ricerca di approvazione e adattamento sociale.",
+      "contentMode": "GUIDE_ONLY",
       "categoryHint": "Personalità e tratti",
       "questionnaire": {
-        "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Verificare qualità delle evidenze, bias di genere e culturali, e differenza da espressività non problematica o ricerca di approvazione. Non costruire etichette morali o diagnosi da auto-risposte; bloccare se non sostenibile."
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
       },
-      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:13:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "Le evidenze sulla validità del disturbo istrionico come costrutto distinto sono contrastanti: Bakkevig e Karterud (2010, PMID 20728002) hanno rilevato scarsa validità della categoria in un campione clinico norvegese; altri studi descrivono risultati diversi. Uno studio sui giudizi clinici con vignette ha trovato effetti del genere attribuito al caso (Samuel e Widiger 2009), mentre la concordanza tra intervistatori della SCID-5-PD italiana (Somma et al. 2017) non valida un nuovo self-report. Con item originali su attenzione ed espressione emotiva, il profilo automatico non distinguerebbe in modo responsabile espressività e norme culturali da difficoltà personali, né dai test esistenti su approvazione, adattamento sociale e relazioni. Serve una delimitazione del costrutto e una revisione empirica degli item per evitare etichette stereotipate." }
+      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-12-09T13:13:00+01:00", "completedAt": null, "commitHash": null, "blockReason": null }
     },
     {
       "order": 66,
@@ -1087,20 +1075,16 @@
     {
       "order": 67,
       "slug": "nichilismo",
-      "workingTitle": "Nichilismo: quanto sono nichilista",
+      "workingTitle": "Nichilismo esistenziale: che cosa significa pensare che la vita non abbia un senso prestabilito",
       "sourceTopic": "Nichilismo",
-      "sourceDescription": "Esplorare convinzioni e vissuti relativi al significato, ai valori e allo scopo, distinguendo la posizione filosofica dall'esperienza personale di vuoto o disagio.",
-      "contentMode": "TEST_AND_GUIDE",
+      "sourceDescription": "Esplorare la posizione filosofica sul senso universale della vita e la possibilità di coltivare progetti e legami personali. Distinguere questa convinzione dalla ricerca di significato già esplorata in significato-vita, dal vuoto e dall’umore depresso. Evitare interpretazioni cliniche e identitarie.",
+      "contentMode": "GUIDE_ONLY",
       "categoryHint": "Emozioni, risorse e benessere",
       "questionnaire": {
-        "enabled": true,
-        "areaCount": null,
-        "itemCount": null,
-        "answerScale": null,
-        "resultModel": null,
-        "notes": "Prima dell'implementazione definire il costrutto e verificare se un questionario originale sul nichilismo sia scientificamente ed editorialmente sostenibile. Distinguere convinzioni filosofiche, ricerca di significato, disagio esistenziale e umore depresso; verificare la sovrapposizione con significato-vita. Non trattare il nichilismo come disturbo, deficit o rischio clinico e non assegnare un'etichetta identitaria da un punteggio. Se non è possibile una restituzione responsabile, applicare la procedura BLOCKED della coda."
+        "enabled": false,
+        "reason": "Scelta editoriale: solo approfondimento."
       },
-      "workflow": { "status": "BLOCKED", "attempts": 1, "lastAttemptAt": "2026-12-09T13:15:00+01:00", "completedAt": null, "commitHash": null, "blockReason": "Il titolo 'quanto sono nichilista' mescola una posizione filosofica con vissuti di vuoto, umore e ricerca di significato e trasformerebbe un orientamento in un'etichetta identitaria. La Existential Nihilism Scale di Forsythe e Mongrain (2023, DOI 10.1007/s10862-023-10052-w) delimita il nichilismo esistenziale come convinzione ed è unidimensionale con otto item; non giustifica le 2-8 aree e i 10-32 item richiesti per un nuovo test originale dell'app. Le misure italiane reperite su ricerca esistenziale o significato riguardano costrutti diversi, già in parte esplorati nel test 'significato-vita'; unirli al nichilismo produrrebbe scoring e profili non interpretabili. Gli studi sugli stereotipi associati all'etichetta (Scott e Cohen 2021, PMID 33775227) rafforzano la cautela. Occorre ridefinire il mandato editoriale, eventualmente come sola guida filosofica, prima di creare un questionario." }
+      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-12-09T13:15:00+01:00", "completedAt": null, "commitHash": null, "blockReason": null }
     },
     {
       "order": 68,
