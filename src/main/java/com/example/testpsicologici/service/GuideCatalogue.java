@@ -5797,6 +5797,37 @@ public class GuideCatalogue {
                             new GuideReference("Protecting your mental health — Commissione europea", "https://commission.europa.eu/digital-life/protecting-your-mental-health_en", "Orientamento istituzionale su notifiche, scelta dei contenuti, pause e sonno; suggerimenti generali, non interventi clinici verificati per il doomscrolling."))
             ),
             new InformationGuide(
+                    "positivita-tossica", "positivita-tossica",
+                    "Positività tossica",
+                    "Positività tossica: quando incoraggiare fa sentire inascoltati",
+                    "Positività tossica: come offrire conforto | Spazio Test",
+                    "Come rispondere a una delusione, lasciare spazio alle emozioni e riprendere la conversazione dopo un consiglio arrivato troppo presto.",
+                    "Un’amica ti scrive che il suo contratto è finito. Rispondi «Vedrai che troverai di meglio». Lei aggiunge «A me piaceva lavorare lì». In quella seconda frase c’è un’occasione per tornare ad ascoltare. Questa guida non contiene questionario, punteggi o profili.",
+                    List.of(
+                            new GuideSection("Significato", "Quando sentirsi meglio diventa un obbligo", List.of(
+                                    "Si parla di positività tossica quando la richiesta di trovare il lato buono di una situazione lascia così poco spazio alla tristezza, alla rabbia o alla paura che esprimerle diventa difficile. Può succedere anche tra persone che si vogliono bene.",
+                                    "Una revisione del 2026 ha esaminato 59 studi e ha trovato definizioni ancora poco uniformi e pochi strumenti di misura validati. Una frase pronunciata in un momento di imbarazzo dice poco sulle intenzioni di chi la usa. È più utile osservare come prosegue lo scambio, soprattutto quando l’altra persona prova a spiegare che cosa le è mancato."), List.of()),
+                            new GuideSection("Distinzioni", "Chi sceglie di guardare il lato positivo", List.of(
+                                    "Se la tua amica dice «Mi dispiace lasciare i colleghi e sono contenta di averli conosciuti», sta dando spazio a due sentimenti. Se le dici «Dovresti essere grata di aver avuto quel lavoro» mentre racconta la perdita, potrebbe sentirsi in dovere di giustificare la propria tristezza.",
+                                    "L’ottimismo riguarda ciò che ci aspettiamo dal futuro. La gratitudine può riguardare qualcosa di prezioso che abbiamo ricevuto. Entrambe possono accompagnare il dolore. La difficoltà nasce quando, per continuare a essere ascoltati, sembra necessario mostrare di avere già trovato qualcosa di positivo."), List.of()),
+                            new GuideSection("Ascolto", "Riprendere le parole che contano", List.of(
+                                    "Prima di proporre soluzioni puoi riprendere un dettaglio. «Mi avevi raccontato che con quella squadra ti trovavi bene. Ti mancherà lavorare con loro». Poi lascia una pausa. Se l’amica risponde «In realtà mi pesa soprattutto dover ricominciare da zero», ora hai un punto di partenza più preciso.",
+                                    "Riformulare significa restituire con parole tue quello che hai capito, lasciando a chi parla la possibilità di correggerti. Se invece l’amica ti chiede subito aiuto per il curriculum, puoi seguire la sua richiesta. Anche un gesto pratico può essere un modo di ascoltare."), List.of()),
+                            new GuideSection("Riparazione", "Come tornare su una frase detta troppo in fretta", List.of(
+                                    "Puoi ripartire dalla tua risposta. «Prima ti ho detto che troverai di meglio. Ho saltato la parte in cui mi dicevi quanto ci tenevi. Mi dispiace. Se ti va, ti ascolto». Fermati qui per lasciare all’altra persona la scelta di riprendere il discorso.",
+                                    "Se ti viene da aggiungere «Volevo solo aiutarti», prova a rimandare la spiegazione. Potrebbe essere la tua amica a sentirsi ora in dovere di rassicurarti. Se preferisce chiudere la conversazione, puoi rispettare la pausa e scriverle il giorno dopo: «Ho pensato a te. Se ti va di fare due passi, oggi ci sono»."), List.of()),
+                            new GuideSection("Ricerca", "Quanto pesa sentirsi tenuti a essere felici", List.of(
+                                    "In uno studio su 7443 persone in 40 Paesi, chi avvertiva una pressione sociale più forte a essere felice e a evitare la tristezza tendeva a riferire un benessere minore. L’associazione variava tra Paesi. Lo studio ha raccolto le risposte in un unico momento e non permette di stabilire se la pressione abbia causato il disagio.",
+                                    "La ricerca riguardava il clima sociale percepito. Per orientarti in una conversazione concreta puoi osservare se, dopo il tuo incoraggiamento, l’altra persona ha ancora spazio per dire «Oggi sto male». Se è lei a chiederti una parola di speranza, puoi offrirla anche senza fare previsioni: «Non so quando arriverà una nuova occasione. Intanto possiamo cercarla insieme»."), List.of())
+                    ),
+                    null,
+                    "La guida segue lo stesso scambio tra amiche dopo la fine di un contratto. Confronta la gratitudine espressa spontaneamente con quella richiesta da chi ascolta e mostra come tornare sulla prima risposta senza chiedere rassicurazioni.",
+                    List.of(
+                            new GuideReference("Il valore aggiunto delle competenze di counselling per una comunicazione efficace in ambito professionale — EpiCentro, Istituto Superiore di Sanità", "https://www.epicentro.iss.it/guadagnare-salute/formazione/materiali/GS_valore_aggiunto_competenze_counselling.pdf", "Materiale formativo italiano su ascolto attivo e riformulazione. Le conversazioni tra amici sono esempi editoriali, con ruoli diversi da un colloquio professionale."),
+                            new GuideReference("Perceiving societal pressure to be happy is linked to poor well-being, especially in happy nations — Dejonckheere e colleghi (2022)", "https://pubmed.ncbi.nlm.nih.gov/35177625/", "Indagine trasversale su 7443 persone in 40 Paesi. Riguarda la pressione sociale percepita e il benessere. Non stabilisce la causa del disagio individuale."),
+                            new GuideReference("Conceptualising toxic positivity — Premlal e colleghi (2026)", "https://pubmed.ncbi.nlm.nih.gov/42531487/", "Revisione esplorativa di 59 studi sulle definizioni e sui limiti delle misure disponibili. Inquadra la pressione a mostrare felicità senza attribuire tratti stabili a chi parla."))
+            ),
+            new InformationGuide(
                     "perimenopausa-benessere-psicologico", "perimenopausa-benessere-psicologico",
                     "Perimenopausa e benessere psicologico",
                     "Perimenopausa e benessere psicologico: umore, sonno e vita quotidiana",
