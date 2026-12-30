@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "13:00",
   "scheduledLocalDays": ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"],
@@ -195,7 +195,7 @@
       "contentMode": "GUIDE_ONLY",
       "categoryHint": "Personalità e tratti",
       "questionnaire": { "enabled": false, "reason": "Scelta editoriale: solo approfondimento." },
-      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-10-01T13:25:05+02:00", "completedAt": null, "commitHash": null, "blockReason": null }
+      "workflow": { "status": "COMPLETED", "attempts": 2, "lastAttemptAt": "2026-12-30T13:05:05+01:00", "completedAt": "2026-12-30T13:05:05+01:00", "commitHash": "6fd3f993584ebbe19b4374a248b93e2bfc44c533", "blockReason": null }
     },
     {
       "order": 15,
