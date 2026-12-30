@@ -114,7 +114,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("misofonia", history("2026-12-27", "2026-12-27")),
             entry("gioco-azzardo-danni-supporto", history("2026-12-28", "2026-12-28")),
             entry("perimenopausa-benessere-psicologico", history("2026-12-28", "2026-12-28")),
-            entry("positivita-tossica", history("2026-12-29", "2026-12-29"))
+            entry("positivita-tossica", history("2026-12-29", "2026-12-29")),
+            entry("tratti-associati-psicopatia-adulto", history("2026-12-30", "2026-12-30"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {
