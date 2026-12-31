@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("hoovering", List.of(
+                    new RecommendedReading(
+                            "L’arte di riparare un cuore. Superare la fine di un amore e tornare a vivere felici",
+                            "Duccio Baroni",
+                            "Propone esercizi per riflettere su ciò che manca dopo una rottura e su ciò che si cerca in una relazione. Sono due domande diverse che possono tornare quando un ex partner si rifà vivo.",
+                            "Il libro si concentra sull’esperienza di chi affronta la separazione. Non permette di dedurre le intenzioni di chi riprende i contatti.",
+                            "https://www.amazon.it/-/en/riparare-cuore-Superare-tornare-vivere/dp/8859020514?crid=37VH54FXKPOLD&dib=eyJ2IjoiMSJ9.oWVGYUKD0BvsvzCUTeV4XA.Kn6Y9zEa1Qfnhq80_RWGGQC3ftg1ZniknQ9M-V0Vcdg&dib_tag=se&keywords=9788859020516&qid=1798712796&sprefix=9788859020516%2Caps%2C552&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=eeeaca19dd1a3ca9f119813e69da3b42&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Impara a dire di no. L’arte di stabilire dei confini e trasformare la nostra vita",
+                            "Nedra Glover Tawwab",
+                            "Aiuta a riconoscere quando il timore di deludere qualcuno pesa sulla scelta di rispondere. Gli esempi mostrano come esprimere un limite anche quando dire di no fa sentire in colpa.",
+                            "Non è necessario rispondere per ribadire un limite. Se i contatti provocano paura o ci sono minacce, la priorità è la sicurezza e può servire un aiuto specializzato.",
+                            "https://www.amazon.it/-/en/Impara-stabilire-confini-trasformare-nostra/dp/8855056220?crid=CU67NG2YNDFZ&dib=eyJ2IjoiMSJ9.PiaC9XNmAkIn1U7U2xE-BA.GmhiLpQPrTy5aUyE1KQqEYn8ak5hCab51LtaPfvjlWU&dib_tag=se&keywords=9788855056229&qid=1798712854&sprefix=9788855056229%2Caps%2C738&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=d3c775f23f20c0f15c34508bd03f2aa7&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("confronto-sociale", List.of(
                     new RecommendedReading(
                             "La vita quotidiana come laboratorio di psicologia sociale",
