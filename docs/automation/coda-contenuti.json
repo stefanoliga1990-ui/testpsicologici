@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "queueId": "spazio-test-daily-content",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "timezone": "Europe/Rome",
   "scheduledLocalTime": "13:00",
   "scheduledLocalDays": ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"],
@@ -1024,7 +1024,7 @@
         "enabled": false,
         "reason": "Scelta editoriale: solo approfondimento."
       },
-      "workflow": { "status": "PENDING", "attempts": 1, "lastAttemptAt": "2026-12-09T13:06:00+01:00", "completedAt": null, "commitHash": null, "blockReason": null }
+      "workflow": { "status": "COMPLETED", "attempts": 2, "lastAttemptAt": "2026-12-31T13:13:43+01:00", "completedAt": "2026-12-31T13:13:43+01:00", "commitHash": "de37c65651f6948097afef46c0d2fb9cbd9fc6f6", "blockReason": null }
     },
     {
       "order": 64,
