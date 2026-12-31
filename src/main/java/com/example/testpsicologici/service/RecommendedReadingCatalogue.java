@@ -1180,6 +1180,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("stili-decisionali", List.of(
+                    new RecommendedReading(
+                            "Saper decidere. Intuizioni, ragione e impulsività",
+                            "Rino Rumiati",
+                            "Quando vale la pena cercare altre informazioni? Rumiati esplora come la fatica di scegliere, le emozioni e le prime impressioni entrano nel confronto tra alternative.",
+                            "Gli esempi aiutano a ragionare su singole scelte. La rapidità con cui si decide, da sola, non dice se una decisione sia impulsiva.",
+                            "https://www.amazon.it/-/en/Saper-decidere-Intuizioni-ragione-impulsivit%C3%A0/dp/881528673X?crid=1CZVFSOBTLE08&dib=eyJ2IjoiMSJ9.rMn0j_8KGY8Hc4aimUC3kA.X7YvukXHpxHlafXb0QebA8rq4G2niBDNWbgNSjwmqnQ&dib_tag=se&keywords=9788815286734&qid=1798725862&sprefix=9788815286734%2Caps%2C322&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=ceab6f2d420dfc86814de6e92af897bc&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Decidere",
+                            "Lorenzo Tesio",
+                            "Confronta la ricerca della soluzione migliore con la scelta della prima alternativa soddisfacente. Presenta anche la tecnica dell’avvocato del diavolo per mettere alla prova una proposta ascoltando un parere contrario.",
+                            "Il volume riguarda soprattutto le organizzazioni. I cinque stili descritti nel libro non sono una chiave per interpretare il risultato del questionario.",
+                            "https://www.amazon.it/-/en/Decidere-Lorenzo-Tesio/dp/8870788946?crid=2JXYE8Z81P4ZN&dib=eyJ2IjoiMSJ9._d9v6Ty4aqRvZcLzNyssqg.OZtYusWhe4opTxH_OiBdoxUZEas51BHadrLIYiq-HxQ&dib_tag=se&keywords=9788870788945&qid=1798725907&sprefix=9788870788945%2Caps%2C403&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=89707061681e4b0ef9d0500fd09ac5bc&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("confronto-sociale", List.of(
                     new RecommendedReading(
                             "La vita quotidiana come laboratorio di psicologia sociale",

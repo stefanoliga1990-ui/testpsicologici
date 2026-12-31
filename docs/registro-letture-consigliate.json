@@ -5184,7 +5184,80 @@
         }
       ]
     },
-    { "topicId": "stili-decisionali", "testId": "stili-decisionali", "guideSlug": "stili-decisionali", "title": "Stili decisionali", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
+    {
+      "topicId": "stili-decisionali",
+      "testId": "stili-decisionali",
+      "guideSlug": "stili-decisionali",
+      "title": "Stili decisionali",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Saper decidere",
+          "subtitle": "Intuizioni, ragione e impulsività",
+          "authors": [
+            "Rino Rumiati"
+          ],
+          "publisher": "il Mulino",
+          "isbn13": "9788815286734",
+          "publicationYear": 2020,
+          "format": "brossura",
+          "editorialRole": "Introduzione divulgativa al rapporto fra intuizione e ragionamento nelle scelte",
+          "audience": "Lettori adulti interessati alle decisioni quotidiane",
+          "description": "Quando vale la pena cercare altre informazioni? Rumiati esplora come la fatica di scegliere, le emozioni e le prime impressioni entrano nel confronto tra alternative.",
+          "limit": "Gli esempi aiutano a ragionare su singole scelte. La rapidità con cui si decide, da sola, non dice se una decisione sia impulsiva.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale il Mulino",
+              "url": "https://www.mulino.it/isbn/9788815286734"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "881528673X",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Saper-decidere-Intuizioni-ragione-impulsivit%C3%A0/dp/881528673X?crid=1CZVFSOBTLE08&dib=eyJ2IjoiMSJ9.rMn0j_8KGY8Hc4aimUC3kA.X7YvukXHpxHlafXb0QebA8rq4G2niBDNWbgNSjwmqnQ&dib_tag=se&keywords=9788815286734&qid=1798725862&sprefix=9788815286734%2Caps%2C322&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=ceab6f2d420dfc86814de6e92af897bc&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Decidere",
+          "subtitle": null,
+          "authors": [
+            "Lorenzo Tesio"
+          ],
+          "publisher": "Raffaello Cortina Editore",
+          "isbn13": "9788870788945",
+          "publicationYear": 2004,
+          "format": "brossura",
+          "editorialRole": "Approfondimento sulle strategie decisionali nelle organizzazioni",
+          "audience": "Studenti e adulti interessati alle decisioni sul lavoro e nei gruppi",
+          "description": "Confronta la ricerca della soluzione migliore con la scelta della prima alternativa soddisfacente. Presenta anche la tecnica dell’avvocato del diavolo per mettere alla prova una proposta ascoltando un parere contrario.",
+          "limit": "Il volume riguarda soprattutto le organizzazioni. I cinque stili descritti nel libro non sono una chiave per interpretare il risultato del questionario.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Raffaello Cortina Editore",
+              "url": "https://www.raffaellocortina.it/scheda-libro/lorenzo-tesio/decidere-9788870788945-398.html"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8870788946",
+            "formatVerified": "Perfect Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Decidere-Lorenzo-Tesio/dp/8870788946?crid=2JXYE8Z81P4ZN&dib=eyJ2IjoiMSJ9._d9v6Ty4aqRvZcLzNyssqg.OZtYusWhe4opTxH_OiBdoxUZEas51BHadrLIYiq-HxQ&dib_tag=se&keywords=9788870788945&qid=1798725907&sprefix=9788870788945%2Caps%2C403&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=89707061681e4b0ef9d0500fd09ac5bc&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "tratti-paranoidi-personalita-adulti", "testId": "tratti-paranoidi-personalita-adulti", "guideSlug": "disturbo-paranoide-personalita", "title": "Tratti associati al disturbo paranoide di personalità", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "carico-caregiver-familiare", "testId": "carico-caregiver-familiare", "guideSlug": "carico-caregiver-familiare", "title": "Carico del caregiver familiare nella demenza: tempo, fatica e sostegno", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "solitudine-emotiva-sociale", "testId": "solitudine-emotiva-sociale", "guideSlug": "solitudine-emotiva-sociale", "title": "Solitudine emotiva e sociale: legami, appartenenza e sostegno", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
