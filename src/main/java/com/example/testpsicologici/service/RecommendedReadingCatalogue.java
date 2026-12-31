@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("rapporto-rabbia", List.of(
+                    new RecommendedReading(
+                            "Che rabbia! Come controllarla prima che lei controlli te",
+                            "Albert Ellis, Raymond Chip Tafrate",
+                            "Invita a distinguere ciò che è accaduto da ciò che ci siamo detti subito dopo. Gli esempi aiutano a riconoscere i pensieri che tengono viva la rabbia anche a discussione finita.",
+                            "Il libro si concentra sul dialogo interiore. Per capire un conflitto contano anche le circostanze e il comportamento delle altre persone.",
+                            "https://www.amazon.it/-/en/rabbia-Come-controllarla-prima-controlli/dp/8859003059?crid=3VYT4SA4E6PL4&dib=eyJ2IjoiMSJ9.mBlD8a4V1NqrLG141842qQ.-fQZAEC3WMGyB5vg_bibxSzw3KiWeC0j3SC1sopdjJg&dib_tag=se&keywords=9788859003052&qid=1798709676&sprefix=9788859003052%2Caps%2C767&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=a57d086eab2a8a6a2f6af4d7513c4f06&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Gestire la rabbia. Mindfulness e mandala per imparare a controllare e usare questa emozione travolgente",
+                            "Monica Morganti",
+                            "Attraverso storie di coppia e di vita familiare, mostra come la rabbia può manifestarsi nel corpo e nel modo di rivolgersi agli altri.",
+                            "Le storie raccontate riflettono esperienze individuali. Non permettono di risalire alle cause della propria rabbia né di interpretare il risultato del test.",
+                            "https://www.amazon.it/-/en/Mindfulness-imparare-controllare-emozione-travolgente/dp/8891709344?crid=743F9CNT39HJ&dib=eyJ2IjoiMSJ9.RWenzPXcO8K7TAiyKaznnw.2pjo-BsymZQeddcFSGSUqLrfX7Gt9wl9Vo_D3we6PSU&dib_tag=se&keywords=9788891709349&qid=1798709752&sprefix=9788891709349%2Caps%2C916&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=fc0443e3299713ec8d0ccee4b3ae53f9&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stress-percepito", List.of(
                     new RecommendedReading(
                             "Stop allo stress. Guida pratica per gestire meglio tempo ed energia",

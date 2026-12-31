@@ -4872,7 +4872,82 @@
       ]
     },
     { "topicId": "sonno-riposo", "testId": "sonno-riposo", "guideSlug": "sonno-riposo", "title": "Sonno e riposo: tempo, continuità e sonnolenza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_PUBLICATION", "pendingReason": "Cristina Marzano e Antonella Montano, Buonanotte. Esercizi per gestire e superare l’insonnia (FrancoAngeli, 2022, cartaceo, ISBN 9788835138204, https://www.francoangeli.it/libro?id=28056), propone esercizi per adulti sui risvegli e sulle abitudini serali, senza consentire di diagnosticare insonnia. Fiorenza Giganti e Piero Salzarulo, L’anziano e il sonno (Carocci, 2011, ISBN 9788843060146, https://www.carocci.it/prodotto/lanziano-e-il-sonno), approfondisce continuità e sonnolenza diurna per chi si occupa di persone anziane. Le osservazioni riguardano quella fascia di età. Inventario browser interno vuoto, impossibile verificare su Amazon.it formato cartaceo, ISBN e ASIN di entrambi e generare i link SiteStripe spaziotest-21.", "lastAttemptAt": "2026-12-29T17:02:20Z", "books": [] },
-    { "topicId": "rapporto-rabbia", "testId": "rapporto-rabbia", "guideSlug": "rapporto-rabbia", "title": "Rabbia: come nasce, si esprime e persiste", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_PUBLICATION", "pendingReason": "Albert Ellis e Raymond Chip Tafrate, Che rabbia! Come controllarla prima che lei controlli te (Erickson, 2013, brossura, ISBN 9788859003052, https://www.erickson.it/it/che-rabbia), manuale per adulti sui pensieri che alimentano la rabbia quotidiana, senza valutazione individuale. Monica Morganti, Gestire la rabbia. Mindfulness e mandala per imparare a controllare e usare questa emozione travolgente (FrancoAngeli, 2014, ristampa 2021, cartaceo, ISBN 9788891709349, https://www.francoangeli.it/Libro/Gestire-la-rabbia-Mindfulness-e-mandala-per-imparare-a-controllare-e-usare-questa-emozione-travolgente?Id=22385), lettura divulgativa per adulti sulle reazioni in famiglia. I casi illustrativi non spiegano le cause della rabbia del singolo lettore. Browser interno assente dall’inventario: impossibile confrontare ISBN, formato e ASIN su Amazon.it e generare entrambi i link SiteStripe spaziotest-21.", "lastAttemptAt": "2026-12-30T14:06:39Z", "books": [] },
+    {
+      "topicId": "rapporto-rabbia",
+      "testId": "rapporto-rabbia",
+      "guideSlug": "rapporto-rabbia",
+      "title": "Rabbia: come nasce, si esprime e persiste",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Che rabbia!",
+          "subtitle": "Come controllarla prima che lei controlli te",
+          "authors": [
+            "Albert Ellis",
+            "Raymond Chip Tafrate"
+          ],
+          "publisher": "Erickson",
+          "isbn13": "9788859003052",
+          "publicationYear": 2013,
+          "format": "brossura",
+          "editorialRole": "Manuale di autoaiuto sulle interpretazioni che alimentano la rabbia",
+          "audience": "Adulti interessati alle reazioni quotidiane di fronte alle frustrazioni",
+          "description": "Invita a distinguere ciò che è accaduto da ciò che ci siamo detti subito dopo. Gli esempi aiutano a riconoscere i pensieri che tengono viva la rabbia anche a discussione finita.",
+          "limit": "Il libro si concentra sul dialogo interiore. Per capire un conflitto contano anche le circostanze e il comportamento delle altre persone.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Erickson",
+              "url": "https://www.erickson.it/it/che-rabbia"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8859003059",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/rabbia-Come-controllarla-prima-controlli/dp/8859003059?crid=3VYT4SA4E6PL4&dib=eyJ2IjoiMSJ9.mBlD8a4V1NqrLG141842qQ.-fQZAEC3WMGyB5vg_bibxSzw3KiWeC0j3SC1sopdjJg&dib_tag=se&keywords=9788859003052&qid=1798709676&sprefix=9788859003052%2Caps%2C767&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=a57d086eab2a8a6a2f6af4d7513c4f06&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Gestire la rabbia",
+          "subtitle": "Mindfulness e mandala per imparare a controllare e usare questa emozione travolgente",
+          "authors": [
+            "Monica Morganti"
+          ],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788891709349",
+          "publicationYear": 2014,
+          "format": "brossura",
+          "editorialRole": "Lettura divulgativa sulle manifestazioni della rabbia nelle relazioni",
+          "audience": "Adulti interessati a osservare come esprimono la rabbia in famiglia",
+          "description": "Attraverso storie di coppia e di vita familiare, mostra come la rabbia può manifestarsi nel corpo e nel modo di rivolgersi agli altri.",
+          "limit": "Le storie raccontate riflettono esperienze individuali. Non permettono di risalire alle cause della propria rabbia né di interpretare il risultato del test.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale FrancoAngeli",
+              "url": "https://www.francoangeli.it/Libro/Gestire-la-rabbia-Mindfulness-e-mandala-per-imparare-a-controllare-e-usare-questa-emozione-travolgente?Id=22385"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8891709344",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Mindfulness-imparare-controllare-emozione-travolgente/dp/8891709344?crid=743F9CNT39HJ&dib=eyJ2IjoiMSJ9.RWenzPXcO8K7TAiyKaznnw.2pjo-BsymZQeddcFSGSUqLrfX7Gt9wl9Vo_D3we6PSU&dib_tag=se&keywords=9788891709349&qid=1798709752&sprefix=9788891709349%2Caps%2C916&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=fc0443e3299713ec8d0ccee4b3ae53f9&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED",
+            "editionNote": "Prima edizione 2014 e quinta ristampa 2021 secondo FrancoAngeli. Amazon indica 30 marzo 2016 per lo stesso ISBN cartaceo."
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "confronto-sociale", "testId": "confronto-sociale", "guideSlug": "confronto-sociale", "title": "Confronto sociale", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "stili-decisionali", "testId": "stili-decisionali", "guideSlug": "stili-decisionali", "title": "Stili decisionali", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "tratti-paranoidi-personalita-adulti", "testId": "tratti-paranoidi-personalita-adulti", "guideSlug": "disturbo-paranoide-personalita", "title": "Tratti associati al disturbo paranoide di personalità", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
