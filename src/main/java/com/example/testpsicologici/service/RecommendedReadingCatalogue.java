@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("confronto-sociale", List.of(
+                    new RecommendedReading(
+                            "La vita quotidiana come laboratorio di psicologia sociale",
+                            "Guglielmo Gulotta",
+                            "Nel capitolo «Il confronto sociale», Georgia Zara esamina come usiamo gli altri come punto di riferimento. È una lettura per chi vuole capire che cosa cambia quando si confrontano risultati o opinioni.",
+                            "Il capitolo risale al 2008. Per gli esempi legati alle piattaforme digitali occorre tenere conto di come sono cambiate le occasioni di confronto.",
+                            "https://www.amazon.it/-/en/Vita-Quotidiana-Come-Laboratorio-P/dp/8814128979?crid=3SKNLM3415L1C&dib=eyJ2IjoiMSJ9.2HuQO33Khnlc7eq9vd7sRQ.6nEl9f_kccMDH8XcVGrOZCZwddnuMrCZwd1nt6_e-wA&dib_tag=se&keywords=9788814128974&qid=1798711982&sprefix=9788814128974%2Caps%2C450&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=e1984e4814058a109bc787e3b83c6917&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Psicologia di Instagram",
+                            "Giuseppe Riva, Clelia Malighetti",
+                            "Esplora il ruolo delle immagini nella costruzione dell’identità e dell’autostima. Invita a chiedersi quali aspetti della vita degli altri vediamo quando scorriamo un profilo e quali restano fuori dall’inquadratura.",
+                            "Gli esempi riguardano soprattutto i giovani e Instagram nel 2020. Da soli non spiegano come una persona vive il confronto in altri contesti.",
+                            "https://www.amazon.it/-/en/Psicologia-Instagram-Giuseppe-Riva/dp/8892221728?crid=2JB6B2C7952XG&dib=eyJ2IjoiMSJ9.xgdu26-7UHJdXN_WyFvDEw.4Vyb5mmOAVd-lmsts5IxjvYeCamQUb8zoDOsqltxgN8&dib_tag=se&keywords=9788892221727&qid=1798712025&sprefix=9788892221727%2Caps%2C443&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=a520d5932bbcfd688a56b06c733562ac&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("sonno-riposo", List.of(
                     new RecommendedReading(
                             "Buonanotte. Esercizi per gestire e superare l’insonnia",
