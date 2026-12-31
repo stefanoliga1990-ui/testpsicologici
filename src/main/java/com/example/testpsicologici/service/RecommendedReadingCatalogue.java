@@ -1162,6 +1162,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("sonno-riposo", List.of(
+                    new RecommendedReading(
+                            "Buonanotte. Esercizi per gestire e superare l’insonnia",
+                            "Cristina Marzano, Antonella Montano",
+                            "Propone esercizi per osservare cosa si fa prima di andare a letto e quali pensieri emergono quando ci si sveglia di notte.",
+                            "Il manuale si concentra sull’insonnia. Un risveglio occasionale o un periodo di sonno breve possono avere spiegazioni diverse.",
+                            "https://www.amazon.it/-/en/Buonanotte-Esercizi-gestire-superare-linsonnia/dp/8835138205?crid=3P6M1WZN4Z4SL&dib=eyJ2IjoiMSJ9.q_RaGweNbcfL4iBBhv3XoA.Zf0dHgnabAJlmn60RWrL4Exa1lgsM-zrPmOMsIg4XI4&dib_tag=se&keywords=9788835138204&qid=1798710943&sprefix=9788835138204%2Caps%2C636&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=bd2e3a085f671e0341e07ae9f0124327&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "L’anziano e il sonno",
+                            "Fiorenza Giganti, Piero Salzarulo",
+                            "Descrive come possono cambiare con l’età i risvegli notturni, i sonnellini e la vigilanza durante il giorno. Aiuta a distinguere la durata del sonno dalla sua continuità.",
+                            "Il volume riguarda l’età anziana. Le osservazioni su questa fascia di età non si possono estendere a tutti gli adulti.",
+                            "https://www.amazon.it/-/en/Lanziano-sonno-Piero-Salzarulo/dp/8843060147?crid=1TS2O0TKQ0IAZ&dib=eyJ2IjoiMSJ9.lEPgEsYP9RH-b34RGe0tdg.u7IXEfn2DwaFbnevXT9URlqpUbe1sVt7VDvSSH8ELCc&dib_tag=se&keywords=9788843060146&qid=1798710982&sprefix=9788843060146%2Caps%2C642&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=2d9e6597d0f14f548c1b43fefd7056de&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("rapporto-rabbia", List.of(
                     new RecommendedReading(
                             "Che rabbia! Come controllarla prima che lei controlli te",

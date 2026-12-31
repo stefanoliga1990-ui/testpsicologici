@@ -4871,7 +4871,82 @@
         }
       ]
     },
-    { "topicId": "sonno-riposo", "testId": "sonno-riposo", "guideSlug": "sonno-riposo", "title": "Sonno e riposo: tempo, continuità e sonnolenza", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_PUBLICATION", "pendingReason": "Cristina Marzano e Antonella Montano, Buonanotte. Esercizi per gestire e superare l’insonnia (FrancoAngeli, 2022, cartaceo, ISBN 9788835138204, https://www.francoangeli.it/libro?id=28056), propone esercizi per adulti sui risvegli e sulle abitudini serali, senza consentire di diagnosticare insonnia. Fiorenza Giganti e Piero Salzarulo, L’anziano e il sonno (Carocci, 2011, ISBN 9788843060146, https://www.carocci.it/prodotto/lanziano-e-il-sonno), approfondisce continuità e sonnolenza diurna per chi si occupa di persone anziane. Le osservazioni riguardano quella fascia di età. Inventario browser interno vuoto, impossibile verificare su Amazon.it formato cartaceo, ISBN e ASIN di entrambi e generare i link SiteStripe spaziotest-21.", "lastAttemptAt": "2026-12-29T17:02:20Z", "books": [] },
+    {
+      "topicId": "sonno-riposo",
+      "testId": "sonno-riposo",
+      "guideSlug": "sonno-riposo",
+      "title": "Sonno e riposo: tempo, continuità e sonnolenza",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Buonanotte",
+          "subtitle": "Esercizi per gestire e superare l’insonnia",
+          "authors": [
+            "Cristina Marzano",
+            "Antonella Montano"
+          ],
+          "publisher": "FrancoAngeli",
+          "isbn13": "9788835138204",
+          "publicationYear": 2022,
+          "format": "brossura",
+          "editorialRole": "Manuale pratico sulle abitudini che accompagnano il sonno",
+          "audience": "Adulti interessati a osservare come si preparano al sonno e come affrontano i risvegli",
+          "description": "Propone esercizi per osservare cosa si fa prima di andare a letto e quali pensieri emergono quando ci si sveglia di notte.",
+          "limit": "Il manuale si concentra sull’insonnia. Un risveglio occasionale o un periodo di sonno breve possono avere spiegazioni diverse.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale FrancoAngeli",
+              "url": "https://www.francoangeli.it/libro?id=28056"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8835138205",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Buonanotte-Esercizi-gestire-superare-linsonnia/dp/8835138205?crid=3P6M1WZN4Z4SL&dib=eyJ2IjoiMSJ9.q_RaGweNbcfL4iBBhv3XoA.Zf0dHgnabAJlmn60RWrL4Exa1lgsM-zrPmOMsIg4XI4&dib_tag=se&keywords=9788835138204&qid=1798710943&sprefix=9788835138204%2Caps%2C636&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=bd2e3a085f671e0341e07ae9f0124327&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "L’anziano e il sonno",
+          "subtitle": null,
+          "authors": [
+            "Fiorenza Giganti",
+            "Piero Salzarulo"
+          ],
+          "publisher": "Carocci",
+          "isbn13": "9788843060146",
+          "publicationYear": 2011,
+          "format": "brossura",
+          "editorialRole": "Introduzione ai cambiamenti del sonno nell’età anziana",
+          "audience": "Persone anziane, familiari e persone che prestano assistenza",
+          "description": "Descrive come possono cambiare con l’età i risvegli notturni, i sonnellini e la vigilanza durante il giorno. Aiuta a distinguere la durata del sonno dalla sua continuità.",
+          "limit": "Il volume riguarda l’età anziana. Le osservazioni su questa fascia di età non si possono estendere a tutti gli adulti.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Carocci",
+              "url": "https://www.carocci.it/prodotto/lanziano-e-il-sonno"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8843060147",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Lanziano-sonno-Piero-Salzarulo/dp/8843060147?crid=1TS2O0TKQ0IAZ&dib=eyJ2IjoiMSJ9.lEPgEsYP9RH-b34RGe0tdg.u7IXEfn2DwaFbnevXT9URlqpUbe1sVt7VDvSSH8ELCc&dib_tag=se&keywords=9788843060146&qid=1798710982&sprefix=9788843060146%2Caps%2C642&sr=8-1&th=1&linkCode=ll2&tag=spaziotest-21&linkId=2d9e6597d0f14f548c1b43fefd7056de&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     {
       "topicId": "rapporto-rabbia",
       "testId": "rapporto-rabbia",
