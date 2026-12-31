@@ -71,7 +71,7 @@ public class GuideController {
         model.addAttribute("guide", guide);
         var test = testCatalogue.findSuggestionsByIds(java.util.List.of(guide.testId())).isEmpty()
                 ? null : testCatalogue.findById(guide.testId());
-        var topicCluster = topicClusterCatalogue.findByTestId(guide.testId()).orElse(null);
+        var topicCluster = topicClusterCatalogue.findForGuide(guide.testId()).orElse(null);
         var relatedGuides = guideCatalogue.findSuggestionsByTestIds(
                 topicClusterCatalogue.findRelatedTestIds(guide.testId(), 3));
         var recommendedReadings = recommendedReadingCatalogue.findByTestId(guide.testId());
