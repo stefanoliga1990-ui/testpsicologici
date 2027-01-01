@@ -50,7 +50,7 @@ class GuideOriginalContributionTest {
             "intelligenza-emotiva", "alessitimia", "intelligenza-intrapersonale",
             "assertivita", "resilienza-psicologica", "soddisfazione-vita", "empatia-verso-gli-altri");
 
-    private static final List<String> THEORY_GUIDE_SLUGS = List.of("proiezione-psicologica", "main-character-syndrome", "pick-me-behaviour", "triade-oscura", "lutto-dopo-una-perdita", "attacchi-panico-agorafobia", "misofonia", "gioco-azzardo-danni-supporto", "perimenopausa-benessere-psicologico", "positivita-tossica", "tratti-associati-psicopatia-adulto", "tratti-schizoidi-personalita-adulti");
+    private static final List<String> THEORY_GUIDE_SLUGS = List.of("proiezione-psicologica", "main-character-syndrome", "pick-me-behaviour", "triade-oscura", "lutto-dopo-una-perdita", "attacchi-panico-agorafobia", "misofonia", "gioco-azzardo-danni-supporto", "perimenopausa-benessere-psicologico", "positivita-tossica", "tratti-associati-psicopatia-adulto", "tratti-schizoidi-personalita-adulti", "tratti-schizotipici-personalita-adulti");
     private static final List<String> DIGITAL_GUIDE_SLUGS = List.of("doomscrolling");
 
     @Autowired
@@ -170,7 +170,7 @@ class GuideOriginalContributionTest {
                 .map(InformationGuide::slug)
                 .collect(Collectors.toSet());
 
-        assertThat(snapshotSlugs).hasSize(105).doesNotHaveDuplicates();
+        assertThat(snapshotSlugs).hasSize(106).doesNotHaveDuplicates();
         assertThat(catalogueSlugs).containsExactlyInAnyOrderElementsOf(snapshotSlugs);
 
         List<String> contributions = guides.findAll().stream()

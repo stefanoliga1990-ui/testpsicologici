@@ -116,7 +116,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("perimenopausa-benessere-psicologico", history("2026-12-28", "2026-12-28")),
             entry("positivita-tossica", history("2026-12-29", "2026-12-29")),
             entry("tratti-associati-psicopatia-adulto", history("2026-12-30", "2026-12-30")),
-            entry("tratti-schizoidi-personalita-adulti", history("2026-12-31", "2026-12-31"))
+            entry("tratti-schizoidi-personalita-adulti", history("2026-12-31", "2026-12-31")),
+            entry("tratti-schizotipici-personalita-adulti", history("2027-01-01", "2027-01-01"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {

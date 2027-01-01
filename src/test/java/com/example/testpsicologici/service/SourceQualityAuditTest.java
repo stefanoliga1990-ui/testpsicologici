@@ -118,7 +118,7 @@ class SourceQualityAuditTest {
 
     @Test
     void everyGuideHasTraceableSpecificSourcesAndNoThirdPartyScientificCopies() {
-        assertThat(guideCatalogue.findAll()).hasSize(105).allSatisfy(guide -> {
+        assertThat(guideCatalogue.findAll()).hasSize(106).allSatisfy(guide -> {
             assertThat(guide.references()).hasSizeGreaterThanOrEqualTo(3);
             assertThat(guide.references()).extracting(GuideReference::url)
                     .allMatch(url -> url.startsWith("https://"))
@@ -134,7 +134,7 @@ class SourceQualityAuditTest {
         assertThat(guideCatalogue.findAll()).extracting(InformationGuide::testId)
                 .containsExactlyInAnyOrderElementsOf(java.util.stream.Stream.concat(
                         testCatalogue.findAll().stream().map(PsychologicalTest::id),
-                        java.util.stream.Stream.of("esperienze-avverse-infanzia", "stonewalling", "silent-treatment", "trauma-bonding", "rinforzo-intermittente-relazioni", "guilt-tripping", "ricatto-emotivo", "proiezione-psicologica", "blame-shifting", "darvo", "mirroring-relazioni", "fawning-risposta-stress", "emotional-dumping", "main-character-syndrome", "pick-me-behaviour", "weaponized-incompetence", "lavoro-emotivo", "red-green-beige-flags", "doomscrolling", "triade-oscura", "lutto-dopo-una-perdita", "attacchi-panico-agorafobia", "misofonia", "gioco-azzardo-danni-supporto", "perimenopausa-benessere-psicologico", "positivita-tossica", "tratti-associati-psicopatia-adulto", "tratti-schizoidi-personalita-adulti")).toList());
+                        java.util.stream.Stream.of("esperienze-avverse-infanzia", "stonewalling", "silent-treatment", "trauma-bonding", "rinforzo-intermittente-relazioni", "guilt-tripping", "ricatto-emotivo", "proiezione-psicologica", "blame-shifting", "darvo", "mirroring-relazioni", "fawning-risposta-stress", "emotional-dumping", "main-character-syndrome", "pick-me-behaviour", "weaponized-incompetence", "lavoro-emotivo", "red-green-beige-flags", "doomscrolling", "triade-oscura", "lutto-dopo-una-perdita", "attacchi-panico-agorafobia", "misofonia", "gioco-azzardo-danni-supporto", "perimenopausa-benessere-psicologico", "positivita-tossica", "tratti-associati-psicopatia-adulto", "tratti-schizoidi-personalita-adulti", "tratti-schizotipici-personalita-adulti")).toList());
 
         InformationGuide peoplePleasing = guideCatalogue.findBySlug("people-pleasing").orElseThrow();
         assertThat(peoplePleasing.sections().stream()

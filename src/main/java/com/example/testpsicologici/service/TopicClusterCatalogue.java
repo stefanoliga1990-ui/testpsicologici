@@ -142,7 +142,7 @@ public class TopicClusterCatalogue {
     }
 
     public Optional<TopicCluster> findForGuide(String guideId) {
-        if ("tratti-schizoidi-personalita-adulti".equals(guideId)) {
+        if ("tratti-schizoidi-personalita-adulti".equals(guideId) || "tratti-schizotipici-personalita-adulti".equals(guideId)) {
             return CLUSTERS.stream().filter(cluster -> "personalita-e-tratti".equals(cluster.slug())).findFirst();
         }
         return findByTestId(guideId);
@@ -151,6 +151,9 @@ public class TopicClusterCatalogue {
     public List<String> findRelatedTestIds(String testId, int maximum) {
         if (maximum <= 0) {
             return List.of();
+        }
+        if ("tratti-schizotipici-personalita-adulti".equals(testId)) {
+            return List.of("ansia-sociale", "tratti-paranoidi-personalita-adulti").stream().limit(maximum).toList();
         }
         if ("tratti-schizoidi-personalita-adulti".equals(testId)) {
             return List.of("introversione-estroversione", "tratti-evitanti-personalita-adulti").stream().limit(maximum).toList();
