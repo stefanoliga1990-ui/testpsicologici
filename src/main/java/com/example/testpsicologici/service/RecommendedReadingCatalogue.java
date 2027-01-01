@@ -1180,6 +1180,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("tratti-paranoidi-personalita-adulti", List.of(
+                    new RecommendedReading(
+                            "La personalità e i suoi disturbi. Valutazione clinica e diagnosi al servizio del trattamento",
+                            "Vittorio Lingiardi",
+                            "Lingiardi spiega come si ricostruisce la storia di una persona per comprendere il suo modo di stare nelle relazioni. Offre un quadro per distinguere una diffidenza legata alle circostanze da una modalità che ricorre in contesti diversi.",
+                            "È un manuale specialistico. Le descrizioni cliniche richiedono un colloquio e non permettono di attribuire una diagnosi a sé o a una persona vicina.",
+                            "https://www.amazon.it/-/en/personalit%C3%A0-disturbi-Valutazione-diagnosi-trattamento/dp/8832856786?crid=3RI6EY1CSBIGR&dib=eyJ2IjoiMSJ9.fuq2qOghjhk6vLEtclZXGA.0eT46TkyUPdvgssglQnU8QSqvz7CckrZlWW0PUeDkNQ&dib_tag=se&keywords=9788832856781&qid=1798812129&sprefix=9788832856781%2Caps%2C619&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=ba6d81d9c7a66fa311ba0efcce48f53c&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "I disturbi della personalità. Il funzionamento psichico tra normalità e patologia",
+                            "Piero Petrini, Nicoletta Visconti, Anita Casadei, Annamaria Mandese",
+                            "Il capitolo di Daniela Veneruso, Piero Petrini e Anita Casadei esamina il ruolo della fiducia nei primi colloqui clinici. Approfondisce come può nascere la richiesta di aiuto quando si teme il giudizio o si dubita delle intenzioni altrui.",
+                            "Il volume del 2012 riflette il linguaggio e i modelli clinici dell’epoca. I casi illustrati non servono a interpretare le risposte al test.",
+                            "https://www.amazon.it/-/en/disturbi-personalit%C3%A0-funzionamento-normalit%C3%A0-patologia/dp/8856846543?crid=1KZGF2ZQQ0HBY&dib=eyJ2IjoiMSJ9.GFRBFd0Sgr49UyFGeuikhw.XsAiGZWih_A_CxWm2U_1fa6GNFwqmrqaJrT-EiTnTSk&dib_tag=se&keywords=9788856846546&qid=1798812181&sprefix=9788856846546%2Caps%2C409&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=9d8e7326d3945bb121278b51baea3df4&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stili-decisionali", List.of(
                     new RecommendedReading(
                             "Saper decidere. Intuizioni, ragione e impulsività",
