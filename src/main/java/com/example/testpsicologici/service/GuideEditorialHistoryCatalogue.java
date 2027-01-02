@@ -117,7 +117,8 @@ public class GuideEditorialHistoryCatalogue {
             entry("positivita-tossica", history("2026-12-29", "2026-12-29")),
             entry("tratti-associati-psicopatia-adulto", history("2026-12-30", "2026-12-30")),
             entry("tratti-schizoidi-personalita-adulti", history("2026-12-31", "2026-12-31")),
-            entry("tratti-schizotipici-personalita-adulti", history("2027-01-01", "2027-01-01"))
+            entry("tratti-schizotipici-personalita-adulti", history("2027-01-01", "2027-01-01")),
+            entry("tratti-istrionici-personalita-adulti", history("2027-01-02", "2027-01-02"))
     );
 
     public GuideEditorialHistory forSlug(String slug) {
