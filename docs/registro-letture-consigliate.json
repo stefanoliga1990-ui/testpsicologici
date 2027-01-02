@@ -5338,7 +5338,80 @@
         }
       ]
     },
-    { "topicId": "carico-caregiver-familiare", "testId": "carico-caregiver-familiare", "guideSlug": "carico-caregiver-familiare", "title": "Carico del caregiver familiare nella demenza: tempo, fatica e sostegno", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_PUBLICATION", "pendingReason": "Browser interno assente dall’elenco dei browser collegati anche al secondo controllo. Impossibile verificare su Amazon.it le edizioni cartacee, confrontare ISBN e ASIN e generare i due link SiteStripe spaziotest-21. Cristina Vigna, Alzheimer: guida psicologica per il caregiver (Maggioli Editore, 2021, cartaceo, ISBN 9788891649980, https://www.maggiolieditore.it/alzheimer-guida-psicologica-per-il-caregiver.html), guida per chi assiste una persona con Alzheimer sulle esigenze emotive di chi presta e riceve cura. Non misura il carico individuale. Giulia Avancini, Conoscere le prime fasi della demenza. Una ricerca partecipativa con anziani e caregiver (Erickson, 2020, brossura, ISBN 9788859020394, https://www.erickson.it/it/conoscere-le-prime-fasi-della-demenza), studio per familiari e operatori sulle esperienze di assistenza e sulle richieste di sostegno all’esordio. Le testimonianze riguardano le fasi iniziali e non rappresentano l’intero decorso.", "lastAttemptAt": "2027-01-02T13:58:53Z", "books": [] },
+    {
+      "topicId": "carico-caregiver-familiare",
+      "testId": "carico-caregiver-familiare",
+      "guideSlug": "carico-caregiver-familiare",
+      "title": "Carico del caregiver familiare nella demenza: tempo, fatica e sostegno",
+      "contentMode": "TEST_AND_GUIDE",
+      "fallbackTopics": [],
+      "fallbackRationale": null,
+      "researchStatus": "PUBLISHED",
+      "books": [
+        {
+          "title": "Alzheimer: guida psicologica per il caregiver",
+          "subtitle": "Tutto quello che c’è da sapere quando ti prendi cura di una persona con demenza",
+          "authors": [
+            "Cristina Vigna"
+          ],
+          "publisher": "Maggioli Editore",
+          "isbn13": "9788891649980",
+          "publicationYear": 2021,
+          "format": "brossura",
+          "editorialRole": "Guida psicologica alle esigenze di chi presta assistenza",
+          "audience": "Familiari che assistono una persona con Alzheimer",
+          "description": "Come trovare tempo per sé quando un familiare ha bisogno di assistenza ogni giorno? Vigna invita a riconoscere i propri bisogni accanto a quelli della persona assistita, anche quando prendersi una pausa suscita sensi di colpa.",
+          "limit": "Il volume si concentra sulla malattia di Alzheimer. Per capire quale aiuto sia concretamente disponibile occorre considerare anche i servizi del territorio e la rete familiare.",
+          "primarySources": [
+            {
+              "label": "Scheda ufficiale Maggioli Editore",
+              "url": "https://www.maggiolieditore.it/alzheimer-guida-psicologica-per-il-caregiver.html"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8891649988",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Alzheimer-psicologica-caregiver-persona-demenza/dp/8891649988?crid=1VOWIHXKSWGEI&dib=eyJ2IjoiMSJ9.fKEG4_Y_TV34UGs7rr_hWw.-9uY1UNhIZDzgyaPIK0TjLvedWbVAqVu6KwLcfWPZDc&dib_tag=se&keywords=9788891649980&qid=1798907007&sprefix=9788891649980%2Caps%2C406&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=e57dab8886cdb86cd0bcfbfcdc4838fb&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        },
+        {
+          "title": "Conoscere le prime fasi della demenza",
+          "subtitle": "Una ricerca partecipativa con anziani e caregiver",
+          "authors": [
+            "Giulia Avancini"
+          ],
+          "publisher": "Erickson",
+          "isbn13": "9788859020394",
+          "publicationYear": 2020,
+          "format": "brossura",
+          "editorialRole": "Ricerca partecipativa sui bisogni di sostegno nelle prime fasi della demenza",
+          "audience": "Familiari, studenti e operatori interessati alle esperienze di cura dopo la diagnosi",
+          "description": "Avancini affianca le voci delle persone anziane a quelle dei familiari che le assistono. Il confronto aiuta a capire perché, nelle prime fasi della demenza, chi offre aiuto e chi lo riceve possano avere idee diverse su cosa delegare.",
+          "limit": "La ricerca riguarda le prime fasi della demenza. Le esperienze raccolte non descrivono tutte le famiglie né come cambierà nel tempo il bisogno di assistenza.",
+          "primarySources": [
+            {
+              "label": "Estratto ufficiale Erickson, presentazione della ricerca",
+              "url": "https://static.erickson.it/prod/files/ItemVariant/itemvariant_sfoglialibro/155108_9788859020394_y371_conoscere-le-prime-fasi-della-demenza.pdf#page=2"
+            }
+          ],
+          "amazon": {
+            "marketplace": "amazon.it",
+            "asin": "8859020395",
+            "formatVerified": "Paperback (cartaceo)",
+            "affiliateUrl": "https://www.amazon.it/-/en/Conoscere-demenza-ricerca-partecipativa-caregiver/dp/8859020395?crid=1QSM0FTPK7THU&dib=eyJ2IjoiMSJ9.G99JFlFZgafD7I28jWjEjA.UGnxU5ppswLz7L-ZGulZEmjWE7ExWMHcJrn5VwWypGY&dib_tag=se&keywords=9788859020394&qid=1798907069&sprefix=9788859020394%2Caps%2C453&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=ec93e92c3ac956b86878298f6ab7fd75&gaOptInStatus=true&ref_=as_li_ss_tl",
+            "trackingId": "spaziotest-21",
+            "verificationStatus": "VERIFIED"
+          },
+          "placeholderCover": true,
+          "publicationStatus": "PUBLISHED"
+        }
+      ]
+    },
     { "topicId": "solitudine-emotiva-sociale", "testId": "solitudine-emotiva-sociale", "guideSlug": "solitudine-emotiva-sociale", "title": "Solitudine emotiva e sociale: legami, appartenenza e sostegno", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "conflitto-lavoro-famiglia", "testId": "conflitto-lavoro-famiglia", "guideSlug": "conflitto-lavoro-famiglia", "title": "Conflitto tra lavoro e famiglia: riconoscere le interferenze tra ruoli", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },
     { "topicId": "equita-percepita-lavoro", "testId": "equita-percepita-lavoro", "guideSlug": "equita-percepita-lavoro", "title": "Equità percepita al lavoro: giustizia organizzativa, decisioni e rispetto", "contentMode": "TEST_AND_GUIDE", "fallbackTopics": [], "fallbackRationale": null, "researchStatus": "PENDING_RESEARCH", "books": [] },

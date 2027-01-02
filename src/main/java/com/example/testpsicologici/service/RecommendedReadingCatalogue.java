@@ -1198,6 +1198,24 @@ public class RecommendedReadingCatalogue {
                             true
                     )
             )),
+            Map.entry("carico-caregiver-familiare", List.of(
+                    new RecommendedReading(
+                            "Alzheimer: guida psicologica per il caregiver. Tutto quello che c’è da sapere quando ti prendi cura di una persona con demenza",
+                            "Cristina Vigna",
+                            "Come trovare tempo per sé quando un familiare ha bisogno di assistenza ogni giorno? Vigna invita a riconoscere i propri bisogni accanto a quelli della persona assistita, anche quando prendersi una pausa suscita sensi di colpa.",
+                            "Il volume si concentra sulla malattia di Alzheimer. Per capire quale aiuto sia concretamente disponibile occorre considerare anche i servizi del territorio e la rete familiare.",
+                            "https://www.amazon.it/-/en/Alzheimer-psicologica-caregiver-persona-demenza/dp/8891649988?crid=1VOWIHXKSWGEI&dib=eyJ2IjoiMSJ9.fKEG4_Y_TV34UGs7rr_hWw.-9uY1UNhIZDzgyaPIK0TjLvedWbVAqVu6KwLcfWPZDc&dib_tag=se&keywords=9788891649980&qid=1798907007&sprefix=9788891649980%2Caps%2C406&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=e57dab8886cdb86cd0bcfbfcdc4838fb&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    ),
+                    new RecommendedReading(
+                            "Conoscere le prime fasi della demenza. Una ricerca partecipativa con anziani e caregiver",
+                            "Giulia Avancini",
+                            "Avancini affianca le voci delle persone anziane a quelle dei familiari che le assistono. Il confronto aiuta a capire perché, nelle prime fasi della demenza, chi offre aiuto e chi lo riceve possano avere idee diverse su cosa delegare.",
+                            "La ricerca riguarda le prime fasi della demenza. Le esperienze raccolte non descrivono tutte le famiglie né come cambierà nel tempo il bisogno di assistenza.",
+                            "https://www.amazon.it/-/en/Conoscere-demenza-ricerca-partecipativa-caregiver/dp/8859020395?crid=1QSM0FTPK7THU&dib=eyJ2IjoiMSJ9.G99JFlFZgafD7I28jWjEjA.UGnxU5ppswLz7L-ZGulZEmjWE7ExWMHcJrn5VwWypGY&dib_tag=se&keywords=9788859020394&qid=1798907069&sprefix=9788859020394%2Caps%2C453&sr=8-1&linkCode=ll2&tag=spaziotest-21&linkId=ec93e92c3ac956b86878298f6ab7fd75&gaOptInStatus=true&ref_=as_li_ss_tl",
+                            true
+                    )
+            )),
             Map.entry("stili-decisionali", List.of(
                     new RecommendedReading(
                             "Saper decidere. Intuizioni, ragione e impulsività",
